@@ -321,9 +321,12 @@ private fun QuizResult(state: QuizUiState, onDone: () -> Unit) {
 
 @Composable
 private fun PerfectQuizResult(correct: Int, total: Int, onDone: () -> Unit) {
-    val entrance = remember { Animatable(0f) }
+    val reduceMotion = reduceMotion()
+    val entrance = remember { Animatable(if (reduceMotion) 1f else 0f) }
     LaunchedEffect(Unit) {
-        entrance.animateTo(1f, tween(durationMillis = 700, easing = FastOutSlowInEasing))
+        if (!reduceMotion) {
+            entrance.animateTo(1f, tween(durationMillis = 700, easing = FastOutSlowInEasing))
+        }
     }
     Column(
         Modifier
@@ -415,6 +418,11 @@ private fun PerfectQuizResult(correct: Int, total: Int, onDone: () -> Unit) {
 
 @Composable
 private fun PerfectTrophy(modifier: Modifier = Modifier) {
+    if (reduceMotion()) {
+        TrophyCluster(modifier = modifier, bob = 0f, tilt = 0f, sparkle = 0.45f)
+        return
+    }
+
     val transition = rememberInfiniteTransition(label = "perfect")
     val bob by transition.animateFloat(
         initialValue = 0f,
@@ -463,6 +471,16 @@ private fun PerfectTrophy(modifier: Modifier = Modifier) {
         label = "sparkle",
     )
 
+    TrophyCluster(modifier = modifier, bob = bob, tilt = tilt, sparkle = sparkle)
+}
+
+@Composable
+private fun TrophyCluster(
+    modifier: Modifier,
+    bob: Float,
+    tilt: Float,
+    sparkle: Float,
+) {
     BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
         val scale = minOf(maxWidth.value / 220f, maxHeight.value / 230f, 1f).coerceAtLeast(0.05f)
         Box(
