@@ -10,6 +10,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.rememberTextMeasurer
@@ -27,6 +28,25 @@ import androidx.compose.ui.unit.sp
 @Composable
 internal fun AutoSizeText(
     text: String,
+    style: TextStyle,
+    color: Color,
+    modifier: Modifier = Modifier,
+    textAlign: TextAlign = TextAlign.Center,
+    minFontSize: TextUnit = 12.sp,
+) {
+    AutoSizeText(
+        text = AnnotatedString(text),
+        style = style,
+        color = color,
+        modifier = modifier,
+        textAlign = textAlign,
+        minFontSize = minFontSize,
+    )
+}
+
+@Composable
+internal fun AutoSizeText(
+    text: AnnotatedString,
     style: TextStyle,
     color: Color,
     modifier: Modifier = Modifier,
@@ -62,7 +82,7 @@ internal fun AutoSizeText(
 
 private fun fittedFontSize(
     measurer: TextMeasurer,
-    text: String,
+    text: AnnotatedString,
     style: TextStyle,
     constraints: Constraints,
     minFontSize: TextUnit,
@@ -96,7 +116,7 @@ private fun fittedFontSize(
 
 private fun fits(
     measurer: TextMeasurer,
-    text: String,
+    text: AnnotatedString,
     style: TextStyle,
     constraints: Constraints,
 ): Boolean {

@@ -214,6 +214,8 @@ internal fun FlashCard(
     showReference: Boolean = true,
     autoSizeAnswer: Boolean = false,
     modifier: Modifier = Modifier,
+    frontContent: (@Composable () -> Unit)? = null,
+    backContent: (@Composable () -> Unit)? = null,
 ) {
     val rotation = remember { Animatable(0f) }
     val entrance = remember { Animatable(1f) }
@@ -285,7 +287,9 @@ internal fun FlashCard(
             contentAlignment = Alignment.Center,
         ) {
             if (showingBack) {
-                if (autoSizeAnswer) {
+                if (backContent != null) {
+                    backContent()
+                } else if (autoSizeAnswer) {
                     AutoSizeText(
                         text = card.answer,
                         color = Color.White,
@@ -325,6 +329,8 @@ internal fun FlashCard(
                         }
                     }
                 }
+            } else if (frontContent != null) {
+                frontContent()
             } else {
                 Text(
                     card.prompt,

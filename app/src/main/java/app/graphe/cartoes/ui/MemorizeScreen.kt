@@ -3,6 +3,7 @@ package app.graphe.cartoes.ui
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -32,15 +33,21 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.graphe.cartoes.domain.ClozeVerse
 import app.graphe.cartoes.domain.Grade
 import app.graphe.cartoes.ui.theme.Cream
 import app.graphe.cartoes.ui.theme.Fraunces
+import app.graphe.cartoes.ui.theme.Mint
 import app.graphe.cartoes.ui.theme.Navy
 import app.graphe.cartoes.ui.theme.Ink
 
@@ -88,6 +95,7 @@ fun MemorizeScreen(viewModel: MemorizeViewModel, onHome: () -> Unit) {
                             .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 8.dp),
                         contentAlignment = Alignment.Center,
                     ) {
+                        val cloze = state.cloze
                         FlashCard(
                             card = card,
                             face = state.face,
@@ -97,6 +105,40 @@ fun MemorizeScreen(viewModel: MemorizeViewModel, onHome: () -> Unit) {
                             showReference = false,
                             autoSizeAnswer = true,
                             modifier = Modifier.fillMaxSize(),
+                            frontContent = cloze?.let { verseCloze ->
+                                {
+                                    Column(
+                                        modifier = Modifier.fillMaxSize(),
+                                        verticalArrangement = Arrangement.Center,
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                    ) {
+                                        AutoSizeText(
+                                            text = clozePromptText(verseCloze),
+                                            color = Navy,
+                                            style = MaterialTheme.typography.headlineMedium,
+                                            modifier = Modifier.weight(1f, fill = false).fillMaxWidth(),
+                                        )
+                                        Spacer(Modifier.height(28.dp))
+                                        Text(
+                                            text = card.reference,
+                                            color = Navy.copy(alpha = 0.72f),
+                                            style = MaterialTheme.typography.titleLarge,
+                                            fontWeight = FontWeight.SemiBold,
+                                            textAlign = TextAlign.Center,
+                                        )
+                                    }
+                                }
+                            },
+                            backContent = cloze?.let { verseCloze ->
+                                {
+                                    AutoSizeText(
+                                        text = clozeAnswerText(verseCloze),
+                                        color = Color.White,
+                                        style = MaterialTheme.typography.headlineMedium,
+                                        modifier = Modifier.fillMaxSize(),
+                                    )
+                                }
+                            },
                         )
                     }
                     GradeRow(
@@ -174,5 +216,35 @@ private fun VerseSetDialog(state: MemorizeUiState, viewModel: MemorizeViewModel)
                 fontSize = 20.sp,
             )
         }
+    }
+}
+
+private fun clozePromptText(cloze: ClozeVerse): AnnotatedString = buildAnnotatedString {
+    cloze.tokens.forEachIndexed { index, token ->
+        append(token.leadingPunctuation)
+        if (index in cloze.blankedIndices) {
+            withStyle(SpanStyle(color = Navy.copy(alpha = 0.45f), fontWeight = FontWeight.SemiBold)) {
+                append("_____")
+            }
+        } else {
+            append(token.word)
+        }
+        append(token.trailingPunctuation)
+        append(token.whitespaceAfter)
+    }
+}
+
+private fun clozeAnswerText(cloze: ClozeVerse): AnnotatedString = buildAnnotatedString {
+    cloze.tokens.forEachIndexed { index, token ->
+        append(token.leadingPunctuation)
+        if (index in cloze.blankedIndices) {
+            withStyle(SpanStyle(color = Mint, fontWeight = FontWeight.SemiBold)) {
+                append(token.word)
+            }
+        } else {
+            append(token.word)
+        }
+        append(token.trailingPunctuation)
+        append(token.whitespaceAfter)
     }
 }

@@ -6,9 +6,11 @@ import androidx.lifecycle.viewModelScope
 import app.graphe.cartoes.data.PracticeRepository
 import app.graphe.cartoes.domain.Card
 import app.graphe.cartoes.domain.CardKind
+import app.graphe.cartoes.domain.ClozeVerse
 import app.graphe.cartoes.domain.Face
 import app.graphe.cartoes.domain.Grade
 import app.graphe.cartoes.domain.Scope
+import app.graphe.cartoes.domain.buildCloze
 import app.graphe.cartoes.domain.passageLabel
 import app.graphe.cartoes.domain.scopeLabel
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -25,6 +27,7 @@ data class MemorizeUiState(
     val verseCount: Int? = null,
     val showScope: Boolean = false,
     val card: Card? = null,
+    val cloze: ClozeVerse? = null,
     val face: Face = Face.FRONT,
     val passageId: Long = 0,
     val message: String? = null,
@@ -217,10 +220,11 @@ class MemorizeViewModel(
             avoidVerse = if (avoid) state.card?.verseStart else null,
         )
         if (verse == null) {
-            _ui.update { it.copy(card = null, message = "Não há versículos neste contexto.") }
+            _ui.update { it.copy(card = null, cloze = null, message = "Não há versículos neste contexto.") }
             return
         }
         val reference = passageLabel(verse.bookNumber, verse.chapter, verse.verse, verse.verse)
+        val cloze = buildCloze(verse.text)
         _ui.update {
             it.copy(
                 card = Card(
@@ -233,6 +237,7 @@ class MemorizeViewModel(
                     answer = verse.text,
                     reference = reference,
                 ),
+                cloze = cloze,
                 face = Face.FRONT,
                 message = null,
             )
