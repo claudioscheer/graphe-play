@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "O que Raabe fez com os espias que o rei procurava?",
+      "prompt": "O que Raabe fez com os espias que o rei de Jericó procurava?",
       "answer": "Escondeu os dois e negou saber de onde vinham.",
       "reference": "Js 2:4",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 16,
       "kind": "place",
-      "prompt": "Diante de qual cidade o povo atravessou o rio, em Josué?",
+      "prompt": "Diante de qual cidade o povo atravessou o Jordão, em Josué?",
       "answer": "Diante de Jericó.",
       "reference": "Js 3:16",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "Quantos guerreiros armados passaram à frente ao cruzar o Jordão?",
+      "prompt": "Quantos guerreiros de Israel passaram à frente ao cruzar o Jordão?",
       "answer": "Cerca de quarenta mil.",
       "reference": "Js 4:13",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 7,
       "verseStart": 18,
       "kind": "name",
-      "prompt": "Quem foi apontado por sorte na tribo de Judá?",
+      "prompt": "Quem foi apontado por sorte depois da derrota em Ai?",
       "answer": "Acã, filho de Carmi.",
       "reference": "Js 7:18",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 9,
       "verseStart": 15,
       "kind": "subject",
-      "prompt": "O que Josué concordou com os homens de Gibeão?",
+      "prompt": "Que acordo Josué fez com os homens de Gibeão?",
       "answer": "Fez as pazes e garantiu que eles viveriam.",
       "reference": "Js 9:15",
       "wrongs": [
@@ -532,7 +532,7 @@
       "chapter": 10,
       "verseStart": 3,
       "kind": "name",
-      "prompt": "Quem chamou outros reis para atacar Gibeão?",
+      "prompt": "Quem convocou reis para atacar Gibeão?",
       "answer": "Adoni-Zedeque, rei de Jerusalém.",
       "reference": "Js 10:3",
       "wrongs": [
@@ -547,7 +547,7 @@
       "chapter": 10,
       "verseStart": 16,
       "kind": "place",
-      "prompt": "Onde os cinco reis foram se esconder de Josué?",
+      "prompt": "Onde os cinco reis que atacaram Gibeão se esconderam de Josué?",
       "answer": "Numa cova em Maquedá.",
       "reference": "Js 10:16",
       "wrongs": [
@@ -592,7 +592,7 @@
       "chapter": 11,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem era o rei de Hazor que mandou chamar os outros?",
+      "prompt": "Quem era o rei de Hazor que mandou chamar os outros reis?",
       "answer": "Jabim.",
       "reference": "Js 11:1",
       "wrongs": [
@@ -697,7 +697,7 @@
       "chapter": 13,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que ainda restava quando Josué já era velho?",
+      "prompt": "O que ainda restava a Israel quando Josué já era velho?",
       "answer": "Muita terra para possuir.",
       "reference": "Js 13:1",
       "wrongs": [
@@ -817,7 +817,7 @@
       "chapter": 15,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "A qual tribo coube a terra do sul, na divisa de Edom?",
+      "prompt": "A qual tribo coube a terra do sul, na divisa de Edom, em Josué 15?",
       "answer": "À tribo de Judá.",
       "reference": "Js 15:1",
       "wrongs": [
@@ -1222,7 +1222,7 @@
       "chapter": 22,
       "verseStart": 13,
       "kind": "name",
-      "prompt": "Quem liderou a delegação enviada a Gileade?",
+      "prompt": "Quem liderou a delegação que Israel enviou a Gileade por causa do altar?",
       "answer": "Fineias, filho do sacerdote Eleazar.",
       "reference": "Js 22:13",
       "wrongs": [

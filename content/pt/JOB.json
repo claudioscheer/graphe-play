@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 21,
       "kind": "curiosity",
-      "prompt": "O que o amargurado busca mais que tesouros, na queixa de Jó?",
+      "prompt": "O que Jó diz que os amargurados buscam mais que tesouros?",
       "answer": "A morte, mesmo quando ela não chega.",
       "reference": "Jó 3:21",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 6,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "Que exemplo sem sabor Jó usa na queixa?",
+      "prompt": "Que alimento sem sabor Jó cita na sua queixa?",
       "answer": "A clara do ovo.",
       "reference": "Jó 6:6",
       "wrongs": [
@@ -351,7 +351,7 @@
       "chapter": 11,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "O que Zofar diz do castigo de Jó diante da culpa?",
+      "prompt": "O que Zofar diz que Deus exige de Jó?",
       "answer": "Que Deus exige menos do que a iniquidade merece.",
       "reference": "Jó 11:6",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 12,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "Quem Jó manda consultar, porque eles ensinam?",
+      "prompt": "Em Jó 12, quem Jó manda consultar para aprender?",
       "answer": "Os animais e as aves do céu.",
       "reference": "Jó 12:7",
       "wrongs": [
@@ -426,7 +426,7 @@
       "chapter": 13,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Como Jó chama os amigos?",
+      "prompt": "Em Jó 13, como Jó chama os amigos?",
       "answer": "Inventores de mentira e médicos que não valem nada.",
       "reference": "Jó 13:4",
       "wrongs": [
@@ -546,7 +546,7 @@
       "chapter": 17,
       "verseStart": 14,
       "kind": "subject",
-      "prompt": "Quem Jó chama de pai, mãe e irmã?",
+      "prompt": "Quem ou o que Jó chama de pai, mãe e irmã?",
       "answer": "A corrupção é o pai; os vermes, a mãe e a irmã.",
       "reference": "Jó 17:14",
       "wrongs": [
@@ -681,7 +681,7 @@
       "chapter": 21,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "O que Jó pergunta sobre a vida dos perversos?",
+      "prompt": "Em Jó 21, o que Jó pergunta sobre a vida dos perversos?",
       "answer": "Por que vivem, envelhecem e ainda ficam fortes.",
       "reference": "Jó 21:7",
       "wrongs": [
@@ -817,7 +817,7 @@
       "chapter": 25,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "O que nem as estrelas são diante de Deus, segundo Bildade?",
+      "prompt": "O que as estrelas não são diante de Deus, segundo Bildade?",
       "answer": "Elas não são puras aos olhos dele.",
       "reference": "Jó 25:5",
       "wrongs": [
@@ -997,7 +997,7 @@
       "chapter": 31,
       "verseStart": 40,
       "kind": "curiosity",
-      "prompt": "O que Jó pede que nasça no lugar do trigo?",
+      "prompt": "O que Jó pede que nasça no lugar do trigo e da cevada?",
       "answer": "Cardos no trigo, e joio na cevada.",
       "reference": "Jó 31:40",
       "wrongs": [
@@ -1042,7 +1042,7 @@
       "chapter": 32,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "A que Eliú compara o ventre cheio de palavras?",
+      "prompt": "A que Eliú compara o próprio ventre cheio de palavras?",
       "answer": "A mosto sem respiradouro, como odres novos.",
       "reference": "Jó 32:19",
       "wrongs": [
@@ -1087,7 +1087,7 @@
       "chapter": 34,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "O que Eliú diz que Deus não faz?",
+      "prompt": "Que duas coisas Eliú diz que Deus não faz?",
       "answer": "Não procede impiamente nem perverte o juízo.",
       "reference": "Jó 34:12",
       "wrongs": [
@@ -1132,7 +1132,7 @@
       "chapter": 35,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "Como Eliú descreve o discurso de Jó?",
+      "prompt": "Em Jó 35, como Eliú descreve o discurso de Jó?",
       "answer": "Falou à toa, sem saber o que dizia.",
       "reference": "Jó 35:16",
       "wrongs": [
@@ -1147,7 +1147,7 @@
       "chapter": 36,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "Para que Deus fala ao ouvido do aflito, segundo Eliú?",
+      "prompt": "Para que Deus fala ao ouvido na aflição, segundo Eliú?",
       "answer": "Para a disciplina deles e que se convertam da maldade.",
       "reference": "Jó 36:10",
       "wrongs": [
@@ -1237,7 +1237,7 @@
       "chapter": 38,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "Que limite Deus afirmou a Jó para as ondas do mar?",
+      "prompt": "Que limite Deus pôs às ondas do mar, em Jó?",
       "answer": "Elas vão até um ponto e não passam.",
       "reference": "Jó 38:11",
       "wrongs": [
@@ -1358,7 +1358,7 @@
       "chapter": 41,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Como Deus pergunta se alguém pegaria o leviatã, em Jó?",
+      "prompt": "Com o que Deus pergunta se pegariam o leviatã, em Jó 41?",
       "answer": "Com anzol, ou com uma corda na língua.",
       "reference": "Jó 41:1",
       "wrongs": [
@@ -1403,7 +1403,7 @@
       "chapter": 42,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "Por que a ira de Deus se acendeu contra Elifaz e os dois amigos?",
+      "prompt": "Por que a ira de Deus se acendeu contra Elifaz, Bildade e Zofar?",
       "answer": "Porque não disseram o que era certo sobre Deus, como Jó disse.",
       "reference": "Jó 42:7",
       "wrongs": [
@@ -1448,7 +1448,7 @@
       "chapter": 42,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "O que Deus fez pelos bens de Jó enquanto ele orava?",
+      "prompt": "O que Deus fez por Jó enquanto Jó orava?",
       "answer": "Virou o cativeiro dele e deu o dobro do que possuía.",
       "reference": "Jó 42:10",
       "wrongs": [

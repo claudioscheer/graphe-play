@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "O que o filho deve fazer se pecadores tentarem convencê-lo?",
+      "prompt": "O que o filho deve fazer quando pecadores o tentam, em Provérbios 1?",
       "answer": "Não se deixar convencer por eles.",
       "reference": "Pv 1:10",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 5,
       "verseStart": 15,
       "kind": "subject",
-      "prompt": "De onde o homem deve beber água, nos provérbios, em Provérbios?",
+      "prompt": "De onde o homem deve beber água, em Provérbios 5?",
       "answer": "Da própria fonte e das correntes do seu poço.",
       "reference": "Pv 5:15",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 5,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Como termina o caminho da mulher pervertida?",
+      "prompt": "Como fica o fim da mulher pervertida, em Provérbios 5?",
       "answer": "Fica mais amargo do que o absinto e corta feito espada.",
       "reference": "Pv 5:4",
       "wrongs": [
@@ -276,7 +276,7 @@
       "chapter": 10,
       "verseStart": 26,
       "kind": "subject",
-      "prompt": "A que se compara o preguiçoso para quem o manda?",
+      "prompt": "A que se compara o preguiçoso aos olhos de quem o envia?",
       "answer": "Ao vinagre nos dentes e à fumaça nos olhos.",
       "reference": "Pv 10:26",
       "wrongs": [
@@ -351,7 +351,7 @@
       "chapter": 12,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "O que a mulher virtuosa é para o marido?",
+      "prompt": "O que a mulher virtuosa é para o marido, em Provérbios 12?",
       "answer": "A coroa dele. A que envergonha parece podridão nos ossos.",
       "reference": "Pv 12:4",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 20,
       "verseStart": 17,
       "kind": "curiosity",
-      "prompt": "Como acaba o pão conseguido com mentira?",
+      "prompt": "O que acontece a quem come o pão conseguido com mentira?",
       "answer": "A boca se enche de cascalho.",
       "reference": "Pv 20:17",
       "wrongs": [
@@ -621,7 +621,7 @@
       "chapter": 21,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "Onde é melhor morar do que com mulher briguenta, em Provérbios?",
+      "prompt": "Onde é melhor morar do que com mulher briguenta numa casa ampla?",
       "answer": "Num canto do telhado.",
       "reference": "Pv 21:9",
       "wrongs": [
@@ -636,7 +636,7 @@
       "chapter": 22,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que vale mais do que muita riqueza?",
+      "prompt": "O que vale mais do que muita riqueza, em Provérbios 22?",
       "answer": "Um bom nome. Ser estimado vale mais que riqueza e ouro.",
       "reference": "Pv 22:1",
       "wrongs": [
@@ -666,7 +666,7 @@
       "chapter": 23,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "O que acontece se alguém não tira o olho do que não vale nada?",
+      "prompt": "O que acontece à riqueza em que alguém fixa os olhos, em Provérbios 23?",
       "answer": "Aquilo cria asas e voa ao céu como uma águia.",
       "reference": "Pv 23:5",
       "wrongs": [
@@ -711,7 +711,7 @@
       "chapter": 24,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "A quem se deve socorrer a caminho da morte?",
+      "prompt": "A quem se deve livrar quando está sendo levado para a morte?",
       "answer": "A quem já foi agarrado para ser morto.",
       "reference": "Pv 24:11",
       "wrongs": [
@@ -846,7 +846,7 @@
       "chapter": 28,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "A que se compara a coragem dos justos?",
+      "prompt": "Como ficam os justos, em Provérbios 28?",
       "answer": "Ficam ousados como um leão. O mau foge sem ser perseguido.",
       "reference": "Pv 28:1",
       "wrongs": [
@@ -891,7 +891,7 @@
       "chapter": 30,
       "verseStart": 8,
       "kind": "subject",
-      "prompt": "O que convém pedir, em vez de ser pobre ou rico?",
+      "prompt": "O que Agur pede a Deus, em vez de pobreza ou riqueza?",
       "answer": "O pão da porção de costume, longe da vaidade e da mentira.",
       "reference": "Pv 30:8",
       "wrongs": [
@@ -966,7 +966,7 @@
       "chapter": 31,
       "verseStart": 30,
       "kind": "curiosity",
-      "prompt": "O que é enganoso e vão, ao contrário de temer ao Senhor?",
+      "prompt": "O que é enganoso e vão, em Provérbios 31?",
       "answer": "A beleza e a formosura. Quem teme ao Senhor é louvada.",
       "reference": "Pv 31:30",
       "wrongs": [

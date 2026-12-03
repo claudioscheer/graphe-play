@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "Como a amada se descreve às filhas de Jerusalém?",
+      "prompt": "Como a amada se descreve às filhas de Jerusalém, em Cantares?",
       "answer": "Morena como tenda de Quedar e bela como cortina de Salomão.",
       "reference": "Ct 1:5",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 11,
       "kind": "name",
-      "prompt": "Quem a mãe coroou no dia do casamento, em Cantares?",
+      "prompt": "Quem foi coroado por sua mãe no dia do seu casamento, em Cantares?",
       "answer": "O rei Salomão.",
       "reference": "Ct 3:11",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 6,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "Como o amado chama a única filha da mãe, em Cantares?",
+      "prompt": "Como o amado chama a sulamita, única filha de sua mãe, em Cantares?",
       "answer": "De pomba imaculada.",
       "reference": "Ct 6:9",
       "wrongs": [
@@ -351,7 +351,7 @@
       "chapter": 7,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "Que planta solta perfume junto às portas, em Cantares?",
+      "prompt": "Que planta solta perfume, e o que há às portas, em Cantares?",
       "answer": "As mandrágoras. Há também frutos novos e velhos.",
       "reference": "Ct 7:13",
       "wrongs": [

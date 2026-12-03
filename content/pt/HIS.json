@@ -36,7 +36,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quando a Igreja Católica Romana foi fundada?",
+      "prompt": "A Igreja Católica Romana foi fundada por Cristo? Em que ano foi o cisma?",
       "answer": "Não houve fundação por Cristo. O cisma com o Oriente foi em 1054.",
       "reference": "1054",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "O que os cinco solas da Reforma resumem?",
+      "prompt": "Quais são os cinco solas da Reforma?",
       "answer": "Somente a Escritura, a fé, a graça, Cristo e a glória de Deus.",
       "reference": "Cinco solas",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Maria intercede pelos salvos?",
+      "prompt": "Maria, mãe de Jesus, é mediadora entre Deus e os homens?",
       "answer": "Não. Há um só mediador entre Deus e os homens: Jesus.",
       "reference": "1 Timóteo 2",
       "wrongs": [
@@ -546,7 +546,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem foi Jerônimo?",
+      "prompt": "Quem foi Jerônimo, um dos pais da Igreja?",
       "answer": "Estudioso que traduziu a Bíblia para o latim. Essa tradução é a Vulgata.",
       "reference": "Jerônimo",
       "wrongs": [
@@ -831,7 +831,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Calvino publicou a sigla TULIP?",
+      "prompt": "Calvino publicou a sigla TULIP dos cinco pontos do calvinismo?",
       "answer": "Não. É um resumo posterior dos cinco pontos de Dort.",
       "reference": "TULIP",
       "wrongs": [
@@ -2226,7 +2226,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Por que Belém era conhecida?",
+      "prompt": "Belém era conhecida como o quê?",
       "answer": "Como a cidade de Davi, na Judeia.",
       "reference": "Belém",
       "wrongs": [
@@ -2961,7 +2961,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Onde a lista dos 27 livros do Novo Testamento aparece em 367?",
+      "prompt": "Em que documento de 367 aparece a lista dos 27 livros do Novo Testamento?",
       "answer": "Na carta pascal de Atanásio.",
       "reference": "367",
       "wrongs": [
@@ -3021,7 +3021,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quando Trento fixou os livros a mais do cânon romano?",
+      "prompt": "Quando o Concílio de Trento incluiu os apócrifos no cânon romano?",
       "answer": "Em 1546.",
       "reference": "Trento, 1546",
       "wrongs": [
@@ -3186,7 +3186,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quais eram as cinco grandes sedes no século V?",
+      "prompt": "Quais eram as cinco grandes sedes da igreja no século V?",
       "answer": "Roma, Constantinopla, Alexandria, Antioquia e Jerusalém.",
       "reference": "Sedes",
       "wrongs": [
@@ -3231,7 +3231,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem foram Basílio e os dois Gregórios?",
+      "prompt": "Quem foram Basílio, Gregório de Nissa e Gregório Nazianzeno?",
       "answer": "Bispos do século IV. Defenderam que o Espírito Santo é Deus.",
       "reference": "Capadócios",
       "wrongs": [

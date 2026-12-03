@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "O que Deus será ao redor de Jerusalém?",
+      "prompt": "O que Deus será para Jerusalém, em Zacarias?",
       "answer": "Um muro de fogo e a glória no meio.",
       "reference": "Zc 2:5",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "O que o homem da visão de Zacarias tinha na mão?",
+      "prompt": "O que o homem da visão em Zacarias 2 tinha na mão?",
       "answer": "Um cordel de medir.",
       "reference": "Zc 2:1",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Por que Jerusalém será habitada sem muros?",
+      "prompt": "Por que Jerusalém será habitada sem muros, em Zacarias?",
       "answer": "Por causa da muita gente e dos animais.",
       "reference": "Zc 2:4",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "O que tiram de Josué diante do anjo?",
+      "prompt": "O que tiram de Josué, o sumo sacerdote, e o que Deus faz com a iniquidade dele?",
       "answer": "As vestes sujas, e a iniquidade passa dele.",
       "reference": "Zc 3:4",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem acusava Josué, parado à direita dele?",
+      "prompt": "Quem estava à direita de Josué para acusá-lo, em Zacarias?",
       "answer": "Satanás.",
       "reference": "Zc 3:1",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "Quantos olhos há na pedra posta diante de Josué?",
+      "prompt": "Quantos olhos há na pedra posta diante de Josué, em Zacarias?",
       "answer": "São sete.",
       "reference": "Zc 3:9",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "Como a obra de Zorobabel será feita?",
+      "prompt": "Como a obra de Zorobabel será feita, em Zacarias?",
       "answer": "Não pela força nem pela violência, mas pelo Espírito.",
       "reference": "Zc 4:6",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 9,
       "kind": "name",
-      "prompt": "Quem completa a casa de Deus que ele mesmo fundou, em Zacarias?",
+      "prompt": "Quem fundou e vai completar a casa de Deus, em Zacarias?",
       "answer": "Zorobabel.",
       "reference": "Zc 4:9",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 4,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "Que objeto de ouro Zacarias viu na visão?",
+      "prompt": "Que objeto de ouro Zacarias viu entre as duas oliveiras?",
       "answer": "Um castiçal com sete lâmpadas.",
       "reference": "Zc 4:2",
       "wrongs": [
@@ -456,7 +456,7 @@
       "chapter": 8,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "Quem vai brincar nas ruas de Jerusalém?",
+      "prompt": "Quem vai brincar nas ruas de Jerusalém, em Zacarias?",
       "answer": "Meninos e meninas.",
       "reference": "Zc 8:5",
       "wrongs": [
@@ -486,7 +486,7 @@
       "chapter": 9,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "Como o rei chega até a filha de Sião?",
+      "prompt": "Como o rei anunciado por Zacarias chega à filha de Sião?",
       "answer": "Justo e Salvador, pobre, montado num jumentinho.",
       "reference": "Zc 9:9",
       "wrongs": [
@@ -576,7 +576,7 @@
       "chapter": 10,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "O que Zacarias manda pedir a Deus na estação?",
+      "prompt": "O que Zacarias manda pedir a Deus na estação própria?",
       "answer": "A chuva serôdia.",
       "reference": "Zc 10:1",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 10,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "O que sairá de Judá junto com o opressor?",
+      "prompt": "Que três coisas sairão de Judá, em Zacarias?",
       "answer": "A pedra de esquina, a estaca e o arco de guerra.",
       "reference": "Zc 10:4",
       "wrongs": [
@@ -606,7 +606,7 @@
       "chapter": 11,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "O que o pastor fez com a vara Graça?",
+      "prompt": "O que o pastor fez com a vara Graça, em Zacarias?",
       "answer": "Quebrou-a e desfez a aliança com os povos.",
       "reference": "Zc 11:10",
       "wrongs": [
@@ -666,7 +666,7 @@
       "chapter": 12,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "Por quem a casa de Davi fará pranto?",
+      "prompt": "Por quem a casa de Davi fará pranto, em Zacarias?",
       "answer": "Por aquele a quem traspassaram.",
       "reference": "Zc 12:10",
       "wrongs": [
@@ -681,7 +681,7 @@
       "chapter": 12,
       "verseStart": 11,
       "kind": "place",
-      "prompt": "Qual vale Zacarias usa para comparar o pranto?",
+      "prompt": "Qual vale Zacarias usa para comparar o pranto em Jerusalém?",
       "answer": "O vale de Megido.",
       "reference": "Zc 12:11",
       "wrongs": [
@@ -696,7 +696,7 @@
       "chapter": 12,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "O que Jerusalém será para as nações?",
+      "prompt": "O que Jerusalém será para as nações, em Zacarias?",
       "answer": "Uma pedra pesada, que despedaça quem a carrega.",
       "reference": "Zc 12:3",
       "wrongs": [
@@ -711,7 +711,7 @@
       "chapter": 12,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "Como ficará o mais fraco em Jerusalém?",
+      "prompt": "Como ficará o mais fraco em Jerusalém, em Zacarias?",
       "answer": "Ficará como Davi.",
       "reference": "Zc 12:8",
       "wrongs": [
@@ -741,7 +741,7 @@
       "chapter": 13,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "O que será aberto para a casa de Davi?",
+      "prompt": "O que será aberto para a casa de Davi, em Zacarias?",
       "answer": "Uma fonte contra o pecado e a imundícia.",
       "reference": "Zc 13:1",
       "wrongs": [
@@ -756,7 +756,7 @@
       "chapter": 13,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "Onde o homem de Zacarias diz que foi ferido?",
+      "prompt": "Onde foi ferido o homem de que fala Zacarias 13?",
       "answer": "Na casa dos seus amigos.",
       "reference": "Zc 13:6",
       "wrongs": [

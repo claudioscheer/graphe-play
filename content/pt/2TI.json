@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "Que espírito Deus deu, em vez do temor?",
+      "prompt": "Em 2 Timóteo, que espírito Deus deu em vez do temor?",
       "answer": "Fortaleza, amor e moderação.",
       "reference": "2Tm 1:7",
       "wrongs": [
@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "O que Timóteo deve fazer com o dom de Deus?",
+      "prompt": "O que Timóteo deve fazer com o dom de Deus, e de quem o recebeu, em 2 Timóteo?",
       "answer": "Despertá-lo, pois veio pela imposição das mãos de Paulo.",
       "reference": "2Tm 1:6",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 17,
       "kind": "name",
-      "prompt": "De quem a palavra se espalha como gangrena?",
+      "prompt": "De quem é a palavra que se espalha como gangrena?",
       "answer": "De Himeneu e de Fileto.",
       "reference": "2Tm 2:17",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "Quando Paulo diz que alguém é coroado?",
+      "prompt": "Quando Paulo diz que alguém é coroado, em 2 Timóteo 2?",
       "answer": "Se militar legitimamente.",
       "reference": "2Tm 2:5",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "Além de ouro e prata, que vasos há numa casa grande?",
+      "prompt": "Em 2 Timóteo, além de ouro e prata, que vasos há numa casa grande?",
       "answer": "Os de pau e os de barro.",
       "reference": "2Tm 2:20",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "O que Paulo pede que Timóteo faça com a palavra?",
+      "prompt": "O que Paulo pede que Timóteo faça com a palavra de Deus?",
       "answer": "Que a pregue, a tempo e fora de tempo.",
       "reference": "2Tm 4:2",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 4,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que Paulo diz que já completou?",
+      "prompt": "Como Paulo resume a própria vida, em 2 Timóteo 4?",
       "answer": "Combateu o bom combate, acabou a carreira e guardou a fé.",
       "reference": "2Tm 4:7",
       "wrongs": [

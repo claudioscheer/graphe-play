@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 22,
       "kind": "subject",
-      "prompt": "O que não basta fazer com a palavra, segundo Tiago?",
+      "prompt": "O que Tiago diz que se deve ser diante da palavra?",
       "answer": "Não ser somente ouvinte, mas cumpridor dela.",
       "reference": "Tg 1:22",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 25,
       "kind": "name",
-      "prompt": "Qual mulher foi justificada ao recolher os emissários?",
+      "prompt": "Qual mulher foi justificada ao recolher os emissários, em Tiago?",
       "answer": "Raabe.",
       "reference": "Tg 2:25",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "O que o rico usava ao entrar no ajuntamento?",
+      "prompt": "O que o rico usava ao entrar no ajuntamento, em Tiago?",
       "answer": "Anel de ouro e trajes preciosos.",
       "reference": "Tg 2:2",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "Qual membro pequeno se gloria de grandes coisas?",
+      "prompt": "Qual membro pequeno do corpo se gloria de grandes coisas?",
       "answer": "A língua.",
       "reference": "Tg 3:5",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "O que se coloca na boca dos cavalos para guiá-los?",
+      "prompt": "O que Tiago diz que se coloca na boca dos cavalos para guiá-los?",
       "answer": "Um freio.",
       "reference": "Tg 3:3",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 5,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "Até quando os irmãos devem ter paciência?",
+      "prompt": "Até quando os irmãos a quem Tiago escreve devem ter paciência?",
       "answer": "Até a vinda do Senhor.",
       "reference": "Tg 5:7",
       "wrongs": [
@@ -276,7 +276,7 @@
       "chapter": 5,
       "verseStart": 17,
       "kind": "curiosity",
-      "prompt": "Quanto tempo a terra ficou sem chuva após a oração de Elias?",
+      "prompt": "Quanto tempo a terra ficou sem chuva após a oração de Elias, em Tiago?",
       "answer": "Três anos e seis meses.",
       "reference": "Tg 5:17",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem escreveu Tiago?",
+      "prompt": "Quem escreveu o livro de Tiago?",
       "answer": "Tiago, irmão do Senhor.",
       "reference": "Tiago",
       "wrongs": [

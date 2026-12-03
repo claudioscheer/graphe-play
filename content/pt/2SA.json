@@ -7,7 +7,7 @@
       "verseStart": 15,
       "verseEnd": 16,
       "kind": "subject",
-      "prompt": "O que Davi fez com quem disse ter matado o ungido?",
+      "prompt": "O que Davi fez com o amalequita que disse ter matado Saul?",
       "answer": "Mandou matá-lo.",
       "reference": "2Sm 1:15-16",
       "wrongs": [
@@ -38,7 +38,7 @@
       "verseStart": 5,
       "verseEnd": 10,
       "kind": "curiosity",
-      "prompt": "O que o rapaz trouxe a Davi, tirado de Saul?",
+      "prompt": "O que o amalequita tirou de Saul e trouxe a Davi?",
       "answer": "A coroa e o bracelete.",
       "reference": "2Sm 1:5-10",
       "wrongs": [
@@ -160,7 +160,7 @@
       "verseStart": 15,
       "verseEnd": 16,
       "kind": "place",
-      "prompt": "Até onde Paltiel acompanhou a mulher, chorando?",
+      "prompt": "Até onde Paltiel acompanhou Mical, chorando?",
       "answer": "Até Baurim.",
       "reference": "2Sm 3:15-16",
       "wrongs": [
@@ -402,7 +402,7 @@
       "verseStart": 12,
       "verseEnd": 13,
       "kind": "curiosity",
-      "prompt": "Quem Deus disse que edificaria a casa do nome dele, em 2 Samuel?",
+      "prompt": "Quem Deus disse que edificaria uma casa ao nome do Senhor, em 2 Samuel?",
       "answer": "O descendente que viria depois de Davi.",
       "reference": "2Sm 7:12-13",
       "wrongs": [
@@ -554,7 +554,7 @@
       "chapter": 10,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "O que Hanum fez com os servos de Davi?",
+      "prompt": "O que Hanum fez com os servos de Davi, em 2 Samuel?",
       "answer": "Raspou metade da barba e cortou metade das vestes.",
       "reference": "2Sm 10:4",
       "wrongs": [
@@ -569,7 +569,7 @@
       "chapter": 10,
       "verseStart": 2,
       "kind": "name",
-      "prompt": "A quem Davi enviou consoladores, filho de Naás?",
+      "prompt": "A qual filho de Naás Davi enviou consoladores?",
       "answer": "A Hanum.",
       "reference": "2Sm 10:2",
       "wrongs": [
@@ -767,7 +767,7 @@
       "chapter": 13,
       "verseStart": 23,
       "kind": "place",
-      "prompt": "Onde Absalão fez a tosquia e convidou os filhos do rei?",
+      "prompt": "Onde Absalão fez a tosquia e convidou os filhos de Davi?",
       "answer": "Em Baal-Hazor, junto a Efraim.",
       "reference": "2Sm 13:23",
       "wrongs": [
@@ -797,7 +797,7 @@
       "chapter": 14,
       "verseStart": 23,
       "kind": "subject",
-      "prompt": "O que Joabe fez depois que Davi cedeu sobre Absalão?",
+      "prompt": "O que Joabe fez depois que Davi permitiu a volta de Absalão?",
       "answer": "Foi a Gesur e trouxe Absalão a Jerusalém.",
       "reference": "2Sm 14:23",
       "wrongs": [
@@ -812,7 +812,7 @@
       "chapter": 14,
       "verseStart": 19,
       "kind": "name",
-      "prompt": "Quem mandou a mulher esperta falar a Davi sobre Absalão?",
+      "prompt": "Quem mandou a mulher de Tecoa falar a Davi sobre Absalão?",
       "answer": "Joabe.",
       "reference": "2Sm 14:19",
       "wrongs": [
@@ -827,7 +827,7 @@
       "chapter": 14,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "De que cidade era a mulher esperta enviada ao rei, em 2 Samuel?",
+      "prompt": "De que cidade era a mulher esperta enviada a Davi, em 2 Samuel?",
       "answer": "De Tecoa.",
       "reference": "2Sm 14:2",
       "wrongs": [
@@ -1128,7 +1128,7 @@
       "chapter": 19,
       "verseStart": 31,
       "kind": "place",
-      "prompt": "De onde Barzilai desceu para acompanhar o rei?",
+      "prompt": "De onde Barzilai desceu para acompanhar Davi?",
       "answer": "De Rogelim.",
       "reference": "2Sm 19:31",
       "wrongs": [
@@ -1158,7 +1158,7 @@
       "chapter": 20,
       "verseStart": 22,
       "kind": "subject",
-      "prompt": "Como a cidade entregou Seba, filho de Bicri?",
+      "prompt": "Como a cidade de Abel de Bete-Maaca entregou Seba, filho de Bicri?",
       "answer": "Cortaram a cabeça dele e a lançaram a Joabe.",
       "reference": "2Sm 20:22",
       "wrongs": [
@@ -1204,7 +1204,7 @@
       "chapter": 20,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "O que Davi fez com as dez concubinas deixadas na casa?",
+      "prompt": "O que Davi fez com as dez concubinas deixadas em sua casa?",
       "answer": "Pôs-as numa casa guardada e não foi mais até elas.",
       "reference": "2Sm 20:3",
       "wrongs": [
@@ -1234,7 +1234,7 @@
       "chapter": 21,
       "verseStart": 10,
       "kind": "name",
-      "prompt": "Quem não deixou as aves pousarem nos corpos, em 2 Samuel?",
+      "prompt": "Quem não deixou as aves pousarem nos corpos dos sete enforcados?",
       "answer": "Rispa, filha de Aiá.",
       "reference": "2Sm 21:10",
       "wrongs": [
@@ -1430,7 +1430,7 @@
       "chapter": 24,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "Quanto prata Davi pagou pelo terreno e pelos animais?",
+      "prompt": "Quanto Davi pagou a Araúna pela eira e pelos bois, em 2 Samuel?",
       "answer": "Cinquenta siclos de prata, sem aceitar de graça.",
       "reference": "2Sm 24:24",
       "wrongs": [

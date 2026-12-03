@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem viu a revelação que abre Habacuque?",
+      "prompt": "Quem viu a revelação que abre o livro de Habacuque?",
       "answer": "O profeta Habacuque.",
       "reference": "Hc 1:1",
       "wrongs": [
@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "A que o opressor oferece incenso, em Habacuque?",
+      "prompt": "A que o opressor caldeu oferece incenso, em Habacuque?",
       "answer": "À sua varredoura.",
       "reference": "Hc 1:16",
       "wrongs": [

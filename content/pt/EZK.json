@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Quais rostos tinha cada ser vivo da visão, em Ezequiel?",
+      "prompt": "Quais rostos tinham os seres vivos que Ezequiel viu junto ao rio Quebar?",
       "answer": "De homem, de leão, de boi e de águia.",
       "wrongs": [
         "De cavalo, de urso, de peixe e de serpente.",
@@ -321,7 +321,7 @@
       "chapter": 7,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "O que Ezequiel anunciou à terra de Israel?",
+      "prompt": "O que Ezequiel anunciou à terra de Israel, em Ezequiel 7?",
       "answer": "Que o fim vinha sobre os quatro cantos.",
       "wrongs": [
         "Que a chuva vinha sobre os campos do norte.",
@@ -471,7 +471,7 @@
       "chapter": 10,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "O que o homem de linho devia espalhar na cidade, em Ezequiel?",
+      "prompt": "O que o homem de linho devia espalhar sobre Jerusalém, em Ezequiel?",
       "answer": "Brasas acesas tiradas de entre os querubins.",
       "wrongs": [
         "Cinzas tiradas de entre os querubins.",
@@ -501,7 +501,7 @@
       "chapter": 10,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Quais eram os quatro rostos de cada querubim, em Ezequiel?",
+      "prompt": "Quais eram os quatro rostos de cada querubim que Ezequiel viu no templo?",
       "answer": "De querubim, de homem, de leão e de águia.",
       "wrongs": [
         "De boi, de serpente, de carneiro e de pomba.",
@@ -561,7 +561,7 @@
       "chapter": 11,
       "verseStart": 23,
       "kind": "place",
-      "prompt": "Para onde subiu a glória de Deus ao deixar a cidade, em Ezequiel?",
+      "prompt": "Para onde subiu a glória de Deus ao deixar Jerusalém, em Ezequiel?",
       "answer": "Para o monte que fica a leste da cidade.",
       "wrongs": [
         "Para o monte que fica a oeste da cidade.",
@@ -696,7 +696,7 @@
       "chapter": 14,
       "verseStart": 21,
       "kind": "curiosity",
-      "prompt": "Quais quatro males Deus mandaria a Jerusalém?",
+      "prompt": "Quais quatro males Deus mandaria a Jerusalém, em Ezequiel?",
       "answer": "Espada, fome, feras e peste.",
       "wrongs": [
         "Seca, gafanhoto, granizo e trevas.",
@@ -726,7 +726,7 @@
       "chapter": 15,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "A que Deus comparou os moradores de Jerusalém?",
+      "prompt": "A que Deus comparou os moradores de Jerusalém, em Ezequiel?",
       "answer": "À árvore da videira, entregue ao fogo.",
       "wrongs": [
         "Ao cedro do Líbano, guardado para o templo.",
@@ -756,7 +756,7 @@
       "chapter": 16,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "O que fizeram com Jerusalém no dia em que nasceu?",
+      "prompt": "O que fizeram com Jerusalém ao nascer, na parábola de Ezequiel?",
       "answer": "Largaram-na no campo, e ninguém cuidou dela.",
       "wrongs": [
         "Banharam-na no palácio, e ninguém a viu.",
@@ -771,7 +771,7 @@
       "chapter": 16,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "De onde a parábola diz que Jerusalém veio?",
+      "prompt": "De onde a parábola de Ezequiel diz que Jerusalém veio?",
       "answer": "Da terra de Canaã, de pai amorreu e mãe heteia.",
       "wrongs": [
         "Da terra do Egito, de pai hebreu e mãe midianita.",
@@ -786,7 +786,7 @@
       "chapter": 16,
       "verseStart": 46,
       "kind": "curiosity",
-      "prompt": "Quem eram as irmãs de Jerusalém na parábola?",
+      "prompt": "Quem eram as irmãs de Jerusalém, na parábola de Ezequiel?",
       "answer": "Samaria, a mais velha, e Sodoma, a mais nova.",
       "wrongs": [
         "Damasco, a mais velha, e Tiro, a mais nova.",
@@ -801,7 +801,7 @@
       "chapter": 16,
       "verseStart": 60,
       "kind": "curiosity",
-      "prompt": "Que aliança Deus prometeu fazer com Jerusalém?",
+      "prompt": "Que aliança Deus prometeu fazer com Jerusalém, em Ezequiel?",
       "answer": "Uma aliança eterna.",
       "wrongs": [
         "Uma aliança de um ano.",
@@ -846,7 +846,7 @@
       "chapter": 17,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "A quem o rei rebelde pediu cavalos e tropas, em Ezequiel?",
+      "prompt": "A quem o rei rebelde de Judá pediu cavalos e tropas, em Ezequiel?",
       "answer": "Ao Egito.",
       "wrongs": [
         "À Assíria.",
@@ -921,7 +921,7 @@
       "chapter": 19,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "A que a mãe dos príncipes de Israel foi comparada?",
+      "prompt": "A que a mãe dos príncipes de Israel foi comparada, em Ezequiel 19?",
       "answer": "A uma leoa, deitada no meio dos leões.",
       "wrongs": [
         "A uma águia, pousada no alto do cedro.",
@@ -951,7 +951,7 @@
       "chapter": 19,
       "verseStart": 9,
       "kind": "place",
-      "prompt": "Para onde levaram o segundo leãozinho, em Ezequiel?",
+      "prompt": "A quem levaram o leãozinho que devastou cidades, em Ezequiel?",
       "answer": "Ao rei da Babilônia, fechado numa jaula.",
       "wrongs": [
         "Ao rei do Egito, solto num campo.",
@@ -966,7 +966,7 @@
       "chapter": 19,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "A que planta a mãe dos príncipes também se parecia, em Ezequiel?",
+      "prompt": "A que planta a mãe dos príncipes de Israel se parecia, em Ezequiel?",
       "answer": "A uma videira plantada junto da água.",
       "wrongs": [
         "A um cedro plantado no alto do Líbano.",
@@ -996,7 +996,7 @@
       "chapter": 20,
       "verseStart": 35,
       "kind": "place",
-      "prompt": "Onde Deus disse que julgaria Israel face a face?",
+      "prompt": "Onde Deus disse que julgaria Israel face a face, em Ezequiel?",
       "answer": "No deserto dos povos.",
       "wrongs": [
         "No templo de Jerusalém.",
@@ -1011,7 +1011,7 @@
       "chapter": 20,
       "verseStart": 29,
       "kind": "curiosity",
-      "prompt": "Que nome ficou no alto onde Israel sacrificava?",
+      "prompt": "Que nome tinha o alto onde Israel sacrificava, em Ezequiel?",
       "answer": "Bamá.",
       "wrongs": [
         "Betel.",
@@ -1026,7 +1026,7 @@
       "chapter": 20,
       "verseStart": 26,
       "kind": "curiosity",
-      "prompt": "Quem Israel fazia passar pelo fogo, em Ezequiel?",
+      "prompt": "O que Israel fazia passar pelo fogo, em Ezequiel?",
       "answer": "Tudo o que abre a madre.",
       "wrongs": [
         "Tudo o que é estrangeiro.",
@@ -1086,7 +1086,7 @@
       "chapter": 21,
       "verseStart": 26,
       "kind": "curiosity",
-      "prompt": "O que devia ser tirado do príncipe de Israel?",
+      "prompt": "O que devia ser tirado do príncipe de Israel, em Ezequiel?",
       "answer": "O diadema e a coroa.",
       "wrongs": [
         "O manto e o cajado.",
@@ -1206,7 +1206,7 @@
       "chapter": 24,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Ezequiel devia pôr com água na parábola?",
+      "prompt": "O que Ezequiel devia pôr ao fogo?",
       "answer": "Uma panela com água.",
       "wrongs": [
         "Uma cesta com frutas.",
@@ -1266,7 +1266,7 @@
       "chapter": 25,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "O que Deus faria com a terra de Amom, em Ezequiel?",
+      "prompt": "A quem Deus entregaria a terra de Amom, em Ezequiel?",
       "answer": "Entregaria essa terra aos povos do oriente.",
       "wrongs": [
         "Entregaria essa terra aos reis do sul.",
@@ -1341,7 +1341,7 @@
       "chapter": 26,
       "verseStart": 14,
       "kind": "subject",
-      "prompt": "O que Ezequiel anunciou sobre o futuro da cidade de Tiro?",
+      "prompt": "Que fim Ezequiel anunciou para a cidade de Tiro?",
       "answer": "Que ela nunca mais seria reconstruída.",
       "wrongs": [
         "Que ela nunca mais seria cercada.",
@@ -1791,7 +1791,7 @@
       "chapter": 33,
       "verseStart": 22,
       "kind": "curiosity",
-      "prompt": "O que mudou na boca de Ezequiel pela manhã?",
+      "prompt": "O que aconteceu com a boca de Ezequiel pela manhã?",
       "answer": "Ela abriu, e ele não ficou mais calado.",
       "wrongs": [
         "Ela secou, e ele não falou mais nada.",
@@ -1806,7 +1806,7 @@
       "chapter": 34,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "O que havia de errado com os pastores de Israel, em Ezequiel?",
+      "prompt": "O que havia de errado com os pastores de Israel, em Ezequiel 34?",
       "answer": "Cuidavam de si mesmos e não das ovelhas.",
       "wrongs": [
         "Cuidavam de si mesmos e não do gado.",
@@ -1821,7 +1821,7 @@
       "chapter": 34,
       "verseStart": 23,
       "kind": "name",
-      "prompt": "Quem Deus levantaria como pastor de Israel?",
+      "prompt": "Quem Deus levantaria como pastor de Israel, em Ezequiel?",
       "answer": "Davi, servo de Deus.",
       "wrongs": [
         "Saul, servo de Deus.",
@@ -1851,7 +1851,7 @@
       "chapter": 34,
       "verseStart": 25,
       "kind": "curiosity",
-      "prompt": "Que acordo Deus faria com as ovelhas de Israel?",
+      "prompt": "Que acordo Deus faria com as ovelhas de Israel, em Ezequiel?",
       "answer": "Uma aliança de paz.",
       "wrongs": [
         "Uma aliança de sangue.",
@@ -1866,7 +1866,7 @@
       "chapter": 35,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Deus faria com o monte de Seir?",
+      "prompt": "O que Deus faria com o monte de Seir, em Ezequiel?",
       "answer": "O faria em maior desolação.",
       "wrongs": [
         "O faria em chamas e cinzas.",
@@ -1896,7 +1896,7 @@
       "chapter": 35,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "Por que o sangue perseguiria o monte de Seir?",
+      "prompt": "Por que o sangue perseguiria o monte de Seir, em Ezequiel?",
       "answer": "Porque esse monte não odiou o sangue.",
       "wrongs": [
         "Porque esse monte não guardou o ouro.",
@@ -1926,7 +1926,7 @@
       "chapter": 36,
       "verseStart": 26,
       "kind": "subject",
-      "prompt": "O que Israel receberia no lugar do coração de pedra?",
+      "prompt": "O que Israel receberia no lugar do coração de pedra, em Ezequiel 36?",
       "answer": "Um coração de carne e um espírito novo.",
       "wrongs": [
         "Um coração de bronze e um espírito mudo.",
@@ -2062,7 +2062,7 @@
       "chapter": 38,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Contra quem Deus falou, da terra de Magogue?",
+      "prompt": "Contra qual chefe da terra de Magogue Deus falou?",
       "answer": "Contra Gogue, chefe de Meseque e Tubal.",
       "wrongs": [
         "Contra o faraó, chefe de Zoã e de Nofe.",
@@ -2212,7 +2212,7 @@
       "chapter": 40,
       "verseStart": 6,
       "kind": "place",
-      "prompt": "Para que lado ficava a primeira porta do templo, em Ezequiel?",
+      "prompt": "Para que lado ficava a porta que Ezequiel viu primeiro na visão?",
       "answer": "Para o oriente.",
       "wrongs": [
         "Para o norte.",
@@ -2227,7 +2227,7 @@
       "chapter": 40,
       "verseStart": 41,
       "kind": "curiosity",
-      "prompt": "Quantas mesas havia junto à porta para os sacrifícios, em Ezequiel?",
+      "prompt": "Quantas mesas havia junto à porta norte para os sacrifícios, em Ezequiel?",
       "answer": "Oito mesas.",
       "wrongs": [
         "Quatro mesas.",
@@ -2377,7 +2377,7 @@
       "chapter": 43,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "Qual era o tamanho do altar, de um lado ao outro, na visão de Ezequiel?",
+      "prompt": "Qual era o tamanho do altar de holocaustos, na visão de Ezequiel?",
       "answer": "Doze côvados, e era quadrado.",
       "wrongs": [
         "Oito côvados, e era oval.",
@@ -2528,7 +2528,7 @@
       "chapter": 46,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Quando abria a porta de dentro virada para o oriente, em Ezequiel?",
+      "prompt": "Quando se abria a porta interna voltada para o oriente, em Ezequiel?",
       "answer": "No sábado e no dia de lua nova.",
       "wrongs": [
         "Todo dia, de manhã e de tarde.",
@@ -2648,7 +2648,7 @@
       "chapter": 47,
       "verseStart": 22,
       "kind": "curiosity",
-      "prompt": "Quem herdaria a terra junto com os filhos de Israel?",
+      "prompt": "Quem herdaria a terra junto com os filhos de Israel, em Ezequiel?",
       "answer": "O estrangeiro que tivesse filhos entre eles.",
       "wrongs": [
         "O estrangeiro que tivesse terras entre eles.",
@@ -2678,7 +2678,7 @@
       "chapter": 48,
       "verseStart": 11,
       "kind": "name",
-      "prompt": "Quem eram os sacerdotes santificados da oferta, em Ezequiel?",
+      "prompt": "Quem eram os sacerdotes santificados para a oferta, em Ezequiel?",
       "answer": "Os filhos de Zadoque.",
       "wrongs": [
         "Os filhos de Eli.",
@@ -2708,7 +2708,7 @@
       "chapter": 48,
       "verseStart": 35,
       "kind": "curiosity",
-      "prompt": "Quantas canas a cidade teria ao redor, na visão de Ezequiel?",
+      "prompt": "Quantos côvados a cidade teria ao redor, na visão de Ezequiel?",
       "answer": "Dezoito mil.",
       "wrongs": [
         "Doze mil.",

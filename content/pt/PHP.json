@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "A quem ficou claro que Paulo estava preso por Cristo?",
+      "prompt": "A quem ficou claro que Paulo estava preso por Cristo, na carta aos Filipenses?",
       "answer": "A toda a guarda pretoriana e a todos os demais lugares.",
       "reference": "Fp 1:13",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 2,
       "kind": "name",
-      "prompt": "Quem Paulo pede que pensem do mesmo modo?",
+      "prompt": "Quem Paulo pede que pensem do mesmo modo, em Filipenses 4?",
       "answer": "Evódia e Síntique.",
       "reference": "Fp 4:2",
       "wrongs": [

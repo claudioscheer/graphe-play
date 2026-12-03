@@ -203,7 +203,7 @@
       "chapter": 4,
       "verseStart": 46,
       "kind": "name",
-      "prompt": "Quem tinha um filho doente em Cafarnaum?",
+      "prompt": "Quem tinha um filho doente em Cafarnaum, em João?",
       "answer": "Um oficial do rei.",
       "reference": "Jo 4:46",
       "wrongs": [
@@ -293,7 +293,7 @@
       "chapter": 6,
       "verseStart": 35,
       "kind": "subject",
-      "prompt": "O que Jesus disse ser para quem vem a ele?",
+      "prompt": "O que Jesus disse ser para quem vem a ele, em João 6?",
       "answer": "O pão da vida.",
       "reference": "Jo 6:35",
       "wrongs": [
@@ -353,7 +353,7 @@
       "chapter": 7,
       "verseStart": 37,
       "kind": "subject",
-      "prompt": "O que Jesus gritou no último dia da festa dos Tabernáculos?",
+      "prompt": "O que Jesus gritou no último dia da festa, em João 7?",
       "answer": "Que quem tivesse sede viesse a ele beber.",
       "reference": "Jo 7:37",
       "wrongs": [
@@ -444,7 +444,7 @@
       "chapter": 8,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "Para onde Jesus foi antes de voltar ao templo, na manhã da adúltera?",
+      "prompt": "Para onde Jesus foi antes de voltar ao templo, em João 8?",
       "answer": "Para o monte das Oliveiras.",
       "reference": "Jo 8:1",
       "wrongs": [
@@ -549,7 +549,7 @@
       "chapter": 10,
       "verseStart": 41,
       "kind": "name",
-      "prompt": "Quem, além do Jordão, disseram ter falado a verdade sobre Jesus?",
+      "prompt": "Quem o povo além do Jordão dizia ter falado a verdade sobre Jesus?",
       "answer": "João.",
       "reference": "Jo 10:41",
       "wrongs": [
@@ -609,7 +609,7 @@
       "chapter": 11,
       "verseStart": 16,
       "kind": "name",
-      "prompt": "Quem chamou os outros para irem morrer com Jesus?",
+      "prompt": "Quem chamou os discípulos para irem morrer com Jesus, em João 11?",
       "answer": "Tomé, também chamado Dídimo.",
       "reference": "Jo 11:16",
       "wrongs": [
@@ -654,7 +654,7 @@
       "chapter": 12,
       "verseStart": 13,
       "kind": "subject",
-      "prompt": "Como a multidão recebeu Jesus na chegada a Jerusalém?",
+      "prompt": "Como a multidão recebeu Jesus na chegada a Jerusalém, em João?",
       "answer": "Saiu com ramos e aclamou o rei de Israel.",
       "reference": "Jo 12:13",
       "wrongs": [
@@ -924,7 +924,7 @@
       "chapter": 17,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que é a vida eterna, na oração de Jesus?",
+      "prompt": "O que é a vida eterna, na oração de Jesus em João 17?",
       "answer": "Conhecer o único Deus verdadeiro e a Jesus Cristo, a quem ele enviou.",
       "reference": "Jo 17:3",
       "wrongs": [

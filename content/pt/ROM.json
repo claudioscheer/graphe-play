@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 23,
       "kind": "curiosity",
-      "prompt": "Por que figura as pessoas trocaram a glória de Deus, em Romanos?",
+      "prompt": "Por qual imagem as pessoas trocaram a glória de Deus, em Romanos?",
       "answer": "Pela imagem de homem corruptível, de aves, de quadrúpedes e de répteis.",
       "reference": "Rm 1:23",
       "wrongs": [
@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 29,
       "kind": "subject",
-      "prompt": "Quem Deus elogia como judeu?",
+      "prompt": "Quem é o judeu que Deus elogia, em Romanos?",
       "answer": "Quem o é por dentro, no coração, e não por regra escrita.",
       "reference": "Rm 2:29",
       "wrongs": [
@@ -276,7 +276,7 @@
       "chapter": 6,
       "verseStart": 23,
       "kind": "curiosity",
-      "prompt": "Qual é o salário do pecado, segundo Paulo?",
+      "prompt": "Qual é o salário do pecado e como se obtém a vida eterna, em Romanos 6?",
       "answer": "A morte. O dom gratuito de Deus é a vida eterna.",
       "reference": "Rm 6:23",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 7,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "A lei é algo ruim, segundo Paulo?",
+      "prompt": "A lei de Moisés é algo ruim, segundo Paulo?",
       "answer": "Não. A lei é santa, e o mandamento é santo, justo e bom.",
       "reference": "Rm 7:12",
       "wrongs": [
@@ -336,7 +336,7 @@
       "chapter": 8,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Quem vive pelo Espírito, em Jesus, está condenado?",
+      "prompt": "Há condenação para quem está em Cristo Jesus, em Romanos?",
       "answer": "Não. Para essa pessoa não existe condenação.",
       "reference": "Rm 8:1",
       "wrongs": [
@@ -427,7 +427,7 @@
       "chapter": 9,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "Qual filho serviria o outro, na palavra citada por Paulo?",
+      "prompt": "Na palavra citada por Paulo em Romanos 9, quem servirá a quem?",
       "answer": "O maior servirá ao menor.",
       "reference": "Rm 9:12",
       "wrongs": [
@@ -502,7 +502,7 @@
       "chapter": 11,
       "verseStart": 2,
       "kind": "name",
-      "prompt": "Quem falou a Deus contra Israel, no caso que Paulo lembra?",
+      "prompt": "Quem, em Romanos 11, falou a Deus contra Israel?",
       "answer": "Elias.",
       "reference": "Rm 11:2",
       "wrongs": [
@@ -547,7 +547,7 @@
       "chapter": 12,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que Paulo pede, pela compaixão de Deus, que se entregue a Deus?",
+      "prompt": "O que Paulo pede que os cristãos ofereçam a Deus, em Romanos?",
       "answer": "Os corpos, em sacrifício vivo, santo e agradável a Deus.",
       "reference": "Rm 12:1",
       "wrongs": [
@@ -607,7 +607,7 @@
       "chapter": 13,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que Paulo manda entregar a cada um, conforme o caso?",
+      "prompt": "O que Paulo manda entregar a cada um, em Romanos?",
       "answer": "Tributo, imposto, temor e honra.",
       "reference": "Rm 13:7",
       "wrongs": [
@@ -622,7 +622,7 @@
       "chapter": 13,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "O que Paulo diz que cumpre a lei no trato com o próximo?",
+      "prompt": "O que Paulo diz que cumpre a lei de Moisés no trato com o próximo, em Romanos?",
       "answer": "O amor, pois ele não machuca ninguém.",
       "reference": "Rm 13:10",
       "wrongs": [
@@ -682,7 +682,7 @@
       "chapter": 15,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que os fortes devem fazer com os fracos, em Romanos?",
+      "prompt": "O que os fortes na fé devem fazer com os fracos, em Romanos?",
       "answer": "Suportar as fraquezas dos fracos e não agradar a si mesmos.",
       "reference": "Rm 15:1",
       "wrongs": [
@@ -712,7 +712,7 @@
       "chapter": 15,
       "verseStart": 25,
       "kind": "place",
-      "prompt": "Aonde Paulo ia para ajudar o povo de Deus?",
+      "prompt": "Aonde Paulo ia para ajudar o povo de Deus, em Romanos?",
       "answer": "A Jerusalém.",
       "reference": "Rm 15:25",
       "wrongs": [
@@ -742,7 +742,7 @@
       "chapter": 16,
       "verseStart": 17,
       "kind": "subject",
-      "prompt": "O que Paulo pede quanto a quem causa divisão, em Romanos?",
+      "prompt": "O que Paulo pede que a igreja faça com quem causa divisão, em Romanos?",
       "answer": "Que a igreja tome cuidado e se afaste dessa gente.",
       "reference": "Rm 16:17",
       "wrongs": [

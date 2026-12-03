@@ -8,9 +8,7 @@ Estudo da Bíblia com flashcards, quiz e memorização de versículos. Parte do 
 
 ## Links
 
-Estes dois endereços são placeholders. Troque quando as páginas existirem.
-
-- **Google Play:** [Baixar o app](PLAY_STORE_URL)
+- **Google Play:** [Baixar o app](https://play.google.com/store/apps/details?id=br.com.graphe.play)
 - **Funções:** [graphe.com.br/play](https://graphe.com.br/play)
 
 ## O app

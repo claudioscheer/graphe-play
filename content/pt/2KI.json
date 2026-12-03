@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 8,
       "kind": "place",
-      "prompt": "Por qual caminho os três reis foram contra Moabe?",
+      "prompt": "Por qual caminho os reis de Israel, Judá e Edom foram contra Moabe?",
       "answer": "Pelo deserto de Edom.",
       "reference": "2Rs 3:8",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 27,
       "kind": "curiosity",
-      "prompt": "O que o rei de Moabe fez com o filho primogênito?",
+      "prompt": "O que Mesa, rei de Moabe, fez com seu filho primogênito?",
       "answer": "Ofereceu-o em holocausto sobre o muro.",
       "reference": "2Rs 3:27",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 6,
       "verseStart": 24,
       "kind": "name",
-      "prompt": "Quem cercou Samaria com todo o exército?",
+      "prompt": "Quem cercou Samaria com todo o exército, no tempo de Eliseu?",
       "answer": "Ben-Hadade, rei da Síria.",
       "reference": "2Rs 6:24",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 7,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "Quem estava parado à entrada da porta de Samaria?",
+      "prompt": "Quem estava parado à entrada da porta de Samaria, no cerco dos sírios?",
       "answer": "Quatro homens com lepra.",
       "reference": "2Rs 7:3",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 7,
       "verseStart": 17,
       "kind": "curiosity",
-      "prompt": "O que o povo fez com o príncipe na porta de Samaria?",
+      "prompt": "O que o povo fez com o oficial do rei de Israel na porta de Samaria?",
       "answer": "O povo o atropelou, e ele morreu.",
       "reference": "2Rs 7:17",
       "wrongs": [
@@ -441,7 +441,7 @@
       "chapter": 8,
       "verseStart": 16,
       "kind": "name",
-      "prompt": "Quem passou a reinar em Judá no quinto ano de Jorão?",
+      "prompt": "Quem passou a reinar em Judá no quinto ano de Jorão, rei de Israel?",
       "answer": "Jeorão, filho de Jeosafá.",
       "reference": "2Rs 8:16",
       "wrongs": [
@@ -576,7 +576,7 @@
       "chapter": 10,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que puseram em cestos e mandaram a Jizreel?",
+      "prompt": "O que os chefes de Samaria mandaram a Jizreel em cestos?",
       "answer": "As cabeças de setenta filhos do rei.",
       "reference": "2Rs 10:7",
       "wrongs": [
@@ -606,7 +606,7 @@
       "chapter": 11,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "O que Joiada fez com o filho do rei?",
+      "prompt": "O que Joiada fez com o menino Joás?",
       "answer": "Pôs a coroa, ungiu-o rei, e o povo aclamou.",
       "reference": "2Rs 11:12",
       "wrongs": [
@@ -621,7 +621,7 @@
       "chapter": 11,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem mandou matar a família real após a morte do filho, em 2 Reis?",
+      "prompt": "Quem mandou matar a família real após a morte de Acazias, rei de Judá?",
       "answer": "Atalia, mãe de Acazias.",
       "reference": "2Rs 11:1",
       "wrongs": [
@@ -771,7 +771,7 @@
       "chapter": 13,
       "verseStart": 18,
       "kind": "curiosity",
-      "prompt": "Quantas vezes Jeoás bateu no chão?",
+      "prompt": "Quantas vezes Jeoás, rei de Israel, bateu no chão?",
       "answer": "Três vezes, e então parou.",
       "reference": "2Rs 13:18",
       "wrongs": [
@@ -801,7 +801,7 @@
       "chapter": 14,
       "verseStart": 25,
       "kind": "name",
-      "prompt": "Por qual profeta Deus falou da fronteira de Israel?",
+      "prompt": "Por qual profeta Deus prometeu restaurar a fronteira de Israel?",
       "answer": "Jonas, filho de Amitai, de Gate-Hefer.",
       "reference": "2Rs 14:25",
       "wrongs": [
@@ -891,7 +891,7 @@
       "chapter": 15,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "Até que geração a palavra dita a Jeú se cumpriu?",
+      "prompt": "Até que geração se cumpriu a palavra dita a Jeú sobre o trono?",
       "answer": "Até a quarta, no trono de Israel.",
       "reference": "2Rs 15:12",
       "wrongs": [
@@ -1296,7 +1296,7 @@
       "chapter": 22,
       "verseStart": 14,
       "kind": "place",
-      "prompt": "Em que parte da cidade Hulda morava?",
+      "prompt": "Em que parte de Jerusalém Hulda morava?",
       "answer": "Na segunda parte de Jerusalém.",
       "reference": "2Rs 22:14",
       "wrongs": [
@@ -1341,7 +1341,7 @@
       "chapter": 23,
       "verseStart": 29,
       "kind": "name",
-      "prompt": "Quem matou Josias em Megido?",
+      "prompt": "Em 2 Reis, quem matou Josias em Megido?",
       "answer": "Faraó Neco, rei do Egito.",
       "reference": "2Rs 23:29",
       "wrongs": [
@@ -1386,7 +1386,7 @@
       "chapter": 24,
       "verseStart": 14,
       "kind": "subject",
-      "prompt": "Quem ficou em Jerusalém quando a cidade foi levada cativa?",
+      "prompt": "Quem ficou em Jerusalém quando Joaquim foi levado cativo?",
       "answer": "Só os mais pobres do povo da terra.",
       "reference": "2Rs 24:14",
       "wrongs": [
@@ -1446,7 +1446,7 @@
       "chapter": 25,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "O que foi queimado em Jerusalém?",
+      "prompt": "O que os babilônios queimaram em Jerusalém?",
       "answer": "O templo, o palácio e as casas da cidade.",
       "reference": "2Rs 25:9",
       "wrongs": [

@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que vale menos do que a prova da fé?",
+      "prompt": "O que vale menos do que a prova da fé, em 1 Pedro?",
       "answer": "O ouro, que perece e é provado pelo fogo.",
       "reference": "1Pe 1:7",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 18,
       "kind": "subject",
-      "prompt": "Por que Cristo sofreu uma vez?",
+      "prompt": "Por que Cristo sofreu uma vez, em 1 Pedro?",
       "answer": "O justo sofreu pelos injustos, para levar as pessoas a Deus.",
       "reference": "1Pe 3:18",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 6,
       "kind": "name",
-      "prompt": "Quem obedecia a Abraão?",
+      "prompt": "Que mulher obedecia a Abraão, chamando-o senhor?",
       "answer": "Sara.",
       "reference": "1Pe 3:6",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 16,
       "kind": "subject",
-      "prompt": "Como reagir ao sofrer por ser cristão?",
+      "prompt": "Como reagir ao sofrer por ser cristão, em 1 Pedro?",
       "answer": "Sem vergonha, dando glória a Deus por isso.",
       "reference": "1Pe 4:16",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que Pedro diz que está perto?",
+      "prompt": "O que Pedro diz que está perto, em sua primeira carta?",
       "answer": "O fim de todas as coisas.",
       "reference": "1Pe 4:7",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 12,
       "kind": "name",
-      "prompt": "Por meio de quem Pedro disse ter escrito?",
+      "prompt": "Por meio de quem Pedro diz ter escrito a primeira carta?",
       "answer": "Por Silvano, um irmão fiel.",
       "reference": "1Pe 5:12",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 13,
       "kind": "place",
-      "prompt": "Onde estava a comunidade escolhida que saúda com Marcos?",
+      "prompt": "Onde estava a igreja eleita que saúda os leitores com Marcos?",
       "answer": "Na Babilônia.",
       "reference": "1Pe 5:13",
       "wrongs": [

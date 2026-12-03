@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Quem era o sétimo depois de Adão?",
+      "prompt": "Quem Judas chama de sétimo depois de Adão?",
       "answer": "Enoque.",
       "reference": "Jd 1:14",
       "wrongs": [
@@ -66,7 +66,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem escreveu Judas?",
+      "prompt": "Quem escreveu o livro de Judas?",
       "answer": "Judas, irmão de Tiago.",
       "reference": "Judas",
       "wrongs": [

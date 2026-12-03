@@ -306,7 +306,7 @@
       "chapter": 6,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "O que fizeram com Estêvão em Jerusalém?",
+      "prompt": "O que fizeram com Estêvão em Jerusalém, em Atos 6?",
       "answer": "Arrebataram-no e o levaram ao conselho.",
       "reference": "At 6:12",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 6,
       "verseStart": 5,
       "kind": "name",
-      "prompt": "Quem era o prosélito de Antioquia entre os sete?",
+      "prompt": "Quem era o prosélito de Antioquia entre os sete homens escolhidos em Jerusalém?",
       "answer": "Nicolau.",
       "reference": "At 6:5",
       "wrongs": [
@@ -427,7 +427,7 @@
       "chapter": 8,
       "verseStart": 38,
       "kind": "subject",
-      "prompt": "O que Filipe fez com o oficial etíope no caminho de Gaza?",
+      "prompt": "O que Filipe fez com o oficial etíope quando chegaram à água?",
       "answer": "Desceu com ele à água e o batizou.",
       "reference": "At 8:38",
       "wrongs": [
@@ -683,7 +683,7 @@
       "chapter": 12,
       "verseStart": 2,
       "kind": "name",
-      "prompt": "Quem Herodes mandou matar pela espada?",
+      "prompt": "Quem Herodes mandou matar pela espada, em Atos 12?",
       "answer": "Tiago, irmão de João.",
       "reference": "At 12:2",
       "wrongs": [
@@ -878,7 +878,7 @@
       "chapter": 15,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "Para onde Paulo e Barnabé subiram resolver a discussão?",
+      "prompt": "Para onde Paulo e Barnabé subiram resolver a discussão sobre a circuncisão?",
       "answer": "Para Jerusalém, ao encontro dos apóstolos e dos anciãos.",
       "reference": "At 15:2",
       "wrongs": [
@@ -1013,7 +1013,7 @@
       "chapter": 17,
       "verseStart": 23,
       "kind": "curiosity",
-      "prompt": "O que Paulo leu num altar em Atenas?",
+      "prompt": "Que inscrição Paulo leu num altar em Atenas?",
       "answer": "Ao Deus desconhecido.",
       "reference": "At 17:23",
       "wrongs": [
@@ -1148,7 +1148,7 @@
       "chapter": 20,
       "verseStart": 25,
       "kind": "subject",
-      "prompt": "O que Paulo disse aos anciãos de Éfeso em Mileto?",
+      "prompt": "O que Paulo disse aos anciãos de Éfeso sobre futuros encontros, em Mileto?",
       "answer": "Que eles não veriam mais o rosto dele.",
       "reference": "At 20:25",
       "wrongs": [
@@ -1480,7 +1480,7 @@
       "chapter": 25,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "Onde seria a cilada contra Paulo pedida a Festo?",
+      "prompt": "Onde seria a cilada contra Paulo no pedido dos judeus a Festo, em Atos 25?",
       "answer": "No caminho para Jerusalém.",
       "reference": "At 25:3",
       "wrongs": [
@@ -1495,7 +1495,7 @@
       "chapter": 25,
       "verseStart": 25,
       "kind": "curiosity",
-      "prompt": "O que Festo concluiu sobre um crime de morte em Paulo?",
+      "prompt": "O que Festo concluiu sobre a acusação contra Paulo?",
       "answer": "Não achou nada que merecesse a morte.",
       "reference": "At 25:25",
       "wrongs": [
@@ -1662,7 +1662,7 @@
       "chapter": 28,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "Como se chamava a ilha em que Paulo e os outros sobreviveram?",
+      "prompt": "Em que ilha Paulo e os náufragos sobreviveram?",
       "answer": "Malta.",
       "reference": "At 28:1",
       "wrongs": [

@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 12,
       "kind": "place",
-      "prompt": "Com ovelhas de qual lugar o rebanho é comparado, em Miquéias?",
+      "prompt": "Com as ovelhas de que lugar Deus compara seu rebanho, em Miquéias?",
       "answer": "Com as de Bozra.",
       "reference": "Mq 2:12",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "Quando o profeta, em Miquéias, anuncia paz?",
+      "prompt": "O que o falso profeta faz se recebe algo ou não, em Miquéias?",
       "answer": "Clama paz se algo lhe entra na boca; se não, prepara guerra.",
       "reference": "Mq 3:5",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "Por que juízes, sacerdotes e profetas de Miquéias julgam, ensinam e adivinham?",
+      "prompt": "Por que juízes julgam, sacerdotes ensinam e profetas adivinham, em Miquéias?",
       "answer": "Por suborno, interesse e dinheiro.",
       "reference": "Mq 3:11",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Para onde a filha de Sião vai antes de ser liberta?",
+      "prompt": "Para onde a filha de Sião vai antes de ser liberta, em Miquéias?",
       "answer": "Para a Babilônia.",
       "reference": "Mq 4:10",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 6,
       "kind": "name",
-      "prompt": "A terra de quem cai junto com a Assíria?",
+      "prompt": "Que terra é devastada junto com a Assíria, em Miquéias?",
       "answer": "A terra de Ninrode.",
       "reference": "Mq 5:6",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 5,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "Quantos líderes se levantam contra a Assíria?",
+      "prompt": "Quantos pastores e príncipes se levantam contra a Assíria, em Miquéias?",
       "answer": "Sete pastores e oito príncipes.",
       "reference": "Mq 5:5",
       "wrongs": [

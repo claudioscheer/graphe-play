@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "A quem os tessalonicenses esperam dos céus?",
+      "prompt": "Quem os tessalonicenses esperam dos céus?",
       "answer": "Jesus, a quem Deus ressuscitou e que livra da ira futura.",
       "reference": "1Ts 1:10",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "Quando Paulo trabalhava para não ser peso?",
+      "prompt": "Quando Paulo trabalhava para não ser peso, em 1 Tessalonicenses?",
       "answer": "Noite e dia, enquanto anunciava o evangelho.",
       "reference": "1Ts 2:9",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "O que Paulo manda fazer com as próprias mãos?",
+      "prompt": "Que três coisas Paulo manda a igreja de Tessalônica fazer, em 1 Tessalonicenses?",
       "answer": "Trabalhar com as próprias mãos, viver quietos e tratar dos próprios negócios.",
       "reference": "1Ts 4:11",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Como Paulo descreve a chegada do dia final?",
+      "prompt": "Como Paulo compara a chegada do dia do Senhor, em 1 Tessalonicenses?",
       "answer": "Como o ladrão de noite.",
       "reference": "1Ts 5:2",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "De que se veste quem pertence ao dia?",
+      "prompt": "De que se veste quem pertence ao dia, em 1 Tessalonicenses?",
       "answer": "Couraça de fé e amor, e capacete da esperança de salvação.",
       "reference": "1Ts 5:8",
       "wrongs": [

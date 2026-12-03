@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "O que o rei decidiu sobre a viagem de Neemias?",
+      "prompt": "O que Artaxerxes decidiu sobre a viagem de Neemias?",
       "answer": "Aceitou enviá-lo depois de um prazo marcado.",
       "reference": "Ne 2:6",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "O que os mais ilustres de Tecoa não quiseram fazer?",
+      "prompt": "O que os mais ilustres de Tecoa não quiseram fazer, em Neemias?",
       "answer": "Submeter a cerviz ao serviço do seu Senhor.",
       "reference": "Ne 3:5",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 7,
       "verseStart": 2,
       "kind": "name",
-      "prompt": "Quem era o líder fiel da fortaleza no tempo de Neemias?",
+      "prompt": "Quem era o líder fiel da fortaleza de Jerusalém no tempo de Neemias?",
       "answer": "Hananias.",
       "reference": "Ne 7:2",
       "wrongs": [
@@ -606,7 +606,7 @@
       "chapter": 11,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Como escolheram moradores para Jerusalém?",
+      "prompt": "Como escolheram moradores para Jerusalém, em Neemias?",
       "answer": "Sortearam um de cada dez.",
       "reference": "Ne 11:1",
       "wrongs": [
@@ -651,7 +651,7 @@
       "chapter": 11,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "Quantos filhos de Perez moravam em Jerusalém?",
+      "prompt": "Quantos filhos de Perez moravam em Jerusalém, em Neemias?",
       "answer": "468 homens valentes.",
       "reference": "Ne 11:6",
       "wrongs": [
@@ -681,7 +681,7 @@
       "chapter": 12,
       "verseStart": 36,
       "kind": "name",
-      "prompt": "Quem ia à frente dos músicos com instrumentos de Davi?",
+      "prompt": "Quem ia à frente dos músicos com instrumentos de Davi, em Neemias?",
       "answer": "O escriba Esdras.",
       "reference": "Ne 12:36",
       "wrongs": [
@@ -711,7 +711,7 @@
       "chapter": 12,
       "verseStart": 43,
       "kind": "curiosity",
-      "prompt": "Até onde se ouviu a alegria de Jerusalém?",
+      "prompt": "Até onde se ouviu a alegria de Jerusalém, em Neemias?",
       "answer": "Até bem longe da cidade.",
       "reference": "Ne 12:43",
       "wrongs": [
@@ -726,7 +726,7 @@
       "chapter": 13,
       "verseStart": 30,
       "kind": "subject",
-      "prompt": "O que Neemias fez com os estrangeiros no povo?",
+      "prompt": "O que Neemias fez com o povo por causa dos estrangeiros?",
       "answer": "Limpou-os de todo estrangeiro e designou os cargos.",
       "reference": "Ne 13:30",
       "wrongs": [

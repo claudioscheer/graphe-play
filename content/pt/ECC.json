@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que os rios fazem ao chegar no mar?",
+      "prompt": "O que os rios fazem ao chegar no mar, em Eclesiastes?",
       "answer": "Não o enchem, e voltam a correr de onde saíram.",
       "reference": "Ec 1:7",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "O que Deus pôs no coração humano?",
+      "prompt": "O que Deus pôs no coração humano, em Eclesiastes?",
       "answer": "O mundo, sem que o homem descubra toda a obra.",
       "reference": "Ec 3:11",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 5,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "Onde se deve chegar para ouvir, e não para oferta tola, em Eclesiastes?",
+      "prompt": "Aonde se deve ir para ouvir, e não para oferecer sacrifício dos tolos, em Eclesiastes?",
       "answer": "À casa de Deus.",
       "reference": "Ec 5:1",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 6,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "O que se ganha em viver mil anos duas vezes sem o bem?",
+      "prompt": "O que se ganha em viver dois mil anos sem desfrutar o bem, em Eclesiastes?",
       "answer": "Nada. Todos acabam no mesmo lugar.",
       "reference": "Ec 6:6",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 8,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "Por que o coração se anima a fazer o mal?",
+      "prompt": "Por que o coração humano se anima a fazer o mal, em Eclesiastes?",
       "answer": "Porque o julgamento da obra má não vem logo.",
       "reference": "Ec 8:11",
       "wrongs": [
@@ -351,7 +351,7 @@
       "chapter": 9,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "Com quem ficam a corrida e a batalha?",
+      "prompt": "Com quem não ficam a corrida e a batalha, em Eclesiastes?",
       "answer": "Não com os velozes nem com os fortes. O tempo alcança todos.",
       "reference": "Ec 9:11",
       "wrongs": [
@@ -366,7 +366,7 @@
       "chapter": 9,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "Quem livrou a cidade e mesmo assim foi esquecido?",
+      "prompt": "Quem livrou uma pequena cidade e foi esquecido, em Eclesiastes?",
       "answer": "Um homem pobre e sábio.",
       "reference": "Ec 9:15",
       "wrongs": [
@@ -441,7 +441,7 @@
       "chapter": 11,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "A quantas pessoas se deve dar uma parte?",
+      "prompt": "A quantas pessoas o sábio manda dar uma parte, em Eclesiastes 11?",
       "answer": "A sete, e também a oito.",
       "reference": "Ec 11:2",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 12,
       "verseStart": 13,
       "kind": "subject",
-      "prompt": "Qual é a conclusão sobre o dever de toda pessoa?",
+      "prompt": "Qual é a conclusão de Eclesiastes sobre o dever de toda pessoa?",
       "answer": "Temer a Deus e guardar os mandamentos dele.",
       "reference": "Ec 12:13",
       "wrongs": [
@@ -501,7 +501,7 @@
       "chapter": 12,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "O que cansa o corpo, além dos livros sem fim?",
+      "prompt": "O que cansa o corpo, além de escrever muitos livros, em Eclesiastes?",
       "answer": "Estudar demais.",
       "reference": "Ec 12:12",
       "wrongs": [

@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "Como o Filho supera os anjos?",
+      "prompt": "O que o Filho herdou que supera o que os anjos têm?",
       "answer": "Herdou um nome mais excelente do que o deles.",
       "reference": "Hb 1:4",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "Por quem Jesus experimentou a morte?",
+      "prompt": "Em favor de quem Jesus experimentou a morte, em Hebreus?",
       "answer": "Por todas as pessoas.",
       "reference": "Hb 2:9",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 16,
       "kind": "place",
-      "prompt": "De onde saiu parte do povo conduzido por Moisés?",
+      "prompt": "De onde saiu o povo que Moisés conduziu, em Hebreus?",
       "answer": "Do Egito.",
       "reference": "Hb 3:16",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 4,
       "verseStart": 8,
       "kind": "name",
-      "prompt": "Quem não deu ao povo o descanso definitivo?",
+      "prompt": "Quem não deu a Israel o descanso definitivo, em Hebreus?",
       "answer": "Josué.",
       "reference": "Hb 4:8",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "Com o que a palavra de Deus se compara no corte?",
+      "prompt": "A que a palavra de Deus se compara, em Hebreus?",
       "answer": "Com uma espada de dois gumes, e ela é mais penetrante.",
       "reference": "Hb 4:12",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 5,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "De quem é a ordem do sacerdócio de Jesus?",
+      "prompt": "Segundo a ordem de quem é o sacerdócio de Jesus?",
       "answer": "De Melquisedeque.",
       "reference": "Hb 5:10",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "Como Jesus orou quando ainda vivia na carne?",
+      "prompt": "Como Jesus orou quando ainda vivia na carne, em Hebreus?",
       "answer": "Com grande clamor e com lágrimas.",
       "reference": "Hb 5:7",
       "wrongs": [
@@ -367,7 +367,7 @@
       "chapter": 8,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "Qual aliança tem Jesus como mediador?",
+      "prompt": "Qual é a aliança de que Jesus é mediador, em Hebreus?",
       "answer": "Uma melhor aliança, confirmada em melhores promessas.",
       "reference": "Hb 8:6",
       "wrongs": [
@@ -397,7 +397,7 @@
       "chapter": 8,
       "verseStart": 9,
       "kind": "place",
-      "prompt": "De onde Deus tirou os antepassados de Israel?",
+      "prompt": "De que terra Deus tirou o povo de Israel, em Hebreus?",
       "answer": "Da terra do Egito.",
       "reference": "Hb 8:9",
       "wrongs": [
@@ -427,7 +427,7 @@
       "chapter": 9,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "Qual sangue Cristo levou ao entrar no santuário?",
+      "prompt": "Qual sangue Cristo levou ao entrar no santuário celestial?",
       "answer": "O próprio sangue, não o de bodes e bezerros.",
       "reference": "Hb 9:12",
       "wrongs": [
@@ -442,7 +442,7 @@
       "chapter": 9,
       "verseStart": 19,
       "kind": "name",
-      "prompt": "Quem aspergiu o livro e todo o povo com sangue?",
+      "prompt": "Quem aspergiu o livro da aliança e todo o povo com sangue?",
       "answer": "Moisés.",
       "reference": "Hb 9:19",
       "wrongs": [
@@ -502,7 +502,7 @@
       "chapter": 10,
       "verseStart": 34,
       "kind": "place",
-      "prompt": "Onde está o bem melhor que não se perde, em Hebreus?",
+      "prompt": "Onde está a possessão melhor e permanente, em Hebreus?",
       "answer": "Nos céus.",
       "reference": "Hb 10:34",
       "wrongs": [
@@ -517,7 +517,7 @@
       "chapter": 10,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Qual sangue não consegue tirar pecados?",
+      "prompt": "Que sangue não pode tirar pecados, em Hebreus?",
       "answer": "O sangue de touros e o de bodes.",
       "reference": "Hb 10:4",
       "wrongs": [
@@ -652,7 +652,7 @@
       "chapter": 12,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "O que devia ocorrer com o animal que tocasse o monte?",
+      "prompt": "O que devia ocorrer com o animal que tocasse o monte Sinai?",
       "answer": "Seria apedrejado ou atravessado por um dardo.",
       "reference": "Hb 12:20",
       "wrongs": [

@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 3,
       "kind": "name",
-      "prompt": "Quem, sendo grego, não foi obrigado a se circuncidar?",
+      "prompt": "Quem, sendo grego, não foi obrigado a se circuncidar, em Gálatas 2?",
       "answer": "Tito, que estava com Paulo.",
       "reference": "Gl 2:3",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 26,
       "kind": "subject",
-      "prompt": "Como Paulo diz que alguém se torna filho de Deus?",
+      "prompt": "Como Paulo diz que alguém se torna filho de Deus, em Gálatas 3?",
       "answer": "Pela fé em Cristo Jesus.",
       "reference": "Gl 3:26",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 28,
       "kind": "name",
-      "prompt": "A quem Paulo compara os que creem?",
+      "prompt": "A quem Paulo compara os que creem, em Gálatas 4?",
       "answer": "A Isaque, filho da promessa.",
       "reference": "Gl 4:28",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 4,
       "verseStart": 25,
       "kind": "place",
-      "prompt": "A que lugar Paulo compara Agar?",
+      "prompt": "A que dois lugares Paulo compara Agar, em Gálatas 4?",
       "answer": "Ao monte Sinai, na Arábia, e à Jerusalém atual.",
       "reference": "Gl 4:25",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 5,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que fazer com a liberdade que Cristo deu?",
+      "prompt": "O que fazer com a liberdade que Cristo deu, no início de Gálatas 5?",
       "answer": "Ficar firme nela e não voltar ao jugo da servidão.",
       "reference": "Gl 5:1",
       "wrongs": [
@@ -306,7 +306,7 @@
       "chapter": 5,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "O que vale em Cristo Jesus, e não a circuncisão?",
+      "prompt": "O que conta em Cristo Jesus, em Gálatas 5?",
       "answer": "A fé que opera pelo amor.",
       "reference": "Gl 5:6",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 5,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "Como Paulo manda andar, em vez de ceder à carne?",
+      "prompt": "Em que Paulo manda andar, em vez de ceder à carne?",
       "answer": "No Espírito.",
       "reference": "Gl 5:16",
       "wrongs": [
@@ -366,7 +366,7 @@
       "chapter": 6,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "O que importa em Cristo, e não a circuncisão?",
+      "prompt": "O que importa em Cristo, e não a circuncisão, em Gálatas 6?",
       "answer": "Ser uma nova criatura.",
       "reference": "Gl 6:15",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 6,
       "verseStart": 17,
       "kind": "curiosity",
-      "prompt": "O que Paulo diz que traz no corpo?",
+      "prompt": "O que Paulo diz que traz no corpo, em Gálatas?",
       "answer": "As marcas do Senhor Jesus.",
       "reference": "Gl 6:17",
       "wrongs": [

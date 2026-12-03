@@ -36,7 +36,7 @@
       "chapter": 1,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "Onde estavam os irmãos a quem Paulo escreve que aprenderam com Epafras?",
+      "prompt": "Onde estavam os irmãos que aprenderam o evangelho com Epafras?",
       "answer": "Em Colossos.",
       "reference": "Cl 1:2",
       "wrongs": [
@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "Como Cristo fez a paz?",
+      "prompt": "Como Cristo fez a paz com todas as coisas?",
       "answer": "Pelo sangue da cruz dele.",
       "reference": "Cl 1:20",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 21,
       "kind": "curiosity",
-      "prompt": "Que ordens humanas Paulo cita para largar?",
+      "prompt": "Que proibições humanas Paulo cita, em Colossenses?",
       "answer": "Não toques, não proves, não manuseies.",
       "reference": "Cl 2:21",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "O que Paulo põe acima dos outros sentimentos?",
+      "prompt": "Que sentimento Paulo manda revestir acima de tudo?",
       "answer": "O amor, que é o vínculo da perfeição.",
       "reference": "Cl 3:14",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 4,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Paulo pede aos colossenses que orem para Deus abrir?",
+      "prompt": "Que porta Paulo pede aos colossenses que orem para que Deus abra?",
       "answer": "A porta da palavra.",
       "reference": "Cl 4:3",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 13,
       "kind": "place",
-      "prompt": "Onde mais Epafras tinha grande zelo?",
+      "prompt": "Em que cidades, além de Colossos, Epafras tinha grande zelo?",
       "answer": "Em Laodiceia e em Hierápolis.",
       "reference": "Cl 4:13",
       "wrongs": [

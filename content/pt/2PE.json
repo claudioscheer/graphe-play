@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 21,
       "kind": "subject",
-      "prompt": "Quem produziu a profecia da Escritura?",
+      "prompt": "Quem produziu a profecia da Escritura, em 2 Pedro?",
       "answer": "Homens santos de Deus, que falaram inspirados pelo Espírito Santo.",
       "reference": "2Pe 1:21",
       "wrongs": [
@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "O que Jesus Cristo revelou que estava perto para Pedro?",
+      "prompt": "O que Jesus mostrou a Pedro que aconteceria em breve, em 2 Pedro?",
       "answer": "Deixar o seu tabernáculo.",
       "reference": "2Pe 1:14",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 13,
       "kind": "subject",
-      "prompt": "O que Pedro diz que a promessa manda aguardar?",
+      "prompt": "O que Pedro diz que os crentes aguardam, segundo a promessa de Deus?",
       "answer": "Céus novos e uma terra nova, onde mora a justiça.",
       "reference": "2Pe 3:13",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 15,
       "kind": "name",
-      "prompt": "Qual irmão escreveu sobre a longanimidade do Senhor?",
+      "prompt": "Qual irmão Pedro diz que escreveu sobre a longanimidade do Senhor?",
       "answer": "Paulo.",
       "reference": "2Pe 3:15",
       "wrongs": [

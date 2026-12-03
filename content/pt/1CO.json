@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 11,
       "kind": "name",
-      "prompt": "Quem avisou Paulo das contendas na igreja?",
+      "prompt": "Quem avisou Paulo das contendas na igreja de Corinto?",
       "answer": "Os da família de Cloé.",
       "reference": "1Co 1:11",
       "wrongs": [
@@ -36,7 +36,7 @@
       "chapter": 1,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "Em que cidade estava a igreja dividida a quem Paulo escreve?",
+      "prompt": "Em que cidade estava a igreja dividida a que Paulo escreve?",
       "answer": "Em Corinto.",
       "reference": "1Co 1:2",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "Como Paulo descreve a vida dos apóstolos?",
+      "prompt": "Como Paulo descreve a vida dos apóstolos, em 1 Coríntios?",
       "answer": "Com fome, sede, nus, com bofetadas e sem pousada certa.",
       "reference": "1Co 4:11",
       "wrongs": [
@@ -202,7 +202,7 @@
       "verseStart": 1,
       "verseEnd": 2,
       "kind": "subject",
-      "prompt": "O que Paulo manda fazer com quem tomou a mulher do pai?",
+      "prompt": "O que Paulo manda fazer com quem tomou a mulher do próprio pai, em 1 Coríntios?",
       "answer": "Tirar essa pessoa do meio, sem a igreja se orgulhar.",
       "reference": "1Co 5:1-2",
       "wrongs": [
@@ -247,7 +247,7 @@
       "chapter": 6,
       "verseStart": 19,
       "kind": "subject",
-      "prompt": "De quem Paulo diz que é o corpo de quem crê?",
+      "prompt": "A quem pertence o corpo de quem crê, em 1 Coríntios 6?",
       "answer": "Não é da própria pessoa. É o templo do Espírito Santo.",
       "reference": "1Co 6:19",
       "wrongs": [
@@ -262,7 +262,7 @@
       "chapter": 6,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "Paulo aprova irmão processando irmão diante de gente injusta?",
+      "prompt": "Paulo aprova que um irmão processe outro diante de gente injusta?",
       "answer": "Não. A causa devia ir perante os santos.",
       "reference": "1Co 6:1",
       "wrongs": [
@@ -337,7 +337,7 @@
       "chapter": 8,
       "verseStart": 13,
       "kind": "subject",
-      "prompt": "O que Paulo faz se a comida escandalizar o irmão?",
+      "prompt": "O que Paulo faz se a comida escandalizar um irmão, em 1 Coríntios?",
       "answer": "Nunca mais come carne, para o irmão não se escandalizar.",
       "reference": "1Co 8:13",
       "wrongs": [
@@ -487,7 +487,7 @@
       "chapter": 10,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "Deus deixa tentar acima do que a pessoa pode, segundo Paulo?",
+      "prompt": "Deus permite que a pessoa seja tentada acima do que pode, segundo Paulo?",
       "answer": "Não. Ele é fiel e, com a tentação, dá o escape.",
       "reference": "1Co 10:13",
       "wrongs": [
@@ -562,7 +562,7 @@
       "chapter": 12,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "Como é o corpo que Paulo compara a Cristo?",
+      "prompt": "Como é o corpo que Paulo compara a Cristo, em 1 Coríntios?",
       "answer": "É um só, embora tenha muitos membros.",
       "reference": "1Co 12:12",
       "wrongs": [
@@ -697,7 +697,7 @@
       "chapter": 15,
       "verseStart": 20,
       "kind": "subject",
-      "prompt": "Cristo ficou entre os mortos, segundo Paulo?",
+      "prompt": "Cristo permaneceu entre os mortos, segundo Paulo?",
       "answer": "Não. Ele ressuscitou e foi feito as primícias dos que dormem.",
       "reference": "1Co 15:20",
       "wrongs": [
@@ -712,7 +712,7 @@
       "chapter": 15,
       "verseStart": 22,
       "kind": "name",
-      "prompt": "Quem Paulo coloca ao lado de Cristo na morte de todos?",
+      "prompt": "Quem Paulo coloca ao lado de Cristo na morte de todos, em 1 Coríntios?",
       "answer": "Adão. Nele todos morrem; em Cristo, todos serão vivificados.",
       "reference": "1Co 15:22",
       "wrongs": [
@@ -742,7 +742,7 @@
       "chapter": 15,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Em que dia Cristo ressuscitou?",
+      "prompt": "Em que dia após a morte Cristo ressuscitou, em 1 Coríntios?",
       "answer": "No terceiro dia.",
       "reference": "1Co 15:4",
       "wrongs": [

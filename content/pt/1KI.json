@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "O que Salomão pediu para julgar o povo?",
+      "prompt": "O que Salomão pediu para julgar o povo, em 1 Reis?",
       "answer": "Um coração que distinguisse o bem do mal.",
       "reference": "1Rs 3:9",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "O que Salomão não pediu a Deus?",
+      "prompt": "O que Salomão não pediu a Deus no sonho de Gibeom?",
       "answer": "Vida longa, riquezas nem a morte dos inimigos.",
       "reference": "1Rs 3:11",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 29,
       "kind": "subject",
-      "prompt": "O que Deus deu a Salomão?",
+      "prompt": "Que sabedoria e que coração Deus deu a Salomão?",
       "answer": "Sabedoria e um coração largo como a areia do mar.",
       "reference": "1Rs 4:29",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 25,
       "kind": "place",
-      "prompt": "De onde até onde Judá e Israel viveram seguros?",
+      "prompt": "De onde até onde Judá e Israel viveram seguros no reinado de Salomão?",
       "answer": "De Dã até Berseba, cada um sob a parreira e a figueira.",
       "reference": "1Rs 4:25",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 4,
       "verseStart": 26,
       "kind": "curiosity",
-      "prompt": "Quantas estrebarias de cavalos Salomão tinha para os carros?",
+      "prompt": "Quantas estrebarias de cavalos Salomão tinha para os carros, em 1 Reis?",
       "answer": "Quarenta mil, e também doze mil cavaleiros.",
       "reference": "1Rs 4:26",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 5,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "Quantos levavam cargas e quantos talhavam pedra?",
+      "prompt": "Quantos levavam cargas e quantos talhavam pedra para Salomão?",
       "answer": "Setenta mil de carga e oitenta mil que talhavam pedra.",
       "reference": "1Rs 5:15",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 6,
       "verseStart": 16,
       "kind": "place",
-      "prompt": "Que sala interna Salomão fez na casa?",
+      "prompt": "Que sala interna Salomão fez no templo?",
       "answer": "O Santo dos Santos, de tábuas de cedro.",
       "reference": "1Rs 6:16",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 7,
       "verseStart": 14,
       "kind": "name",
-      "prompt": "Quem fez a obra de cobre para Salomão?",
+      "prompt": "Quem fez a obra de cobre para Salomão, em 1 Reis?",
       "answer": "Hirão, filho de uma viúva de Naftali.",
       "reference": "1Rs 7:14",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 7,
       "verseStart": 46,
       "kind": "place",
-      "prompt": "Onde o cobre da casa foi fundido, em 1 Reis?",
+      "prompt": "Onde o cobre do templo foi fundido, em 1 Reis?",
       "answer": "Na planície do Jordão, entre Sucote e Zaretã.",
       "reference": "1Rs 7:46",
       "wrongs": [
@@ -426,7 +426,7 @@
       "chapter": 8,
       "verseStart": 11,
       "kind": "subject",
-      "prompt": "Por que os sacerdotes não puderam ministrar, em 1 Reis?",
+      "prompt": "Por que os sacerdotes não puderam ministrar no templo, em 1 Reis?",
       "answer": "Porque a glória de Deus encheu a casa.",
       "reference": "1Rs 8:11",
       "wrongs": [
@@ -486,7 +486,7 @@
       "chapter": 9,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Deus fez com a casa edificada por Salomão?",
+      "prompt": "O que Deus fez com a casa do Senhor que Salomão edificou?",
       "answer": "Santificou-a, para o nome dele permanecer ali.",
       "reference": "1Rs 9:3",
       "wrongs": [
@@ -516,7 +516,7 @@
       "chapter": 9,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que Deus disse a Salomão que faria com Israel e com a casa se o deixassem?",
+      "prompt": "O que Deus faria com Israel e com a casa do Senhor, se Salomão o deixasse?",
       "answer": "Destruiria Israel da terra e lançaria a casa para longe.",
       "reference": "1Rs 9:7",
       "wrongs": [
@@ -531,7 +531,7 @@
       "chapter": 9,
       "verseStart": 28,
       "kind": "curiosity",
-      "prompt": "Quanto ouro os navios trouxeram de Ofir, no relato de Reis?",
+      "prompt": "Quanto ouro os navios de Salomão trouxeram de Ofir, no relato de Reis?",
       "answer": "Quatrocentos e vinte talentos.",
       "reference": "1Rs 9:28",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 10,
       "verseStart": 22,
       "kind": "curiosity",
-      "prompt": "O que a frota trazia de três em três anos, em 1 Reis?",
+      "prompt": "O que a frota de Salomão trazia de três em três anos, em 1 Reis?",
       "answer": "Ouro e prata, além de marfim, macacos e pavões.",
       "reference": "1Rs 10:22",
       "wrongs": [
@@ -666,7 +666,7 @@
       "chapter": 12,
       "verseStart": 19,
       "kind": "subject",
-      "prompt": "O que aconteceu entre Israel e a casa de Davi?",
+      "prompt": "O que Israel fez contra a casa de Davi no reinado de Roboão?",
       "answer": "Israel se rebelou contra ela até hoje.",
       "reference": "1Rs 12:19",
       "wrongs": [
@@ -786,7 +786,7 @@
       "chapter": 14,
       "verseStart": 17,
       "kind": "subject",
-      "prompt": "O que aconteceu ao filho de Jeroboão quando a mulher chegou a Tirza?",
+      "prompt": "O que aconteceu ao filho de Jeroboão quando a mãe dele chegou a Tirza?",
       "answer": "Ele morreu assim que ela chegou ao limiar.",
       "reference": "1Rs 14:17",
       "wrongs": [
@@ -801,7 +801,7 @@
       "chapter": 14,
       "verseStart": 2,
       "kind": "name",
-      "prompt": "Que profeta a mulher de Jeroboão devia consultar?",
+      "prompt": "Que profeta a mulher de Jeroboão devia consultar, em 1 Reis?",
       "answer": "Aías, que estava em Siló.",
       "reference": "1Rs 14:2",
       "wrongs": [
@@ -1011,7 +1011,7 @@
       "chapter": 17,
       "verseStart": 22,
       "kind": "curiosity",
-      "prompt": "O que Deus fez quando Elias orou pelo filho da viúva?",
+      "prompt": "O que Deus fez quando Elias orou pelo filho da viúva de Sarepta?",
       "answer": "A alma tornou a entrar nele, e o menino reviveu.",
       "reference": "1Rs 17:22",
       "wrongs": [
@@ -1146,7 +1146,7 @@
       "chapter": 20,
       "verseStart": 42,
       "kind": "subject",
-      "prompt": "Por que a vida de Acabe ficaria no lugar da do prisioneiro?",
+      "prompt": "Por que a vida de Acabe ficaria no lugar da vida de Ben-Hadade?",
       "answer": "Porque ele soltou o homem posto para destruição.",
       "reference": "1Rs 20:42",
       "wrongs": [
@@ -1176,7 +1176,7 @@
       "chapter": 20,
       "verseStart": 26,
       "kind": "place",
-      "prompt": "Onde Ben-Hadade voltou para lutar contra Israel?",
+      "prompt": "Onde Ben-Hadade voltou a lutar contra Israel, em 1 Reis?",
       "answer": "Em Afeque.",
       "reference": "1Rs 20:26",
       "wrongs": [
@@ -1266,7 +1266,7 @@
       "chapter": 22,
       "verseStart": 34,
       "kind": "subject",
-      "prompt": "Como o rei Acabe foi ferido na batalha?",
+      "prompt": "Como o rei Acabe foi ferido na batalha de Ramote de Gileade?",
       "answer": "Uma flecha a esmo o feriu entre as fivelas e as couraças.",
       "reference": "1Rs 22:34",
       "wrongs": [

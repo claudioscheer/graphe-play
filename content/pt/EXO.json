@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "O que Moisés fez ao egípcio?",
+      "prompt": "O que Moisés fez ao egípcio que feriu um hebreu?",
       "answer": "Matou-o e escondeu o corpo na areia.",
       "reference": "Êx 2:12",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Que nome Deus revelou a Moisés?",
+      "prompt": "Que nome Deus revelou a Moisés na sarça ardente?",
       "answer": "Eu sou o que sou.",
       "reference": "Êx 3:14",
       "wrongs": [
@@ -336,7 +336,7 @@
       "chapter": 7,
       "verseStart": 20,
       "kind": "subject",
-      "prompt": "O que aconteceu com a água do rio diante de Faraó?",
+      "prompt": "O que aconteceu com a água do rio Nilo diante de Faraó?",
       "answer": "Toda ela virou sangue.",
       "reference": "Êx 7:20",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 8,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "Como os magos explicaram a Faraó o que não puderam imitar?",
+      "prompt": "O que os magos disseram a Faraó sobre a praga que não puderam imitar?",
       "answer": "Disseram que era o dedo de Deus.",
       "reference": "Êx 8:19",
       "wrongs": [
@@ -516,7 +516,7 @@
       "chapter": 10,
       "verseStart": 28,
       "kind": "curiosity",
-      "prompt": "O que Faraó ameaçou a quem visse de novo o rosto dele?",
+      "prompt": "O que Faraó disse que aconteceria a quem tornasse a vê-lo?",
       "answer": "Morreria nesse dia.",
       "reference": "Êx 10:28",
       "wrongs": [
@@ -561,7 +561,7 @@
       "chapter": 11,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "O que o povo devia pedir aos vizinhos egípcios, em Êxodo?",
+      "prompt": "O que Israel devia pedir aos vizinhos egípcios, em Êxodo?",
       "answer": "Joias de prata e de ouro.",
       "reference": "Êx 11:2",
       "wrongs": [
@@ -621,7 +621,7 @@
       "chapter": 12,
       "verseStart": 40,
       "kind": "curiosity",
-      "prompt": "Quanto tempo Israel morou no Egito?",
+      "prompt": "Quanto tempo Israel morou no Egito, em Êxodo?",
       "answer": "Quatrocentos e trinta anos.",
       "reference": "Êx 12:40",
       "wrongs": [
@@ -711,7 +711,7 @@
       "chapter": 14,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "Onde Israel acampou junto ao mar?",
+      "prompt": "Onde Israel acampou antes de atravessar o mar Vermelho?",
       "answer": "Diante de Pi-Hairote, entre Migdol e o mar.",
       "reference": "Êx 14:2",
       "wrongs": [
@@ -876,7 +876,7 @@
       "chapter": 17,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "De onde saiu água para o povo em Horebe?",
+      "prompt": "De onde saiu água para Israel em Horebe?",
       "answer": "De uma rocha que Moisés feriu.",
       "reference": "Êx 17:6",
       "wrongs": [
@@ -936,7 +936,7 @@
       "chapter": 18,
       "verseStart": 25,
       "kind": "subject",
-      "prompt": "Que chefes Moisés colocou sobre o povo?",
+      "prompt": "Que chefes Moisés colocou sobre o povo de Israel?",
       "answer": "Maiorais de mil, de cem, de cinquenta e de dez.",
       "reference": "Êx 18:25",
       "wrongs": [
@@ -1026,7 +1026,7 @@
       "chapter": 19,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "O que Deus disse que Israel seria para ele?",
+      "prompt": "O que Deus disse que Israel seria para o Senhor?",
       "answer": "Um reino sacerdotal e um povo santo.",
       "reference": "Êx 19:6",
       "wrongs": [
@@ -1041,7 +1041,7 @@
       "chapter": 19,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "O que acontecia com quem tocasse o monte, em Êxodo?",
+      "prompt": "O que acontecia com quem tocasse o monte Sinai, em Êxodo?",
       "answer": "Pessoa ou animal morreria.",
       "reference": "Êx 19:12",
       "wrongs": [
@@ -1056,7 +1056,7 @@
       "chapter": 20,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Deus proibiu sobre outros deuses, em Êxodo?",
+      "prompt": "O que Deus proibiu a respeito de outros deuses, em Êxodo?",
       "answer": "Não ter nenhum outro diante dele.",
       "reference": "Êx 20:3",
       "wrongs": [
@@ -1086,7 +1086,7 @@
       "chapter": 20,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "O que o povo pediu a Moisés, com medo de morrer, em Êxodo?",
+      "prompt": "O que Israel pediu a Moisés, com medo de morrer, em Êxodo?",
       "answer": "Que ele falasse, e não Deus.",
       "reference": "Êx 20:19",
       "wrongs": [
@@ -1221,7 +1221,7 @@
       "chapter": 23,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "O que era proibido cozinhar no leite da própria mãe, em Êxodo?",
+      "prompt": "Que animal era proibido cozinhar no leite de sua mãe, em Êxodo?",
       "answer": "O cabrito.",
       "reference": "Êx 23:19",
       "wrongs": [
@@ -1251,7 +1251,7 @@
       "chapter": 24,
       "verseStart": 8,
       "kind": "subject",
-      "prompt": "O que Moisés espalhou sobre o povo na aliança?",
+      "prompt": "O que Moisés espalhou sobre o povo de Israel ao firmar a aliança?",
       "answer": "O sangue da aliança.",
       "reference": "Êx 24:8",
       "wrongs": [
@@ -1266,7 +1266,7 @@
       "chapter": 24,
       "verseStart": 9,
       "kind": "name",
-      "prompt": "Quem subiu com Moisés e Arão?",
+      "prompt": "Quem subiu com Moisés e Arão ao monte para ver Deus?",
       "answer": "Nadabe, Abiú e setenta anciãos.",
       "reference": "Êx 24:9",
       "wrongs": [
@@ -1296,7 +1296,7 @@
       "chapter": 24,
       "verseStart": 18,
       "kind": "curiosity",
-      "prompt": "Quanto tempo Moisés ficou no monte?",
+      "prompt": "Quanto tempo Moisés ficou no monte Sinai?",
       "answer": "Quarenta dias e quarenta noites.",
       "reference": "Êx 24:18",
       "wrongs": [
@@ -1311,7 +1311,7 @@
       "chapter": 25,
       "verseStart": 8,
       "kind": "subject",
-      "prompt": "Para que o povo devia fazer um santuário, em Êxodo?",
+      "prompt": "Para que Israel devia fazer um santuário, em Êxodo?",
       "answer": "Para Deus habitar no meio deles.",
       "reference": "Êx 25:8",
       "wrongs": [
@@ -1836,7 +1836,7 @@
       "chapter": 34,
       "verseStart": 28,
       "kind": "curiosity",
-      "prompt": "O que Moisés não consumiu nos quarenta dias no Sinai?",
+      "prompt": "O que Moisés não comeu nem bebeu nos quarenta dias no Sinai?",
       "answer": "Pão e água.",
       "reference": "Êx 34:28",
       "wrongs": [
@@ -1866,7 +1866,7 @@
       "chapter": 35,
       "verseStart": 21,
       "kind": "subject",
-      "prompt": "O que o povo de coração disposto trouxe, em Êxodo?",
+      "prompt": "O que os israelitas trouxeram de coração disposto, em Êxodo?",
       "answer": "A oferta alçada para a obra da tenda da congregação.",
       "reference": "Êx 35:21",
       "wrongs": [
@@ -2077,7 +2077,7 @@
       "chapter": 39,
       "verseStart": 43,
       "kind": "subject",
-      "prompt": "O que Moisés fez ao ver a obra terminada?",
+      "prompt": "O que Moisés fez ao ver a obra do tabernáculo terminada?",
       "answer": "Abençoou os que a fizeram.",
       "reference": "Êx 39:43",
       "wrongs": [

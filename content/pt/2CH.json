@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "Onde Salomão foi adorar com todo Israel?",
+      "prompt": "Onde Salomão foi adorar com todo Israel no início do reinado?",
       "answer": "No alto de Gibeom, onde estava a tenda da congregação.",
       "reference": "2Cr 1:3",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 4,
       "verseStart": 17,
       "kind": "place",
-      "prompt": "Onde o rei fundiu os utensílios, em 2 Crônicas?",
+      "prompt": "Onde Salomão fundiu os utensílios, em 2 Crônicas?",
       "answer": "Na campina do Jordão, entre Sucote e Zeredá.",
       "reference": "2Cr 4:17",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Quantos bois sustentavam o mar, em 2 Crônicas?",
+      "prompt": "Quantos bois sustentavam o mar de fundição, em 2 Crônicas?",
       "answer": "Doze.",
       "reference": "2Cr 4:4",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Por que os sacerdotes não conseguiam ficar ministrando, em 2 Crônicas?",
+      "prompt": "Por que os sacerdotes não conseguiam ficar ministrando no templo, em 2 Crônicas?",
       "answer": "Porque a glória de Deus, numa nuvem, enchia a casa.",
       "reference": "2Cr 5:14",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 6,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "Como Salomão orou diante de Israel?",
+      "prompt": "Como Salomão orou diante de Israel, em 2 Crônicas?",
       "answer": "De joelhos, sobre uma plataforma de metal, com as mãos ao céu.",
       "reference": "2Cr 6:13",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 7,
       "verseStart": 8,
       "kind": "place",
-      "prompt": "De onde até onde veio Israel para a festa da dedicação?",
+      "prompt": "De onde até onde veio Israel para a festa da dedicação do templo?",
       "answer": "Da entrada de Hamate até o rio do Egito.",
       "reference": "2Cr 7:8",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 8,
       "verseStart": 18,
       "kind": "curiosity",
-      "prompt": "Quanto ouro os navios trouxeram de Ofir, no relato de Crônicas?",
+      "prompt": "Quanto ouro os navios de Salomão trouxeram de Ofir, no relato de Crônicas?",
       "answer": "Quatrocentos e cinquenta talentos.",
       "reference": "2Cr 8:18",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 10,
       "verseStart": 19,
       "kind": "subject",
-      "prompt": "O que aconteceu entre Israel e a casa de Davi?",
+      "prompt": "O que aconteceu entre Israel e a casa de Davi desde o reinado de Roboão?",
       "answer": "Israel se rebelou contra ela até hoje.",
       "reference": "2Cr 10:19",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 12,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "O que Roboão fez no lugar dos escudos de ouro?",
+      "prompt": "O que Roboão fez no lugar dos escudos de ouro que Sisaque levou?",
       "answer": "Escudos de cobre.",
       "reference": "2Cr 12:10",
       "wrongs": [
@@ -726,7 +726,7 @@
       "chapter": 15,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Qual profeta foi ao encontro de Asa depois da vitória?",
+      "prompt": "Qual profeta foi ao encontro de Asa depois da vitória sobre os etíopes?",
       "answer": "Azarias, filho de Odede.",
       "reference": "2Cr 15:1",
       "wrongs": [
@@ -907,7 +907,7 @@
       "chapter": 18,
       "verseStart": 29,
       "kind": "curiosity",
-      "prompt": "Como Acabe entrou na batalha?",
+      "prompt": "Como Acabe entrou na batalha de Ramote de Gileade?",
       "answer": "Disfarçado, enquanto Jeosafá ficou com a própria roupa.",
       "reference": "2Cr 18:29",
       "wrongs": [
@@ -967,7 +967,7 @@
       "chapter": 20,
       "verseStart": 22,
       "kind": "subject",
-      "prompt": "O que houve quando Judá começou a louvar?",
+      "prompt": "O que houve quando Judá começou a louvar na batalha de Jeosafá?",
       "answer": "Deus pôs emboscadas, e os inimigos foram desbaratados.",
       "reference": "2Cr 20:22",
       "wrongs": [
@@ -1027,7 +1027,7 @@
       "chapter": 21,
       "verseStart": 20,
       "kind": "place",
-      "prompt": "Onde Jeorão foi sepultado?",
+      "prompt": "Onde Jeorão foi sepultado, em 2 Crônicas?",
       "answer": "Na cidade de Davi, fora dos túmulos reais.",
       "reference": "2Cr 21:20",
       "wrongs": [
@@ -1479,7 +1479,7 @@
       "chapter": 30,
       "verseStart": 26,
       "kind": "curiosity",
-      "prompt": "Desde quando não havia festa assim em Jerusalém, com Ezequias?",
+      "prompt": "Desde quando não se celebrava uma Páscoa como a de Ezequias em Jerusalém?",
       "answer": "Desde o tempo de Salomão, filho de Davi.",
       "reference": "2Cr 30:26",
       "wrongs": [
@@ -1524,7 +1524,7 @@
       "chapter": 31,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "Em quanto tempo juntaram os montes de ofertas, em 2 Crônicas?",
+      "prompt": "De quando até quando juntaram os montes de ofertas, em 2 Crônicas?",
       "answer": "Do terceiro mês até o sétimo.",
       "reference": "2Cr 31:7",
       "wrongs": [
@@ -1569,7 +1569,7 @@
       "chapter": 32,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "O que Deus deu a Ezequias quando ele orou, já à morte, em 2 Crônicas?",
+      "prompt": "O que Deus deu a Ezequias quando ele orou, à beira da morte, em 2 Crônicas?",
       "answer": "Resposta e um sinal.",
       "reference": "2Cr 32:24",
       "wrongs": [

@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "De quem é a primeira genealogia de 1 Crônicas?",
+      "prompt": "De que linhagem é a primeira genealogia de 1 Crônicas?",
       "answer": "Da linhagem que começa em Adão.",
       "reference": "1Cr 1:1",
       "wrongs": [
@@ -82,7 +82,7 @@
       "verseStart": 13,
       "verseEnd": 15,
       "kind": "name",
-      "prompt": "Quem foi o sétimo filho de Jessé?",
+      "prompt": "Quem foi o sétimo filho de Jessé, em 1 Crônicas?",
       "answer": "Davi.",
       "reference": "1Cr 2:13-15",
       "wrongs": [
@@ -97,7 +97,7 @@
       "chapter": 2,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "Quem, filho de Carmi, atrapalhou Israel?",
+      "prompt": "Quem, filho de Carmi, atrapalhou Israel, em 1 Crônicas?",
       "answer": "Acar.",
       "reference": "1Cr 2:7",
       "wrongs": [
@@ -112,7 +112,7 @@
       "chapter": 3,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "De quem são Amnom e Daniel, nascidos em Hebrom?",
+      "prompt": "Em 1 Crônicas, de quem são Amnom e Daniel, nascidos em Hebrom?",
       "answer": "De Davi.",
       "reference": "1Cr 3:1",
       "wrongs": [
@@ -127,7 +127,7 @@
       "chapter": 3,
       "verseStart": 5,
       "kind": "name",
-      "prompt": "Quem nasceu de Bate-Sua em Jerusalém, com Natã?",
+      "prompt": "Quem foi o quarto filho de Bate-Sua, em 1 Crônicas?",
       "answer": "Salomão.",
       "reference": "1Cr 3:5",
       "wrongs": [
@@ -232,7 +232,7 @@
       "chapter": 5,
       "verseStart": 26,
       "kind": "place",
-      "prompt": "Para onde a Assíria levou Rúben, Gade e metade de Manassés?",
+      "prompt": "Para onde a Assíria levou Rúben, Gade e metade de Manassés, em 1 Crônicas?",
       "answer": "Para Hala, Habor, Hara e o rio Gozã.",
       "reference": "1Cr 5:26",
       "wrongs": [
@@ -368,7 +368,7 @@
       "chapter": 7,
       "verseStart": 23,
       "kind": "curiosity",
-      "prompt": "Por que Efraim chamou o filho de Berias?",
+      "prompt": "Por que Efraim deu ao filho o nome de Berias?",
       "answer": "Porque ia mal na casa dele.",
       "reference": "1Cr 7:23",
       "wrongs": [
@@ -398,7 +398,7 @@
       "chapter": 8,
       "verseStart": 33,
       "kind": "name",
-      "prompt": "Quem Quis gerou, pai de Jônatas?",
+      "prompt": "Quem foi o filho de Quis e pai de Jônatas?",
       "answer": "Saul.",
       "reference": "1Cr 8:33",
       "wrongs": [
@@ -458,7 +458,7 @@
       "chapter": 9,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "Em que cidade moraram gente de Judá, Benjamim, Efraim e Manassés?",
+      "prompt": "Em que cidade morou gente de Judá, Benjamim, Efraim e Manassés?",
       "answer": "Em Jerusalém.",
       "reference": "1Cr 9:3",
       "wrongs": [
@@ -503,7 +503,7 @@
       "chapter": 10,
       "verseStart": 14,
       "kind": "name",
-      "prompt": "Quem recebeu o reino depois que Saul morreu?",
+      "prompt": "Quem recebeu o reino depois que Saul morreu, em 1 Crônicas?",
       "answer": "Davi, filho de Jessé.",
       "reference": "1Cr 10:14",
       "wrongs": [
@@ -728,7 +728,7 @@
       "chapter": 14,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "O que Davi mandou fazer com os deuses dos filisteus?",
+      "prompt": "O que Davi mandou fazer com os deuses dos filisteus, em 1 Crônicas?",
       "answer": "Queimá-los no fogo.",
       "reference": "1Cr 14:12",
       "wrongs": [
@@ -743,7 +743,7 @@
       "chapter": 15,
       "verseStart": 15,
       "kind": "subject",
-      "prompt": "Como os levitas carregaram a arca quando Davi a trouxe de novo?",
+      "prompt": "Como os levitas carregaram a arca quando Davi a levou a Jerusalém?",
       "answer": "Nas varas, sobre os ombros, como Moisés tinha ordenado.",
       "reference": "1Cr 15:15",
       "wrongs": [
@@ -938,7 +938,7 @@
       "chapter": 19,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "O que Hanum fez com os mensageiros de Davi?",
+      "prompt": "O que Hanum fez com os mensageiros de Davi, em 1 Crônicas?",
       "answer": "Rapou-os, cortou a roupa no meio e os mandou embora.",
       "reference": "1Cr 19:4",
       "wrongs": [
@@ -1118,7 +1118,7 @@
       "chapter": 22,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Quanto ouro Davi disse a Salomão que já tinha preparado para a casa?",
+      "prompt": "Quanto ouro Davi disse a Salomão que já tinha preparado para a casa de Deus?",
       "answer": "Cem mil talentos.",
       "reference": "1Cr 22:14",
       "wrongs": [
@@ -1358,7 +1358,7 @@
       "chapter": 28,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "Por que Davi não pôde construir a casa de Deus?",
+      "prompt": "Por que Davi não pôde construir a casa de Deus, em 1 Crônicas?",
       "answer": "Porque era homem de guerra e tinha derramado muito sangue.",
       "reference": "1Cr 28:3",
       "wrongs": [
@@ -1373,7 +1373,7 @@
       "chapter": 28,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "O que Davi entregou a Salomão além da ordem de construir?",
+      "prompt": "Que planta Davi entregou a Salomão para a casa de Deus?",
       "answer": "A planta do alpendre e da casa do propiciatório.",
       "reference": "1Cr 28:11",
       "wrongs": [

@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "Quanto o rei mandou esquentar a fornalha, em Daniel?",
+      "prompt": "Quantas vezes mais Nabucodonosor mandou esquentar a fornalha?",
       "answer": "Sete vezes mais que o costume.",
       "wrongs": [
         "Três vezes mais que o costume.",
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 33,
       "kind": "subject",
-      "prompt": "O que houve com Nabucodonosor quando a sentença caiu?",
+      "prompt": "O que aconteceu a Nabucodonosor quando Deus o humilhou?",
       "answer": "Comeu erva como os bois, e o pelo cresceu como penas de águia.",
       "wrongs": [
         "Comeu pão no palácio, e a barba cresceu como linho.",
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 12,
       "kind": "name",
-      "prompt": "Quem a rainha indicou para ler a escrita do palácio, em Daniel?",
+      "prompt": "Quem a rainha indicou para ler a escrita na parede, no banquete de Belsazar?",
       "answer": "Daniel, cujo nome babilônico era Beltessazar.",
       "wrongs": [
         "Mesaque, cujo nome hebraico era Misael.",
@@ -276,7 +276,7 @@
       "chapter": 5,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "De onde vinham os copos de ouro do banquete, em Daniel?",
+      "prompt": "De onde vinham os copos de ouro do banquete de Belsazar?",
       "answer": "Do templo de Deus em Jerusalém.",
       "wrongs": [
         "Do palácio do rei em Nínive.",
@@ -351,7 +351,7 @@
       "chapter": 6,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "Por quantos dias o decreto real vetou outros pedidos, em Daniel?",
+      "prompt": "Por quantos dias o decreto de Dario proibiu pedidos a qualquer deus ou homem?",
       "answer": "Por trinta dias.",
       "wrongs": [
         "Por sete dias.",
@@ -366,7 +366,7 @@
       "chapter": 7,
       "verseStart": 14,
       "kind": "subject",
-      "prompt": "Até quando dura o reino dado na visão de Daniel?",
+      "prompt": "Até quando dura o reino dado ao Filho do homem, na visão de Daniel?",
       "answer": "Para sempre; ele não será destruído.",
       "wrongs": [
         "Por setenta anos; ele não será destruído.",
@@ -442,7 +442,7 @@
       "chapter": 8,
       "verseStart": 16,
       "kind": "name",
-      "prompt": "Quem foi chamado para explicar a visão a Daniel?",
+      "prompt": "Quem foi chamado para explicar a Daniel a visão do carneiro e do bode?",
       "answer": "Gabriel.",
       "wrongs": [
         "Miguel.",
@@ -472,7 +472,7 @@
       "chapter": 8,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Quanto tempo a visão marcava até limpar o santuário, em Daniel?",
+      "prompt": "Quanto tempo a visão marcava até limpar o santuário, em Daniel 8?",
       "answer": "Duas mil trezentas tardes e manhãs.",
       "wrongs": [
         "Mil duzentos e noventa dias.",
@@ -487,7 +487,7 @@
       "chapter": 9,
       "verseStart": 24,
       "kind": "subject",
-      "prompt": "Quantas semanas Daniel ouviu sobre a cidade santa?",
+      "prompt": "Quantas semanas foram determinadas sobre a cidade santa, em Daniel?",
       "answer": "Setenta, até chegar a justiça eterna.",
       "wrongs": [
         "Quarenta, até chegar a paz da cidade.",
@@ -547,7 +547,7 @@
       "chapter": 10,
       "verseStart": 13,
       "kind": "subject",
-      "prompt": "Quem barrou o mensageiro por vinte e um dias, em Daniel?",
+      "prompt": "Quem barrou o anjo enviado a Daniel por vinte e um dias?",
       "answer": "O príncipe da Pérsia.",
       "wrongs": [
         "O príncipe da Grécia.",
@@ -562,7 +562,7 @@
       "chapter": 10,
       "verseStart": 13,
       "kind": "name",
-      "prompt": "Quem ajudou o mensageiro contra o príncipe da Pérsia?",
+      "prompt": "Quem ajudou o anjo enviado a Daniel contra o príncipe da Pérsia?",
       "answer": "Miguel.",
       "wrongs": [
         "Gabriel.",
@@ -577,7 +577,7 @@
       "chapter": 10,
       "verseStart": 4,
       "kind": "place",
-      "prompt": "À margem de qual rio Daniel teve a visão?",
+      "prompt": "À margem de qual rio Daniel teve a visão do homem vestido de linho?",
       "answer": "Do rio Hidequel.",
       "wrongs": [
         "Do rio Eufrates.",
@@ -622,7 +622,7 @@
       "chapter": 11,
       "verseStart": 42,
       "kind": "place",
-      "prompt": "Que terra Daniel diz que não vai escapar?",
+      "prompt": "Qual terra não escapará do rei do norte, em Daniel 11?",
       "answer": "A do Egito.",
       "wrongs": [
         "A de Edom.",
@@ -637,7 +637,7 @@
       "chapter": 11,
       "verseStart": 31,
       "kind": "curiosity",
-      "prompt": "O que as tropas põem no santuário, em Daniel?",
+      "prompt": "O que as tropas do rei do norte põem no santuário, em Daniel?",
       "answer": "Uma abominação desoladora, no lugar do sacrifício.",
       "wrongs": [
         "Um candelabro novo, no lugar da arca.",
@@ -652,7 +652,7 @@
       "chapter": 11,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Para onde se reparte o reino quebrado em Daniel?",
+      "prompt": "Para onde se reparte o reino quebrado do rei da Grécia, em Daniel?",
       "answer": "Para os quatro ventos, e não para a posteridade dele.",
       "wrongs": [
         "Para os quatro generais, e não para a posteridade dele.",
@@ -697,7 +697,7 @@
       "chapter": 12,
       "verseStart": 5,
       "kind": "place",
-      "prompt": "Onde estavam os dois seres que Daniel observou?",
+      "prompt": "Onde estavam os dois seres que Daniel viu junto ao rio, em Daniel 12?",
       "answer": "Um em cada lado do rio.",
       "wrongs": [
         "Os dois no mesmo lado do rio.",

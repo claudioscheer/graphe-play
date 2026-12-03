@@ -96,7 +96,7 @@
       "chapter": 3,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "O que acontece com os filhos de Deus quando ele se manifestar?",
+      "prompt": "O que acontece com os filhos de Deus quando Cristo se manifestar?",
       "answer": "Serão semelhantes a ele, porque o verão como ele é.",
       "reference": "1Jo 3:2",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 3,
       "verseStart": 12,
       "kind": "name",
-      "prompt": "Quem matou o irmão porque as próprias obras eram más?",
+      "prompt": "Quem matou Abel por ter más obras?",
       "answer": "Caim.",
       "reference": "1Jo 3:12",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "O que mostra o amor de que João fala?",
+      "prompt": "O que mostra o amor de Deus, em 1 João 3?",
       "answer": "A entrega da vida por nós.",
       "reference": "1Jo 3:16",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 18,
       "kind": "curiosity",
-      "prompt": "Como João manda que o amor seja praticado?",
+      "prompt": "Como João manda que o amor seja praticado, em 1 João?",
       "answer": "Em obra e em verdade, não de palavra nem de língua.",
       "reference": "1Jo 3:18",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "Qual espírito é da parte de Deus?",
+      "prompt": "Qual espírito é da parte de Deus, em 1 João 4?",
       "answer": "O que confessa que Jesus Cristo veio em carne.",
       "reference": "1Jo 4:2",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 5,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "Qual João diz que é a vitória que vence o mundo?",
+      "prompt": "O que João diz ser a vitória que vence o mundo?",
       "answer": "A nossa fé.",
       "reference": "1Jo 5:4",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 5,
       "verseStart": 6,
       "kind": "name",
-      "prompt": "Quem veio não só pela água, mas também pelo sangue?",
+      "prompt": "Quem veio não só pela água, mas também pelo sangue, em 1 João 5?",
       "answer": "Jesus, o Cristo.",
       "reference": "1Jo 5:6",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 21,
       "kind": "curiosity",
-      "prompt": "De que os filhinhos devem se guardar?",
+      "prompt": "De que os filhinhos devem se guardar, em 1 João?",
       "answer": "Dos ídolos.",
       "reference": "1Jo 5:21",
       "wrongs": [

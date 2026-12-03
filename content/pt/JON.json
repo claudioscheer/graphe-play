@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "Como acharam o culpado da tempestade, em Jonas?",
+      "prompt": "Como os marinheiros acharam o culpado da tempestade, em Jonas?",
       "answer": "Lançaram sortes, e a sorte caiu sobre Jonas.",
       "reference": "Jn 1:7",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "O que o peixe fez com Jonas?",
+      "prompt": "O que o peixe fez com Jonas ao fim de três dias?",
       "answer": "Vomitou Jonas na terra seca.",
       "reference": "Jn 2:10",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "Como Nínive reagiu à mensagem?",
+      "prompt": "Como Nínive reagiu à mensagem de Jonas?",
       "answer": "Creu em Deus, jejuou e vestiu saco.",
       "reference": "Jn 3:5",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "De quem Deus teve compaixão em Nínive?",
+      "prompt": "De quantas pessoas Deus teve compaixão em Nínive?",
       "answer": "De mais de cento e vinte mil que não discernem a direita da esquerda.",
       "reference": "Jn 4:11",
       "wrongs": [

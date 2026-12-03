@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "Como o paralítico foi posto diante de Jesus?",
+      "prompt": "Como o paralítico foi posto diante de Jesus, em Marcos?",
       "answer": "Abriram o telhado e desceram o leito por um buraco.",
       "reference": "Mc 2:4",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 14,
       "kind": "name",
-      "prompt": "Quem Jesus chamou no posto de impostos?",
+      "prompt": "Quem Jesus chamou no posto de impostos, em Marcos?",
       "answer": "Levi, filho de Alfeu.",
       "reference": "Mc 2:14",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "À terra de quem Jesus chegou, onde o espírito se chamava Legião?",
+      "prompt": "À terra de quem Jesus chegou, onde o espírito se chamava Legião, em Marcos?",
       "answer": "À terra dos gadarenos.",
       "reference": "Mc 5:1",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 7,
       "verseStart": 34,
       "kind": "curiosity",
-      "prompt": "Que palavra Jesus disse ao abrir os ouvidos do surdo?",
+      "prompt": "Que palavra Jesus disse ao abrir os ouvidos do surdo que mal falava?",
       "answer": "Efatá, que significa abre.",
       "reference": "Mc 7:34",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 8,
       "verseStart": 29,
       "kind": "subject",
-      "prompt": "Quem Pedro disse que Jesus era?",
+      "prompt": "Quem Pedro disse que Jesus era, em Marcos?",
       "answer": "O Cristo.",
       "reference": "Mc 8:29",
       "wrongs": [
@@ -426,7 +426,7 @@
       "chapter": 8,
       "verseStart": 27,
       "kind": "place",
-      "prompt": "Onde Jesus perguntou quem as pessoas diziam que ele era?",
+      "prompt": "Onde Jesus perguntou quem as pessoas diziam que ele era, em Marcos?",
       "answer": "No caminho das aldeias de Cesareia de Filipe.",
       "reference": "Mc 8:27",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 9,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "Como ficaram as roupas de Jesus no monte?",
+      "prompt": "Como ficaram as roupas de Jesus no monte, em Marcos?",
       "answer": "Brilharam, brancas como a neve, além de qualquer lavadeiro.",
       "reference": "Mc 9:3",
       "wrongs": [
@@ -516,7 +516,7 @@
       "chapter": 9,
       "verseStart": 29,
       "kind": "curiosity",
-      "prompt": "Como Jesus disse que sai o espírito mudo do menino?",
+      "prompt": "Como Jesus disse que sai o espírito mudo do menino que os discípulos não curaram?",
       "answer": "Com oração e jejum.",
       "reference": "Mc 9:29",
       "wrongs": [
@@ -576,7 +576,7 @@
       "chapter": 10,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "De quem Jesus disse que é o Reino de Deus?",
+      "prompt": "De quem Jesus disse que é o Reino de Deus, em Marcos 10?",
       "answer": "Dos meninos.",
       "reference": "Mc 10:14",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 11,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "Sobre o que Jesus montou, por cima das roupas?",
+      "prompt": "Sobre o que Jesus montou, por cima das roupas, em Marcos?",
       "answer": "Sobre um jumentinho, em cima das roupas.",
       "reference": "Mc 11:7",
       "wrongs": [
@@ -651,7 +651,7 @@
       "chapter": 12,
       "verseStart": 30,
       "kind": "subject",
-      "prompt": "Como Jesus mandou amar a Deus?",
+      "prompt": "Como Jesus mandou amar a Deus, em Marcos?",
       "answer": "Com coração, alma, entendimento e forças, por inteiro.",
       "reference": "Mc 12:30",
       "wrongs": [
@@ -771,7 +771,7 @@
       "chapter": 14,
       "verseStart": 24,
       "kind": "subject",
-      "prompt": "O que Jesus disse que era o copo da ceia?",
+      "prompt": "O que Jesus disse que era o copo da ceia, em Marcos?",
       "answer": "O sangue do novo testamento, derramado por muitos.",
       "reference": "Mc 14:24",
       "wrongs": [
@@ -816,7 +816,7 @@
       "chapter": 14,
       "verseStart": 52,
       "kind": "curiosity",
-      "prompt": "Como fugiu o rapaz que seguia Jesus na prisão?",
+      "prompt": "Como fugiu o rapaz que seguia Jesus quando o prenderam?",
       "answer": "Largou o lençol e correu sem roupa.",
       "reference": "Mc 14:52",
       "wrongs": [
@@ -846,7 +846,7 @@
       "chapter": 15,
       "verseStart": 21,
       "kind": "name",
-      "prompt": "Quem carregou a cruz de Jesus?",
+      "prompt": "Quem foi obrigado a carregar a cruz de Jesus, em Marcos?",
       "answer": "Simão de Cirene, pai de Alexandre e Rufo.",
       "reference": "Mc 15:21",
       "wrongs": [
@@ -891,7 +891,7 @@
       "chapter": 16,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "O que o jovem anunciou sobre Jesus no sepulcro?",
+      "prompt": "O que o jovem vestido de branco anunciou sobre Jesus no sepulcro?",
       "answer": "Que o Nazareno já tinha ressuscitado e não estava ali.",
       "reference": "Mc 16:6",
       "wrongs": [
@@ -906,7 +906,7 @@
       "chapter": 16,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem comprou especiarias, passado o sábado, para ungir Jesus?",
+      "prompt": "Quem comprou especiarias, passado o sábado, para ungir Jesus, em Marcos?",
       "answer": "Madalena, Salomé e Maria, mãe de Tiago.",
       "reference": "Mc 16:1",
       "wrongs": [
@@ -921,7 +921,7 @@
       "chapter": 16,
       "verseStart": 7,
       "kind": "place",
-      "prompt": "Para onde Jesus iria adiante dos discípulos?",
+      "prompt": "Para onde Jesus iria adiante dos discípulos, depois de ressuscitar?",
       "answer": "Para a Galileia.",
       "reference": "Mc 16:7",
       "wrongs": [

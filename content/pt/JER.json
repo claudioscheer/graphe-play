@@ -217,7 +217,7 @@
       "chapter": 15,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que Deus faria se Moisés e Samuel orassem pelo povo?",
+      "prompt": "O que Deus faria se Moisés e Samuel orassem pelo povo de Judá?",
       "answer": "A alma dele não estaria com o povo, e o lançaria da face.",
       "wrongs": [
         "A alma dele não estaria com o povo, e o lançaria da terra.",
@@ -322,7 +322,7 @@
       "chapter": 22,
       "verseStart": 24,
       "kind": "subject",
-      "prompt": "O que Deus faria se Conias fosse um anel na mão dele?",
+      "prompt": "O que Deus faria se tivesse Conias como um anel na sua mão?",
       "answer": "O arrancaria dali mesmo.",
       "wrongs": [
         "O apertaria com mais força.",
@@ -427,7 +427,7 @@
       "chapter": 27,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "Para onde Jeremias enviou os jugos?",
+      "prompt": "A quais reis Jeremias enviou os jugos?",
       "answer": "Aos reis de Edom, Moabe, dos filhos de Amom, Tiro e Sidom.",
       "wrongs": [
         "Aos reis do Egito, de Cuxe, de Elão, da Média e da Pérsia.",
@@ -502,7 +502,7 @@
       "chapter": 28,
       "verseStart": 17,
       "kind": "curiosity",
-      "prompt": "Quando morreu o profeta Hananias?",
+      "prompt": "Quando morreu o profeta Hananias depois de desafiar Jeremias?",
       "answer": "No sétimo mês daquele mesmo ano.",
       "wrongs": [
         "No ano seguinte, já em Jerusalém.",
@@ -712,7 +712,7 @@
       "chapter": 32,
       "verseStart": 12,
       "kind": "name",
-      "prompt": "Quem recebeu de Jeremias o documento da compra?",
+      "prompt": "Quem recebeu de Jeremias o documento da compra do campo de Hanameel?",
       "answer": "Baruque, filho de Nerias.",
       "wrongs": [
         "Gedalias, filho de Aicã.",
@@ -847,7 +847,7 @@
       "chapter": 34,
       "verseStart": 7,
       "kind": "place",
-      "prompt": "Quais cidades fortificadas de Judá ainda resistiam?",
+      "prompt": "Quais cidades fortificadas de Judá ainda resistiam aos caldeus?",
       "answer": "Laquis e Azeca.",
       "wrongs": [
         "Hebrom e Belém.",
@@ -1072,7 +1072,7 @@
       "chapter": 38,
       "verseStart": 10,
       "kind": "name",
-      "prompt": "Quem o rei encarregou de tirar Jeremias da cisterna?",
+      "prompt": "Quem Zedequias encarregou de tirar Jeremias da cisterna?",
       "answer": "Ebede-Meleque, o etíope.",
       "wrongs": [
         "Baruque, filho de Nerias.",
@@ -1102,7 +1102,7 @@
       "chapter": 38,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Quantos homens o rei deu para tirar Jeremias da cisterna?",
+      "prompt": "Quantos homens Zedequias deu para tirar Jeremias da cisterna?",
       "answer": "Trinta homens.",
       "wrongs": [
         "Dez homens.",
@@ -1282,7 +1282,7 @@
       "chapter": 41,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "Quantos homens vinham de Siquém, Siló e Samaria?",
+      "prompt": "Quantos homens vinham de Siquém, Siló e Samaria após a morte de Gedalias?",
       "answer": "Oitenta homens.",
       "wrongs": [
         "Trinta homens.",
@@ -1312,7 +1312,7 @@
       "chapter": 42,
       "verseStart": 8,
       "kind": "name",
-      "prompt": "Quem Jeremias chamou para ouvir a resposta de Deus?",
+      "prompt": "Quem Jeremias chamou para ouvir a resposta de Deus sobre o Egito?",
       "answer": "Joanã, filho de Careá, e todo o povo.",
       "wrongs": [
         "Ismael, filho de Netanias, e os dez homens.",
@@ -1372,7 +1372,7 @@
       "chapter": 43,
       "verseStart": 3,
       "kind": "name",
-      "prompt": "De quem o povo acusou de incitar Jeremias?",
+      "prompt": "De quem o povo dizia que Jeremias recebia incitação?",
       "answer": "De Baruque, filho de Nerias.",
       "wrongs": [
         "De Gedalias, filho de Aicã.",
@@ -1417,7 +1417,7 @@
       "chapter": 44,
       "verseStart": 17,
       "kind": "subject",
-      "prompt": "Quem os judeus no Egito insistiam em honrar com incenso?",
+      "prompt": "A quem os judeus no Egito insistiam em honrar com incenso?",
       "answer": "À rainha dos céus.",
       "wrongs": [
         "Ao deus Marduque.",
@@ -1492,7 +1492,7 @@
       "chapter": 45,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem era o filho de Nerias que escrevia o livro?",
+      "prompt": "Quem era o filho de Nerias que escreveu as palavras de Jeremias?",
       "answer": "Baruque.",
       "wrongs": [
         "Seraías.",
@@ -1552,7 +1552,7 @@
       "chapter": 46,
       "verseStart": 19,
       "kind": "place",
-      "prompt": "Qual cidade do Egito ficaria sem morador?",
+      "prompt": "Qual cidade do Egito ficaria sem morador, em Jeremias 46?",
       "answer": "Nofe.",
       "wrongs": [
         "Zoã.",
@@ -1567,7 +1567,7 @@
       "chapter": 46,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "Qual rio serviu de imagem para o Egito na guerra?",
+      "prompt": "A que rio o Egito foi comparado, em Jeremias?",
       "answer": "Ao Nilo.",
       "wrongs": [
         "Ao Jordão.",
@@ -1627,7 +1627,7 @@
       "chapter": 48,
       "verseStart": 42,
       "kind": "subject",
-      "prompt": "O que Deus faria no juízo a Moabe, por se exaltar contra ele?",
+      "prompt": "O que Deus faria no juízo a Moabe, por se exaltar contra o Senhor?",
       "answer": "Seria destruído e deixaria de ser povo.",
       "wrongs": [
         "Seria destruído e deixaria de ter rei.",
@@ -1717,7 +1717,7 @@
       "chapter": 49,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "O que Deus faria no juízo a Rabá dos filhos de Amom, em Jeremias?",
+      "prompt": "Em que se tornaria Rabá dos filhos de Amom, em Jeremias?",
       "answer": "Um montão de ruínas, com os lugares queimados.",
       "wrongs": [
         "Um montão de ruínas, com as portas abertas.",
@@ -1792,7 +1792,7 @@
       "chapter": 50,
       "verseStart": 23,
       "kind": "curiosity",
-      "prompt": "O que se quebrou na imagem da queda da Babilônia?",
+      "prompt": "O que foi cortado e quebrado quando a Babilônia caiu?",
       "answer": "O martelo que dominava a terra toda.",
       "wrongs": [
         "O cetro que governava o templo todo.",
@@ -1882,7 +1882,7 @@
       "chapter": 52,
       "verseStart": 31,
       "kind": "name",
-      "prompt": "Quem tirou o rei Jeoiaquim da prisão?",
+      "prompt": "Quem tirou o rei Joaquim da prisão?",
       "answer": "Evil-Merodaque, rei da Babilônia.",
       "wrongs": [
         "Nabucodonosor, rei da Babilônia.",

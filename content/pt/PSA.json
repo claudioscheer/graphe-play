@@ -171,7 +171,7 @@
       "chapter": 4,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "Por que Davi pode se deitar e dormir em paz?",
+      "prompt": "Por que Davi pode se deitar e dormir em paz, no Salmo 4?",
       "answer": "Porque só o SENHOR o faz habitar em segurança.",
       "reference": "Sl 4:8",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 5,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "Em que hora do dia Davi apresenta o clamor?",
+      "prompt": "Em que hora do dia Davi apresenta seu clamor a Deus, no Salmo 5?",
       "answer": "Logo pela manhã.",
       "reference": "Sl 5:3",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 7,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Depois das palavras de quem Davi cantou a Deus?",
+      "prompt": "De quem eram as palavras que levaram Davi a cantar a Deus, no Salmo 7?",
       "answer": "De Cuxe, descendente de Benjamim.",
       "reference": "Sl 7:1",
       "wrongs": [
@@ -456,7 +456,7 @@
       "chapter": 11,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Como mandam a alma de Davi fugir?",
+      "prompt": "Como dizem à alma de Davi que fuja, no Salmo 11?",
       "answer": "Como um pássaro, rumo ao monte.",
       "reference": "Sl 11:1",
       "wrongs": [
@@ -546,7 +546,7 @@
       "chapter": 13,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "O que Davi pergunta quando Deus esconde o rosto?",
+      "prompt": "O que Davi pergunta quando Deus esconde o rosto, no Salmo 13?",
       "answer": "Até quando será esquecido.",
       "reference": "Sl 13:1",
       "wrongs": [
@@ -636,7 +636,7 @@
       "chapter": 15,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "O que não entra no empréstimo nem contra o inocente, no Salmo 15?",
+      "prompt": "O que o justo não cobra no empréstimo nem aceita contra o inocente, no Salmo 15?",
       "answer": "Usura e peitas.",
       "reference": "Sl 15:5",
       "wrongs": [
@@ -651,7 +651,7 @@
       "chapter": 16,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "O que Deus não fará com a alma de Davi nem com o santo?",
+      "prompt": "O que Deus não fará com a alma de Davi nem com o seu Santo, no Salmo 16?",
       "answer": "Não deixará a alma no inferno nem o Santo ver corrupção.",
       "reference": "Sl 16:10",
       "wrongs": [
@@ -696,7 +696,7 @@
       "chapter": 17,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "Quando Davi ficará satisfeito com a imagem de Deus?",
+      "prompt": "Quando Davi ficará satisfeito com a semelhança de Deus, no Salmo 17?",
       "answer": "Quando acordar.",
       "reference": "Sl 17:15",
       "wrongs": [
@@ -1057,7 +1057,7 @@
       "chapter": 24,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que as portas antigas devem erguer para o Rei entrar?",
+      "prompt": "O que as portas antigas devem erguer para o Rei da glória entrar?",
       "answer": "A cabeça delas.",
       "reference": "Sl 24:7",
       "wrongs": [
@@ -1117,7 +1117,7 @@
       "chapter": 26,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "O que Davi faz nas mãos ao rodear o altar?",
+      "prompt": "O que Davi faz com as mãos ao rodear o altar?",
       "answer": "Lava as mãos para mostrar que está inocente.",
       "reference": "Sl 26:6",
       "wrongs": [
@@ -1462,7 +1462,7 @@
       "chapter": 34,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem expulsou Davi depois que ele mudou o comportamento?",
+      "prompt": "Quem expulsou Davi quando ele se fingiu de louco, no Salmo 34?",
       "answer": "Abimeleque.",
       "reference": "Sl 34:1",
       "wrongs": [
@@ -1642,7 +1642,7 @@
       "chapter": 38,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "O que atingiu Davi, junto com a mão pesada?",
+      "prompt": "O que atingiu Davi junto com a mão pesada de Deus, no Salmo 38?",
       "answer": "As flechas de Deus.",
       "reference": "Sl 38:2",
       "wrongs": [
@@ -1777,7 +1777,7 @@
       "chapter": 41,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "O que fez o amigo íntimo que comia o pão de Davi?",
+      "prompt": "O que o amigo que comia o pão de Davi fez contra ele, no Salmo 41?",
       "answer": "Ergueu o calcanhar contra ele.",
       "reference": "Sl 41:9",
       "wrongs": [
@@ -2182,7 +2182,7 @@
       "chapter": 49,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "A quem se parece quem está por cima e não entende, no Salmo 49?",
+      "prompt": "A que se parece o homem honrado que não entende, no Salmo 49?",
       "answer": "Aos bichos, que também morrem.",
       "reference": "Sl 49:20",
       "wrongs": [
@@ -4660,7 +4660,7 @@
       "chapter": 114,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que fizeram o mar e o Jordão?",
+      "prompt": "O que o mar e o Jordão fizeram quando Israel saiu do Egito?",
       "answer": "O mar fugiu, e o Jordão voltou atrás.",
       "reference": "Sl 114:3",
       "wrongs": [
@@ -5321,7 +5321,7 @@
       "chapter": 128,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "Quem ainda será visto, junto com a paz sobre Israel?",
+      "prompt": "Quem o homem que teme a Deus ainda verá, no Salmo 128?",
       "answer": "Os filhos dos filhos.",
       "reference": "Sl 128:6",
       "wrongs": [

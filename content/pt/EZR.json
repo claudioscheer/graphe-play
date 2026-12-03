@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Quem Esdras lista entre os que voltaram a Judá?",
+      "prompt": "Quem Esdras lista entre os que voltaram a Judá com Zorobabel?",
       "answer": "Os que Nabucodonosor tinha levado à Babilônia.",
       "reference": "Ed 2:1",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "O que os construtores fizeram no começo do templo após o exílio, em Esdras?",
+      "prompt": "O que os construtores fizeram no começo da reconstrução do templo, em Esdras?",
       "answer": "Puseram os alicerces da casa de Deus.",
       "reference": "Ed 3:10",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "Até quando a reconstrução em Jerusalém ficou parada?",
+      "prompt": "Até quando a reconstrução do templo em Jerusalém ficou parada?",
       "answer": "Até o segundo ano do rei Dario.",
       "reference": "Ed 4:24",
       "wrongs": [
@@ -501,7 +501,7 @@
       "chapter": 9,
       "verseStart": 9,
       "kind": "place",
-      "prompt": "Diante de quais reis Deus foi bondoso, na oração de Esdras?",
+      "prompt": "Diante de quais reis Deus mostrou bondade a Israel, na oração de Esdras?",
       "answer": "Diante dos reis da Pérsia.",
       "reference": "Ed 9:9",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 10,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "No tempo de Esdras, o que ocorria a quem não viesse em três dias?",
+      "prompt": "No tempo de Esdras, o que ocorria a quem não viesse a Jerusalém em três dias?",
       "answer": "A fazenda ficava em interdito e ele era separado da congregação.",
       "reference": "Ed 10:8",
       "wrongs": [

@@ -7,7 +7,7 @@
       "verseStart": 7,
       "verseEnd": 8,
       "kind": "subject",
-      "prompt": "Por que acolher quem partiu em viagem por causa do nome de Deus?",
+      "prompt": "Por que acolher quem partiu em viagem por causa do nome de Deus, em 3 João?",
       "answer": "Para ser cooperador da verdade.",
       "reference": "3Jo 1:7-8",
       "wrongs": [
@@ -22,7 +22,7 @@
       "chapter": 1,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem é o amado a quem o presbítero escreve?",
+      "prompt": "Quem é o amado a quem o presbítero escreve, em 3 João?",
       "answer": "Gaio.",
       "reference": "3Jo 1:1",
       "wrongs": [
@@ -37,7 +37,7 @@
       "chapter": 1,
       "verseStart": 9,
       "kind": "name",
-      "prompt": "Quem procurava ter o primado e não recebia o presbítero?",
+      "prompt": "Quem procurava ter o primado e não recebia o presbítero, em 3 João?",
       "answer": "Diótrefes.",
       "reference": "3Jo 1:9",
       "wrongs": [
@@ -52,7 +52,7 @@
       "chapter": 1,
       "verseStart": 12,
       "kind": "name",
-      "prompt": "Quem recebia bom testemunho de todos e da verdade?",
+      "prompt": "Quem recebia bom testemunho de todos e da verdade, em 3 João?",
       "answer": "Demétrio.",
       "reference": "3Jo 1:12",
       "wrongs": [

@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "Com o que Deus vasculhará Jerusalém?",
+      "prompt": "Com o que Deus vasculhará Jerusalém, em Sofonias?",
       "answer": "Com lanternas.",
       "reference": "Sf 1:12",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "A que cidades Moabe e Amom serão iguais?",
+      "prompt": "A que cidades Moabe e Amom serão iguais, em Sofonias?",
       "answer": "A Sodoma e a Gomorra.",
       "reference": "Sf 2:9",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "Que povo Sofonias diz que vai restar?",
+      "prompt": "Como será o resto de Israel, em Sofonias?",
       "answer": "Um povo humilde e pobre.",
       "reference": "Sf 3:12",
       "wrongs": [

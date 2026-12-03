@@ -36,7 +36,7 @@
       "chapter": 1,
       "verseStart": 8,
       "kind": "place",
-      "prompt": "Qual cidade Judá conquistou e incendiou?",
+      "prompt": "Qual cidade Judá conquistou e incendiou, em Juízes?",
       "answer": "Jerusalém.",
       "reference": "Jz 1:8",
       "wrongs": [
@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 16,
       "kind": "subject",
-      "prompt": "Quem Deus levantava para salvar Israel dos saqueadores?",
+      "prompt": "Quem Deus levantava para salvar Israel dos saqueadores, depois de Josué?",
       "answer": "Juízes.",
       "reference": "Jz 2:16",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 5,
       "kind": "place",
-      "prompt": "Que nome deram ao lugar onde o anjo falou a Israel?",
+      "prompt": "Que nome Israel deu ao lugar onde o anjo do Senhor falou, em Juízes?",
       "answer": "Boquim.",
       "reference": "Jz 2:5",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 7,
       "verseStart": 25,
       "kind": "name",
-      "prompt": "Quais chefes de Midiã foram capturados e mortos?",
+      "prompt": "Quais chefes de Midiã os homens de Efraim capturaram e mataram?",
       "answer": "Orebe e Zeebe.",
       "reference": "Jz 7:25",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 7,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "O que havia dentro dos jarros dos trezentos, em Juízes?",
+      "prompt": "O que havia dentro dos jarros dos trezentos de Gideão?",
       "answer": "Tochas acesas.",
       "reference": "Jz 7:16",
       "wrongs": [
@@ -456,7 +456,7 @@
       "chapter": 8,
       "verseStart": 6,
       "kind": "place",
-      "prompt": "Qual cidade zombou de Gideão e negou pão aos homens dele?",
+      "prompt": "Qual cidade zombou de Gideão e negou pão antes de Penuel?",
       "answer": "Sucote.",
       "reference": "Jz 8:6",
       "wrongs": [
@@ -771,7 +771,7 @@
       "chapter": 13,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "Como o anjo subiu diante de Manoá e da mulher?",
+      "prompt": "Como o anjo do Senhor subiu diante de Manoá e de sua mulher?",
       "answer": "No meio da chama do altar.",
       "reference": "Jz 13:20",
       "wrongs": [
@@ -861,7 +861,7 @@
       "chapter": 15,
       "verseStart": 17,
       "kind": "place",
-      "prompt": "Que nome Sansão deu ao lugar da queixada?",
+      "prompt": "Que nome Sansão deu ao lugar onde lançou a queixada do jumento?",
       "answer": "Ramate-Leí.",
       "reference": "Jz 15:17",
       "wrongs": [
@@ -981,7 +981,7 @@
       "chapter": 17,
       "verseStart": 12,
       "kind": "name",
-      "prompt": "Quem Mica consagrou como sacerdote da casa?",
+      "prompt": "Quem Mica consagrou como sacerdote depois do próprio filho?",
       "answer": "Um jovem levita.",
       "reference": "Jz 17:12",
       "wrongs": [
@@ -1222,7 +1222,7 @@
       "chapter": 21,
       "verseStart": 8,
       "kind": "place",
-      "prompt": "Qual cidade não foi à reunião em Mispá?",
+      "prompt": "Qual cidade não foi à reunião de Israel em Mispá, em Juízes?",
       "answer": "Jabes-Gileade.",
       "reference": "Jz 21:8",
       "wrongs": [

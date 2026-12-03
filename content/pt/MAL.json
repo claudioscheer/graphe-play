@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 4,
       "kind": "name",
-      "prompt": "Com quem a aliança deve ficar, em Malaquias?",
+      "prompt": "Com quem Deus fez aliança, em Malaquias 2?",
       "answer": "Com Levi.",
       "reference": "Ml 2:4",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Quem Malaquias diz que Deus enviará adiante?",
+      "prompt": "Quem Malaquias diz que Deus enviará para preparar o caminho?",
       "answer": "O mensageiro dele.",
       "reference": "Ml 3:1",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 4,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "O que Elias fará com pais e filhos?",
+      "prompt": "O que Elias fará com pais e filhos, em Malaquias?",
       "answer": "Converterá o coração dos pais aos filhos e o dos filhos aos pais.",
       "reference": "Ml 4:6",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem escreveu Malaquias?",
+      "prompt": "Quem escreveu o livro de Malaquias?",
       "answer": "Malaquias.",
       "reference": "Malaquias",
       "wrongs": [

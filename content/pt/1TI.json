@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "O que aconteceu com alguns que rejeitaram a boa consciência?",
+      "prompt": "O que aconteceu com alguns que rejeitaram a boa consciência, em 1 Timóteo?",
       "answer": "Naufragaram na fé.",
       "reference": "1Tm 1:19",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Como deve ser o bispo, segundo Paulo?",
+      "prompt": "Como deve ser o bispo, em 1 Timóteo?",
       "answer": "Irrepreensível, marido de uma mulher e apto para ensinar.",
       "reference": "1Tm 3:2",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "O que Paulo diz que a igreja é?",
+      "prompt": "O que Paulo diz ser a igreja do Deus vivo?",
       "answer": "A coluna e firmeza da verdade.",
       "reference": "1Tm 3:15",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 4,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que alguns vão proibir nos últimos tempos, segundo Paulo?",
+      "prompt": "O que alguns vão proibir e ordenar nos últimos tempos, em 1 Timóteo?",
       "answer": "O casamento e a abstinência dos alimentos.",
       "reference": "1Tm 4:3",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Como Timóteo recebeu o dom, em 1 Timóteo?",
+      "prompt": "Como Timóteo recebeu o dom que havia nele, em 1 Timóteo?",
       "answer": "Por profecia, com a imposição das mãos do presbitério.",
       "reference": "1Tm 4:14",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 5,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "Qual é a idade mínima para registrar uma viúva?",
+      "prompt": "Qual é a idade mínima para registrar uma viúva, em 1 Timóteo?",
       "answer": "Sessenta anos.",
       "reference": "1Tm 5:9",
       "wrongs": [

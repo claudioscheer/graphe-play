@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 18,
       "kind": "name",
-      "prompt": "Que pescadores Jesus chamou no mar da Galileia?",
+      "prompt": "Que dois irmãos pescadores Jesus chamou primeiro no mar da Galileia?",
       "answer": "Simão Pedro e André, irmão dele.",
       "reference": "Mt 4:18",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 5,
       "verseStart": 44,
       "kind": "curiosity",
-      "prompt": "O que Jesus mandou fazer pelos inimigos?",
+      "prompt": "O que Jesus mandou fazer pelos inimigos, em Mateus?",
       "answer": "Amá-los e orar por quem os persegue.",
       "reference": "Mt 5:44",
       "wrongs": [
@@ -306,7 +306,7 @@
       "chapter": 6,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "Como Jesus ensinou a começar a oração?",
+      "prompt": "Como Jesus ensinou a começar a oração, em Mateus?",
       "answer": "Chamando a Deus de Pai nosso, que está nos céus.",
       "reference": "Mt 6:9",
       "wrongs": [
@@ -351,7 +351,7 @@
       "chapter": 6,
       "verseStart": 33,
       "kind": "curiosity",
-      "prompt": "O que Jesus mandou buscar antes de tudo?",
+      "prompt": "O que Jesus mandou buscar antes de tudo, em Mateus?",
       "answer": "O Reino de Deus, junto com a justiça dele.",
       "reference": "Mt 6:33",
       "wrongs": [
@@ -426,7 +426,7 @@
       "chapter": 8,
       "verseStart": 5,
       "kind": "name",
-      "prompt": "Quem pediu a cura do servo em Cafarnaum?",
+      "prompt": "Quem pediu a cura do servo em Cafarnaum, em Mateus?",
       "answer": "Um centurião.",
       "reference": "Mt 8:5",
       "wrongs": [
@@ -501,7 +501,7 @@
       "chapter": 9,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "Havia quanto tempo a mulher perdia sangue, em Mateus?",
+      "prompt": "Havia quanto tempo a mulher do fluxo de sangue sofria, em Mateus?",
       "answer": "Havia doze anos.",
       "reference": "Mt 9:20",
       "wrongs": [
@@ -876,7 +876,7 @@
       "chapter": 16,
       "verseStart": 16,
       "kind": "subject",
-      "prompt": "Quem Simão Pedro disse que Jesus era?",
+      "prompt": "Quem Simão Pedro disse que Jesus era, em Mateus?",
       "answer": "O Cristo e o Filho do Deus vivo.",
       "reference": "Mt 16:16",
       "wrongs": [
@@ -891,7 +891,7 @@
       "chapter": 16,
       "verseStart": 17,
       "kind": "name",
-      "prompt": "De quem Jesus disse que Simão era filho?",
+      "prompt": "De quem Jesus disse que Simão Pedro era filho?",
       "answer": "De Jonas.",
       "reference": "Mt 16:17",
       "wrongs": [
@@ -936,7 +936,7 @@
       "chapter": 17,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Como Jesus apareceu ao se transfigurar?",
+      "prompt": "Como Jesus apareceu ao se transfigurar, em Mateus?",
       "answer": "O rosto brilhou feito o sol, e a roupa ficou branca.",
       "reference": "Mt 17:2",
       "wrongs": [
@@ -996,7 +996,7 @@
       "chapter": 18,
       "verseStart": 22,
       "kind": "subject",
-      "prompt": "Até quantas vezes Jesus mandou Pedro perdoar?",
+      "prompt": "Até quantas vezes Jesus mandou Pedro perdoar, em Mateus?",
       "answer": "Até setenta vezes sete.",
       "reference": "Mt 18:22",
       "wrongs": [
@@ -1026,7 +1026,7 @@
       "chapter": 18,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "Quanto o servo devia ao rei na parábola, em Mateus?",
+      "prompt": "Na parábola do servo que não perdoou, quanto ele devia ao rei?",
       "answer": "Dez mil talentos.",
       "reference": "Mt 18:24",
       "wrongs": [
@@ -1086,7 +1086,7 @@
       "chapter": 19,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "O que passa mais fácil que um rico no Reino de Deus?",
+      "prompt": "O que é mais fácil do que um rico entrar no Reino de Deus?",
       "answer": "Um camelo, pelo buraco de uma agulha.",
       "reference": "Mt 19:24",
       "wrongs": [
@@ -1116,7 +1116,7 @@
       "chapter": 20,
       "verseStart": 20,
       "kind": "name",
-      "prompt": "Quem pediu tronos para os filhos de Zebedeu?",
+      "prompt": "Quem pediu tronos para os filhos de Zebedeu, em Mateus?",
       "answer": "A mãe deles.",
       "reference": "Mt 20:20",
       "wrongs": [
@@ -1161,7 +1161,7 @@
       "chapter": 21,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "O que a multidão clamava a Jesus na entrada em Jerusalém?",
+      "prompt": "O que a multidão clamava a Jesus na entrada em Jerusalém, em Mateus?",
       "answer": "Hosana ao Filho de Davi, bendito o que vem em nome do Senhor.",
       "reference": "Mt 21:9",
       "wrongs": [
@@ -1221,7 +1221,7 @@
       "chapter": 22,
       "verseStart": 37,
       "kind": "subject",
-      "prompt": "Como Jesus disse para amar a Deus?",
+      "prompt": "Como Jesus disse para amar a Deus, em Mateus?",
       "answer": "Com o coração, a alma e o pensamento por inteiro.",
       "reference": "Mt 22:37",
       "wrongs": [
@@ -1251,7 +1251,7 @@
       "chapter": 22,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Quem encheu a festa depois que os convidados recusaram, em Mateus?",
+      "prompt": "Quem encheu a festa de casamento depois que os convidados recusaram, em Mateus?",
       "answer": "Gente achada pelos caminhos, maus e bons.",
       "reference": "Mt 22:10",
       "wrongs": [
@@ -1281,7 +1281,7 @@
       "chapter": 23,
       "verseStart": 27,
       "kind": "subject",
-      "prompt": "A que Jesus comparou os escribas e fariseus?",
+      "prompt": "A que Jesus comparou os escribas e fariseus, em Mateus 23?",
       "answer": "A túmulos caiados, belos fora e impuros dentro.",
       "reference": "Mt 23:27",
       "wrongs": [
@@ -1296,7 +1296,7 @@
       "chapter": 23,
       "verseStart": 35,
       "kind": "name",
-      "prompt": "De Abel até quem Jesus falou do sangue justo?",
+      "prompt": "Jesus disse que o sangue dos justos seria cobrado de Abel até quem?",
       "answer": "Até Zacarias, filho de Baraquias.",
       "reference": "Mt 23:35",
       "wrongs": [
@@ -1401,7 +1401,7 @@
       "chapter": 25,
       "verseStart": 33,
       "kind": "subject",
-      "prompt": "De que lado o Rei porá ovelhas e bodes?",
+      "prompt": "De que lado o Rei porá as ovelhas e os bodes, no juízo final?",
       "answer": "As ovelhas à direita e os bodes à esquerda.",
       "reference": "Mt 25:33",
       "wrongs": [
@@ -1431,7 +1431,7 @@
       "chapter": 25,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "Quantos talentos o homem entregou aos três servos, em Mateus?",
+      "prompt": "Quantos talentos o homem entregou a cada um dos três servos, na parábola dos talentos?",
       "answer": "Cinco, dois e um.",
       "reference": "Mt 25:15",
       "wrongs": [
@@ -1446,7 +1446,7 @@
       "chapter": 26,
       "verseStart": 28,
       "kind": "subject",
-      "prompt": "O que Jesus disse que o cálice era, na ceia?",
+      "prompt": "O que Jesus disse que era o cálice da ceia, em Mateus?",
       "answer": "O sangue do novo testamento, derramado para remissão dos pecados.",
       "reference": "Mt 26:28",
       "wrongs": [
@@ -1506,7 +1506,7 @@
       "chapter": 27,
       "verseStart": 50,
       "kind": "subject",
-      "prompt": "Como Jesus morreu na cruz?",
+      "prompt": "Como foram os últimos instantes de Jesus na cruz, em Mateus?",
       "answer": "Gritou bem alto e rendeu o espírito.",
       "reference": "Mt 27:50",
       "wrongs": [

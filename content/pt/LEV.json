@@ -157,7 +157,7 @@
       "chapter": 11,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "Que animal da terra a lei permite comer, em Levítico?",
+      "prompt": "Que tipo de animal da terra se pode comer, em Levítico?",
       "answer": "O que tem unhas fendidas e rumina.",
       "reference": "Lv 11:3",
       "wrongs": [
@@ -218,7 +218,7 @@
       "chapter": 15,
       "verseStart": 13,
       "kind": "subject",
-      "prompt": "O que o homem faz depois que o fluxo passa, antes de oferecer, em Levítico?",
+      "prompt": "O que o homem faz depois que passa o seu fluxo, em Levítico?",
       "answer": "Conta sete dias, lava a roupa e banha a carne.",
       "reference": "Lv 15:13",
       "wrongs": [
@@ -400,7 +400,7 @@
       "chapter": 27,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Como ficam as pessoas de um voto particular, em Levítico?",
+      "prompt": "A quem pertencem as pessoas de um voto particular, em Levítico?",
       "answer": "Segundo a avaliação, serão do Senhor.",
       "reference": "Lv 27:2",
       "wrongs": [

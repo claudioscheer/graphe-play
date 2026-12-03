@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Quem é a destinatária do presbítero, com os filhos dela?",
+      "prompt": "Quem é a destinatária do presbítero, em 2 João?",
       "answer": "A senhora eleita.",
       "reference": "2Jo 1:1",
       "wrongs": [
@@ -37,7 +37,7 @@
       "verseStart": 9,
       "verseEnd": 10,
       "kind": "curiosity",
-      "prompt": "O que não se deve fazer com quem não traz a doutrina de Cristo?",
+      "prompt": "O que não se deve fazer com quem não traz a doutrina de Cristo, em 2 João?",
       "answer": "Não o receber em casa nem saudá-lo.",
       "reference": "2Jo 1:9-10",
       "wrongs": [
@@ -52,7 +52,7 @@
       "chapter": 1,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "Com o que o presbítero não quis escrever o restante?",
+      "prompt": "Com o que o presbítero não quis escrever o restante da carta, em 2 João?",
       "answer": "Com papel e tinta; preferiu falar face a face.",
       "reference": "2Jo 1:12",
       "wrongs": [

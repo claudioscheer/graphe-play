@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 22,
       "kind": "curiosity",
-      "prompt": "O que Mardoqueu fez ao descobrir o plano contra o rei?",
+      "prompt": "O que Mardoqueu fez ao descobrir o plano contra o rei Assuero?",
       "answer": "Contou a Ester, e ela avisou o rei.",
       "reference": "Et 2:22",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 15,
       "kind": "place",
-      "prompt": "Que cidade ficou confusa quando o decreto saiu, em Ester?",
+      "prompt": "Que cidade ficou confusa com o decreto contra os judeus, em Ester?",
       "answer": "A cidade de Susã.",
       "reference": "Et 3:15",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 2,
       "kind": "place",
-      "prompt": "Por que Mardoqueu não entrou pela porta do rei?",
+      "prompt": "Por que Mardoqueu não entrou pela porta do rei Assuero?",
       "answer": "Porque ninguém de saco podia passar.",
       "reference": "Et 4:2",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 4,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "O que Mardoqueu disse se Ester ficasse calada?",
+      "prompt": "O que Mardoqueu disse que aconteceria se Ester ficasse calada?",
       "answer": "O socorro viria de outro lugar, mas ela e a família pereceriam.",
       "reference": "Et 4:14",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "Quem Ester convidou para o banquete?",
+      "prompt": "Quem Ester convidou para o primeiro banquete?",
       "answer": "O rei e Hamã.",
       "reference": "Et 5:4",
       "wrongs": [
@@ -351,7 +351,7 @@
       "chapter": 6,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "O que o rei fez na noite sem sono, em Ester?",
+      "prompt": "O que Assuero fez na noite sem sono, em Ester?",
       "answer": "Mandou ler as crônicas do reino.",
       "reference": "Et 6:1",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 7,
       "verseStart": 9,
       "kind": "name",
-      "prompt": "Quem revelou ao rei a forca de Hamã?",
+      "prompt": "Quem revelou a Assuero a forca de Hamã?",
       "answer": "Harbona, um dos camareiros.",
       "reference": "Et 7:9",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 7,
       "verseStart": 7,
       "kind": "place",
-      "prompt": "Para onde o rei foi, irado, durante o banquete, em Ester?",
+      "prompt": "Para onde Assuero foi, irado, no segundo banquete de Ester?",
       "answer": "Para o jardim do palácio.",
       "reference": "Et 7:7",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 7,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "Onde estava Hamã quando o rei voltou?",
+      "prompt": "Onde estava Hamã quando Assuero voltou?",
       "answer": "Sobre o leito em que Ester estava.",
       "reference": "Et 7:8",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 8,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "Como Mardoqueu saiu da presença do rei?",
+      "prompt": "Como Mardoqueu saiu da presença de Assuero?",
       "answer": "Com roupa real azul e branca, e coroa de ouro.",
       "reference": "Et 8:15",
       "wrongs": [
@@ -486,7 +486,7 @@
       "chapter": 9,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "O que ocorreu no dia em que queriam vencer os judeus, em Ester?",
+      "prompt": "O que ocorreu no dia em que os inimigos dos judeus queriam vencê-los, em Ester?",
       "answer": "Aconteceu o inverso: os judeus venceram.",
       "reference": "Et 9:1",
       "wrongs": [
@@ -546,7 +546,7 @@
       "chapter": 10,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "Qual cargo Mardoqueu teve diante de Assuero?",
+      "prompt": "Que posição Mardoqueu ocupou no reino de Assuero?",
       "answer": "Foi o segundo, logo abaixo do rei.",
       "reference": "Et 10:3",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem escreveu Ester?",
+      "prompt": "Quem escreveu o livro de Ester?",
       "answer": "O livro não diz o autor.",
       "reference": "Ester",
       "wrongs": [

@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "O que comeu a plantação na profecia de Joel?",
+      "prompt": "Quais quatro insetos comeram a plantação na profecia de Joel?",
       "answer": "A lagarta, o gafanhoto, a locusta e o pulgão.",
       "reference": "Jl 1:4",
       "wrongs": [
@@ -36,7 +36,7 @@
       "chapter": 1,
       "verseStart": 14,
       "kind": "place",
-      "prompt": "Onde o povo devia clamar por causa da praga, em Joel?",
+      "prompt": "Onde o povo de Judá devia clamar por causa da praga, em Joel?",
       "answer": "Na casa de Deus.",
       "reference": "Jl 1:14",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "Onde a trombeta anuncia o dia em Joel?",
+      "prompt": "Onde se toca a trombeta que anuncia o dia do Senhor, em Joel?",
       "answer": "Em Sião.",
       "reference": "Jl 2:1",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 31,
       "kind": "curiosity",
-      "prompt": "Em que o sol e a lua se tornam antes do dia grande, em Joel?",
+      "prompt": "O que acontece ao sol e à lua antes do dia do Senhor, em Joel?",
       "answer": "O sol vira trevas e a lua vira sangue.",
       "reference": "Jl 2:31",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "Por que preço as nações venderam os jovens de Judá?",
+      "prompt": "Por que preço as nações venderam os jovens de Judá, em Joel?",
       "answer": "Um menino por uma meretriz e uma menina por vinho.",
       "reference": "Jl 3:3",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 18,
       "kind": "curiosity",
-      "prompt": "O que corre dos montes quando Judá é restaurado, em Joel?",
+      "prompt": "O que corre dos montes e dos outeiros quando Judá é restaurado, em Joel?",
       "answer": "Mosto dos montes, e leite dos outeiros.",
       "reference": "Jl 3:18",
       "wrongs": [

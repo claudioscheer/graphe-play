@@ -51,7 +51,7 @@
       "chapter": 2,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "Como a graça de Deus ensina a viver agora?",
+      "prompt": "Como a graça de Deus ensina a viver agora, em Tito 2?",
       "answer": "Sóbria, justa e piamente, renunciando à impiedade e às concupiscências mundanas.",
       "reference": "Tt 2:12",
       "wrongs": [
@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "O que as mulheres idosas devem ensinar às moças?",
+      "prompt": "O que as mulheres idosas devem ensinar às moças, em Tito 2?",
       "answer": "A serem prudentes e a amar o marido e os filhos.",
       "reference": "Tt 2:4",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "O que os crentes ficam aguardando, segundo Paulo?",
+      "prompt": "O que os crentes ficam aguardando, em Tito 2?",
       "answer": "A bem-aventurada esperança e o aparecimento da glória de Jesus Cristo.",
       "reference": "Tt 2:13",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 3,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "Como Deus salvou, se não foi pelas obras?",
+      "prompt": "Como Deus nos salvou, se não foi pelas obras, em Tito 3?",
       "answer": "Pela misericórdia, pela lavagem da regeneração e da renovação do Espírito Santo.",
       "reference": "Tt 3:5",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 3,
       "verseStart": 13,
       "kind": "name",
-      "prompt": "Quem Tito devia ajudar na viagem?",
+      "prompt": "Quem Tito devia ajudar na viagem, em Tito 3?",
       "answer": "Zenas, doutor da lei, e Apolo.",
       "reference": "Tt 3:13",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 12,
       "kind": "place",
-      "prompt": "Onde Paulo decidiu passar o inverno, em Tito?",
+      "prompt": "Onde Paulo decidiu passar o inverno, na carta a Tito?",
       "answer": "Em Nicópolis.",
       "reference": "Tt 3:12",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Depois de quantas admoestações se evita o homem herege?",
+      "prompt": "Depois de quantas admoestações se evita o homem herege, em Tito 3?",
       "answer": "Depois de uma e outra.",
       "reference": "Tt 3:10",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem escreveu Tito?",
+      "prompt": "Quem escreveu o livro de Tito?",
       "answer": "Paulo.",
       "reference": "Tito",
       "wrongs": [

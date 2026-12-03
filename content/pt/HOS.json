@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 19,
       "kind": "subject",
-      "prompt": "Até quando Deus promete se casar com Israel?",
+      "prompt": "Até quando Deus promete se casar com Israel, em Oséias?",
       "answer": "Para sempre, em justiça, juízo, benignidade e misericórdias.",
       "reference": "Os 2:19",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "Que título Israel deixa de usar para Deus?",
+      "prompt": "Que título Israel deixa de usar para Deus, em Oséias?",
       "answer": "Baal; passa a dizer marido.",
       "reference": "Os 2:16",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "O que Oséias pagou pela mulher?",
+      "prompt": "O que Oséias pagou pela mulher adúltera?",
       "answer": "Quinze peças de prata, mais cevada.",
       "reference": "Os 3:2",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 4,
       "verseStart": 17,
       "kind": "curiosity",
-      "prompt": "A que Efraim se prendeu?",
+      "prompt": "A que Efraim se prendeu, em Oséias?",
       "answer": "Aos ídolos.",
       "reference": "Os 4:17",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 13,
       "kind": "place",
-      "prompt": "Onde Efraim buscou cura, sem conseguir?",
+      "prompt": "Onde Efraim buscou cura sem conseguir, em Oséias?",
       "answer": "Na Assíria.",
       "reference": "Os 5:13",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "Como Deus age contra Efraim e Judá quando a cura falha?",
+      "prompt": "Como Deus age contra Efraim e Judá quando a Assíria não os cura?",
       "answer": "Como leão que despedaça e vai embora.",
       "reference": "Os 5:14",
       "wrongs": [
@@ -276,7 +276,7 @@
       "chapter": 6,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "O que Deus pede a Israel mais que oferta?",
+      "prompt": "O que Deus pede a Israel mais que oferta, em Oséias?",
       "answer": "Misericórdia e conhecimento dele.",
       "reference": "Os 6:6",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 6,
       "verseStart": 7,
       "kind": "name",
-      "prompt": "Como quem Israel quebrou a aliança?",
+      "prompt": "Que comparação Oséias usa ao falar da aliança que Israel quebrou?",
       "answer": "Como Adão.",
       "reference": "Os 6:7",
       "wrongs": [
@@ -321,7 +321,7 @@
       "chapter": 6,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "Em que dia Israel espera ser levantado?",
+      "prompt": "Em que dia Israel espera ser levantado, em Oséias?",
       "answer": "No terceiro dia.",
       "reference": "Os 6:2",
       "wrongs": [
@@ -336,7 +336,7 @@
       "chapter": 7,
       "verseStart": 11,
       "kind": "subject",
-      "prompt": "Para onde Efraim voa sem pensar?",
+      "prompt": "A quem Efraim recorre, como pomba sem juízo, em Oséias?",
       "answer": "Chama o Egito e vai à Assíria.",
       "reference": "Os 7:11",
       "wrongs": [
@@ -366,7 +366,7 @@
       "chapter": 7,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "A que comida Efraim é comparado?",
+      "prompt": "A que comida Efraim é comparado, em Oséias?",
       "answer": "A um bolo que ninguém virou.",
       "reference": "Os 7:8",
       "wrongs": [
@@ -396,7 +396,7 @@
       "chapter": 8,
       "verseStart": 9,
       "kind": "place",
-      "prompt": "Para onde Efraim sobe sozinho?",
+      "prompt": "Para onde Efraim sobe sozinho, em Oséias?",
       "answer": "Para a Assíria.",
       "reference": "Os 8:9",
       "wrongs": [
@@ -441,7 +441,7 @@
       "chapter": 9,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "Para onde Efraim vai em vez de ficar na terra?",
+      "prompt": "O que acontece a Efraim por não ficar na terra do Senhor?",
       "answer": "Volta ao Egito e come comida imunda na Assíria.",
       "reference": "Os 9:3",
       "wrongs": [
@@ -456,7 +456,7 @@
       "chapter": 9,
       "verseStart": 6,
       "kind": "place",
-      "prompt": "Qual cidade sepulta quem foge ao Egito?",
+      "prompt": "Qual cidade sepulta os que fogem para o Egito, em Oséias?",
       "answer": "Mênfis.",
       "reference": "Os 9:6",
       "wrongs": [
@@ -486,7 +486,7 @@
       "chapter": 10,
       "verseStart": 15,
       "kind": "subject",
-      "prompt": "Que fim tem o rei de Israel ligado a Betel?",
+      "prompt": "O que acontecerá ao rei de Israel por causa da maldade, em Oséias?",
       "answer": "De madrugada ele será totalmente destruído.",
       "reference": "Os 10:15",
       "wrongs": [
@@ -531,7 +531,7 @@
       "chapter": 10,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "O que o povo gritará aos montes, em Oséias?",
+      "prompt": "O que o povo gritará aos montes e aos outeiros, em Oséias?",
       "answer": "Que os cubram, e que os outeiros caiam em cima.",
       "reference": "Os 10:8",
       "wrongs": [
@@ -546,7 +546,7 @@
       "chapter": 11,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "Por que Deus não acaba com Efraim?",
+      "prompt": "Por que Deus não acaba com Efraim, em Oséias?",
       "answer": "Porque ele é Deus, não um homem, e segura a ira.",
       "reference": "Os 11:9",
       "wrongs": [
@@ -576,7 +576,7 @@
       "chapter": 11,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "Com que Deus puxou Israel para perto?",
+      "prompt": "Com o que Deus puxou Israel para si, em Oséias?",
       "answer": "Com cordas humanas e laços de amor.",
       "reference": "Os 11:4",
       "wrongs": [
@@ -591,7 +591,7 @@
       "chapter": 12,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "O que Jacó deve guardar diante de Deus, em Oséias?",
+      "prompt": "O que Jacó deve guardar e fazer, em Oséias?",
       "answer": "A benevolência, o juízo e esperar sempre.",
       "reference": "Os 12:6",
       "wrongs": [
@@ -621,7 +621,7 @@
       "chapter": 12,
       "verseStart": 4,
       "kind": "place",
-      "prompt": "Onde Oséias diz que foi achado quem lutou com o anjo?",
+      "prompt": "Onde Oséias diz que foi achado aquele que lutou com o anjo?",
       "answer": "Em Betel.",
       "reference": "Os 12:4",
       "wrongs": [
@@ -666,7 +666,7 @@
       "chapter": 13,
       "verseStart": 1,
       "kind": "name",
-      "prompt": "Por qual deus Efraim se perdeu na culpa?",
+      "prompt": "Por causa de qual deus Efraim pecou e morreu, em Oséias?",
       "answer": "Por Baal.",
       "reference": "Os 13:1",
       "wrongs": [
@@ -681,7 +681,7 @@
       "chapter": 13,
       "verseStart": 5,
       "kind": "place",
-      "prompt": "Em que terra Deus conheceu Israel?",
+      "prompt": "Em que terra Deus conheceu Israel, em Oséias?",
       "answer": "No deserto, terra seca.",
       "reference": "Os 13:5",
       "wrongs": [
@@ -696,7 +696,7 @@
       "chapter": 13,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "Como Deus deu e retirou o rei de Israel?",
+      "prompt": "Por que Deus deu e tirou o rei de Israel, em Oséias?",
       "answer": "Deu por ira e tirou por furor.",
       "reference": "Os 13:11",
       "wrongs": [
@@ -726,7 +726,7 @@
       "chapter": 14,
       "verseStart": 5,
       "kind": "place",
-      "prompt": "As raízes de Israel se parecem com as de qual terra?",
+      "prompt": "As raízes de Israel se parecem com as de qual terra, em Oséias?",
       "answer": "Com as do Líbano.",
       "reference": "Os 14:5",
       "wrongs": [
@@ -756,7 +756,7 @@
       "chapter": 14,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "A que flor Israel vai se parecer?",
+      "prompt": "A que flor Israel vai se parecer, em Oséias?",
       "answer": "Ao lírio.",
       "reference": "Os 14:5",
       "wrongs": [

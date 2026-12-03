@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "O que Rute pediu a Boaz, parente da família?",
+      "prompt": "O que Rute pediu a Boaz na eira?",
       "answer": "Que estendesse a capa sobre ela, por ser o remidor.",
       "reference": "Rt 3:9",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 4,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "Onde Boaz tratou do resgate com o outro parente?",
+      "prompt": "Onde Boaz tratou do resgate com o parente mais chegado?",
       "answer": "Na porta da cidade.",
       "reference": "Rt 4:1",
       "wrongs": [
@@ -231,7 +231,7 @@
       "chapter": 4,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "O que o parente tirou ao ceder o direito a Boaz?",
+      "prompt": "O que o parente mais chegado tirou ao ceder o direito a Boaz?",
       "answer": "O sapato.",
       "reference": "Rt 4:8",
       "wrongs": [

@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 8,
       "kind": "subject",
-      "prompt": "Como a pessoa é salva, se isso não vem dela, segundo Paulo?",
+      "prompt": "Como Paulo diz que a pessoa é salva, em Efésios?",
       "answer": "Pela graça, por meio da fé, e isso é dom de Deus.",
       "reference": "Ef 2:8",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 14,
       "kind": "curiosity",
-      "prompt": "O que Cristo derrubou entre os dois povos?",
+      "prompt": "Que parede Cristo derrubou entre judeus e gentios?",
       "answer": "A parede de separação.",
       "reference": "Ef 2:14",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Paulo pede que se guarde entre os crentes?",
+      "prompt": "O que Paulo pede que se guarde entre os crentes, em Efésios 4?",
       "answer": "A unidade do Espírito, pelo vínculo da paz.",
       "reference": "Ef 4:3",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 25,
       "kind": "subject",
-      "prompt": "Como Paulo diz que o marido deve amar a mulher?",
+      "prompt": "Como Paulo diz que o marido deve amar a mulher, em Efésios 5?",
       "answer": "Do modo como Cristo amou a igreja, entregando-se por ela.",
       "reference": "Ef 5:25",
       "wrongs": [
@@ -306,7 +306,7 @@
       "chapter": 6,
       "verseStart": 21,
       "kind": "name",
-      "prompt": "Quem Paulo enviou para contar como ele estava?",
+      "prompt": "Quem Paulo enviou aos efésios para contar como estava?",
       "answer": "Tíquico, irmão amado e fiel ministro.",
       "reference": "Ef 6:21",
       "wrongs": [

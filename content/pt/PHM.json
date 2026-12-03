@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 10,
       "kind": "name",
-      "prompt": "Quem Paulo chama de filho, nascido na prisão?",
+      "prompt": "Quem Paulo chama de filho, a quem gerou na prisão?",
       "answer": "Onésimo.",
       "reference": "Fm 1:10",
       "wrongs": [
@@ -82,7 +82,7 @@
       "chapter": 0,
       "verseStart": 0,
       "kind": "curiosity",
-      "prompt": "Quem escreveu Filemom?",
+      "prompt": "Quem escreveu o livro de Filemom?",
       "answer": "Paulo.",
       "reference": "Filemom",
       "wrongs": [

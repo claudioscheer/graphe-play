@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 31,
       "kind": "curiosity",
-      "prompt": "Como Deus viu tudo o que tinha feito?",
+      "prompt": "O que Deus viu em tudo o que tinha feito?",
       "answer": "Viu que era muito bom.",
       "reference": "Gn 1:31",
       "wrongs": [
@@ -201,7 +201,7 @@
       "chapter": 5,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "De quem começa a lista que chega até Noé?",
+      "prompt": "De quem é a lista que vai até Noé, em Gênesis?",
       "answer": "De Adão.",
       "reference": "Gn 5:1",
       "wrongs": [
@@ -276,7 +276,7 @@
       "chapter": 6,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "Quantos de cada espécie Deus ordenou primeiro a Noé?",
+      "prompt": "Quantos de cada espécie Deus mandou Noé pôr na arca, em Gênesis 6?",
       "answer": "Um casal de cada.",
       "reference": "Gn 6:19",
       "wrongs": [
@@ -516,7 +516,7 @@
       "chapter": 12,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "Quem seria abençoado em Abrão?",
+      "prompt": "Quem seria abençoado por meio de Abrão?",
       "answer": "Todas as famílias da terra.",
       "reference": "Gn 12:3",
       "wrongs": [
@@ -636,7 +636,7 @@
       "chapter": 15,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "A que Deus comparou a descendência de Abrão ao olhar o céu?",
+      "prompt": "A que Deus comparou a descendência de Abrão, em Gênesis 15?",
       "answer": "Às estrelas do céu.",
       "reference": "Gn 15:5",
       "wrongs": [
@@ -741,7 +741,7 @@
       "chapter": 18,
       "verseStart": 10,
       "kind": "subject",
-      "prompt": "O que os visitantes prometeram a Abraão sobre Sara?",
+      "prompt": "O que os três visitantes prometeram a Abraão sobre Sara?",
       "answer": "Que Sara teria um filho.",
       "reference": "Gn 18:10",
       "wrongs": [
@@ -1041,7 +1041,7 @@
       "chapter": 24,
       "verseStart": 11,
       "kind": "place",
-      "prompt": "Onde o servo encontrou Rebeca?",
+      "prompt": "Onde o servo de Abraão encontrou Rebeca?",
       "answer": "Junto a um poço, ao anoitecer.",
       "reference": "Gn 24:11",
       "wrongs": [
@@ -1101,7 +1101,7 @@
       "chapter": 26,
       "verseStart": 3,
       "kind": "subject",
-      "prompt": "O que Deus confirmou a Isaque?",
+      "prompt": "O que Deus confirmou a Isaque, em Gênesis 26?",
       "answer": "O juramento feito a Abraão, seu pai.",
       "reference": "Gn 26:3",
       "wrongs": [
@@ -1266,7 +1266,7 @@
       "chapter": 29,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "Como Jacó viu os sete anos por Raquel?",
+      "prompt": "Como pareceram a Jacó os sete anos que serviu por Raquel?",
       "answer": "Como poucos dias, de tanto que a amava.",
       "reference": "Gn 29:20",
       "wrongs": [
@@ -1401,7 +1401,7 @@
       "chapter": 32,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "Até quando Jacó lutou com o homem?",
+      "prompt": "Até quando Jacó lutou com o homem, junto ao Jaboque?",
       "answer": "Até que a alva subiu.",
       "reference": "Gn 32:24",
       "wrongs": [
@@ -1686,7 +1686,7 @@
       "chapter": 39,
       "verseStart": 20,
       "kind": "subject",
-      "prompt": "Para onde Potifar mandou José depois da acusação?",
+      "prompt": "Para onde Potifar mandou José depois que a mulher de Potifar o acusou?",
       "answer": "Para a prisão.",
       "reference": "Gn 39:20",
       "wrongs": [
@@ -1731,7 +1731,7 @@
       "chapter": 40,
       "verseStart": 8,
       "kind": "subject",
-      "prompt": "De quem são as interpretações dos sonhos, segundo José na prisão?",
+      "prompt": "De quem vem a interpretação dos sonhos, segundo José na prisão?",
       "answer": "De Deus.",
       "reference": "Gn 40:8",
       "wrongs": [
@@ -2196,7 +2196,7 @@
       "chapter": 50,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "O que José disse do mal dos irmãos?",
+      "prompt": "O que José disse do mal que seus irmãos lhe fizeram?",
       "answer": "Deus o intentou para bem.",
       "reference": "Gn 50:20",
       "wrongs": [

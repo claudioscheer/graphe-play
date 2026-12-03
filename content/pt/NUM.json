@@ -171,7 +171,7 @@
       "chapter": 3,
       "verseStart": 47,
       "kind": "curiosity",
-      "prompt": "Quanto custava o resgate de cada primogênito a mais, em Números?",
+      "prompt": "Quanto custava o resgate de cada primogênito a mais que os levitas, em Números?",
       "answer": "Cinco siclos por pessoa.",
       "reference": "Nm 3:47",
       "wrongs": [
@@ -263,7 +263,7 @@
       "chapter": 5,
       "verseStart": 7,
       "kind": "curiosity",
-      "prompt": "O que se somava ao devolver o prejuízo ao outro, em Números?",
+      "prompt": "O que se somava ao devolver o prejuízo à pessoa lesada, em Números?",
       "answer": "A quinta parte do valor.",
       "reference": "Nm 5:7",
       "wrongs": [
@@ -398,7 +398,7 @@
       "chapter": 7,
       "verseStart": 89,
       "kind": "curiosity",
-      "prompt": "De onde Moisés ouvia a voz dentro da tenda?",
+      "prompt": "De onde Moisés ouvia a voz de Deus na tenda da congregação?",
       "answer": "De entre os dois querubins, por cima da arca.",
       "reference": "Nm 7:89",
       "wrongs": [
@@ -443,7 +443,7 @@
       "chapter": 8,
       "verseStart": 24,
       "kind": "curiosity",
-      "prompt": "Com que idade o levita começava o serviço da tenda, após a consagração, em Números?",
+      "prompt": "Com que idade o levita começava o serviço, em Números 8?",
       "answer": "Aos vinte e cinco anos.",
       "reference": "Nm 8:24",
       "wrongs": [
@@ -743,7 +743,7 @@
       "chapter": 13,
       "verseStart": 30,
       "kind": "name",
-      "prompt": "Quem calou o povo e disse para subir logo, em Números?",
+      "prompt": "Quem calou o povo e disse para subir logo a Canaã, em Números?",
       "answer": "Calebe.",
       "reference": "Nm 13:30",
       "wrongs": [
@@ -894,7 +894,7 @@
       "chapter": 15,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "Para quem valia a mesma lei e o mesmo regulamento, em Números?",
+      "prompt": "Para quem valia a lei dos sacrifícios, em Números?",
       "answer": "Para o povo e para o peregrino.",
       "reference": "Nm 15:16",
       "wrongs": [
@@ -1089,7 +1089,7 @@
       "chapter": 19,
       "verseStart": 9,
       "kind": "subject",
-      "prompt": "Para que Israel guardava as cinzas da vaca?",
+      "prompt": "Para que Israel guardava as cinzas da novilha vermelha?",
       "answer": "Para a água da purificação.",
       "reference": "Nm 19:9",
       "wrongs": [
@@ -1150,7 +1150,7 @@
       "chapter": 20,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "Por que Moisés e Arão não levariam o povo à terra?",
+      "prompt": "Por que, em Meribá, Deus disse que Moisés e Arão não levariam o povo à terra?",
       "answer": "Porque não creram nele, para santificá-lo diante de Israel.",
       "reference": "Nm 20:12",
       "wrongs": [
@@ -1256,7 +1256,7 @@
       "chapter": 21,
       "verseStart": 26,
       "kind": "name",
-      "prompt": "De quem Hesbom era a cidade?",
+      "prompt": "De qual rei era a cidade de Hesbom, em Números?",
       "answer": "De Siom, rei dos amorreus.",
       "reference": "Nm 21:26",
       "wrongs": [
@@ -1376,7 +1376,7 @@
       "chapter": 23,
       "verseStart": 14,
       "kind": "place",
-      "prompt": "Aonde Balaque levou Balaão na segunda tentativa?",
+      "prompt": "Aonde Balaque levou Balaão na segunda tentativa de amaldiçoar Israel?",
       "answer": "Ao cume de Pisga, no campo de Zofim.",
       "reference": "Nm 23:14",
       "wrongs": [
@@ -1589,7 +1589,7 @@
       "chapter": 26,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "O que houve com os filhos de Coré?",
+      "prompt": "Em Números 26, o que o texto diz sobre os filhos de Coré?",
       "answer": "Eles não morreram.",
       "reference": "Nm 26:11",
       "wrongs": [
@@ -1679,7 +1679,7 @@
       "chapter": 28,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "O que se acrescentava ao sacrifício no sábado, em Números?",
+      "prompt": "O que se acrescentava ao holocausto contínuo no sábado, em Números?",
       "answer": "Mais dois cordeiros.",
       "reference": "Nm 28:9",
       "wrongs": [
@@ -1784,7 +1784,7 @@
       "chapter": 30,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "O que ocorria se o pai vedasse o voto da filha no dia, em Números?",
+      "prompt": "O que ocorria se o pai vedasse o voto da filha ao ouvi-lo, em Números?",
       "answer": "O voto não valia, e Deus a perdoava.",
       "reference": "Nm 30:5",
       "wrongs": [
@@ -1799,7 +1799,7 @@
       "chapter": 30,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "O que valia o voto da viúva ou da divorciada, em Números?",
+      "prompt": "O que acontecia com o voto da viúva ou da divorciada, em Números?",
       "answer": "Ficava firme.",
       "reference": "Nm 30:9",
       "wrongs": [
@@ -1814,7 +1814,7 @@
       "chapter": 30,
       "verseStart": 15,
       "kind": "curiosity",
-      "prompt": "Quem levava a culpa se anulasse o voto depois de ouvi-lo, em Números?",
+      "prompt": "Quem levava a culpa ao anular o voto da mulher depois de ouvi-lo, em Números?",
       "answer": "O marido.",
       "reference": "Nm 30:15",
       "wrongs": [

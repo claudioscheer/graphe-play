@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 4,
       "kind": "subject",
-      "prompt": "Para que Deus consola na aflição?",
+      "prompt": "Para que Deus consola na aflição, em 2 Coríntios?",
       "answer": "Para a pessoa consolar também quem sofre.",
       "reference": "2Co 1:4",
       "wrongs": [
@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 9,
       "kind": "curiosity",
-      "prompt": "Por que Paulo já se via condenado à morte?",
+      "prompt": "Por que Paulo já se via condenado à morte, em 2 Coríntios 1?",
       "answer": "Para não confiar em si, mas em Deus, que ressuscita os mortos.",
       "reference": "2Co 1:9",
       "wrongs": [
@@ -66,7 +66,7 @@
       "chapter": 2,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "O que Paulo manda fazer para a tristeza não engolir a pessoa?",
+      "prompt": "O que Paulo manda fazer para a tristeza não engolir o ofensor, em 2 Coríntios?",
       "answer": "Perdoar e consolar.",
       "reference": "2Co 2:7",
       "wrongs": [
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 13,
       "kind": "name",
-      "prompt": "A ausência de quem tirou o sossego de Paulo?",
+      "prompt": "De quem era a ausência que tirou o sossego de Paulo, em 2 Coríntios 2?",
       "answer": "Do irmão Tito.",
       "reference": "2Co 2:13",
       "wrongs": [
@@ -141,7 +141,7 @@
       "chapter": 3,
       "verseStart": 7,
       "kind": "name",
-      "prompt": "No rosto de quem os israelitas não podiam fitar o brilho?",
+      "prompt": "De quem os israelitas não podiam fitar o rosto por causa do brilho, em 2 Coríntios 3?",
       "answer": "De Moisés.",
       "reference": "2Co 3:7",
       "wrongs": [
@@ -156,7 +156,7 @@
       "chapter": 3,
       "verseStart": 3,
       "kind": "curiosity",
-      "prompt": "Com que a carta de Cristo foi escrita?",
+      "prompt": "Com o que foi escrita a carta de Cristo que os coríntios são?",
       "answer": "Com o Espírito do Deus vivo, no coração, e não com tinta.",
       "reference": "2Co 3:3",
       "wrongs": [
@@ -246,7 +246,7 @@
       "chapter": 5,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Diante de quem todos vão aparecer?",
+      "prompt": "Diante de quem todos vão aparecer, em 2 Coríntios 5?",
       "answer": "Do tribunal de Cristo, para receber o bem ou o mal feito no corpo.",
       "reference": "2Co 5:10",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 6,
       "verseStart": 2,
       "kind": "curiosity",
-      "prompt": "Que tempo Paulo diz que é agora?",
+      "prompt": "Que tempo Paulo diz que é agora, em 2 Coríntios 6?",
       "answer": "O tempo aceitável e o dia da salvação.",
       "reference": "2Co 6:2",
       "wrongs": [
@@ -366,7 +366,7 @@
       "chapter": 8,
       "verseStart": 16,
       "kind": "name",
-      "prompt": "No coração de quem Deus pôs o mesmo cuidado pelos coríntios?",
+      "prompt": "No coração de quem Deus pôs o cuidado pelos coríntios, em 2 Coríntios 8?",
       "answer": "De Tito.",
       "reference": "2Co 8:16",
       "wrongs": [
@@ -382,7 +382,7 @@
       "verseStart": 1,
       "verseEnd": 2,
       "kind": "place",
-      "prompt": "Quem deu com alegria mesmo sendo muito pobre?",
+      "prompt": "Que igrejas deram com alegria mesmo sendo muito pobres, em 2 Coríntios 8?",
       "answer": "As igrejas da Macedônia.",
       "reference": "2Co 8:1-2",
       "wrongs": [
@@ -397,7 +397,7 @@
       "chapter": 8,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "A doação é julgada pelo que a pessoa não tem?",
+      "prompt": "A doação é julgada pelo que a pessoa não tem, em 2 Coríntios 8?",
       "answer": "Não. Se há prontidão de vontade, vale o que a pessoa tem.",
       "reference": "2Co 8:12",
       "wrongs": [
@@ -412,7 +412,7 @@
       "chapter": 9,
       "verseStart": 7,
       "kind": "subject",
-      "prompt": "Como a oferta agrada a Deus?",
+      "prompt": "Como deve ser a oferta que agrada a Deus, em 2 Coríntios 9?",
       "answer": "Segundo o coração, sem tristeza nem necessidade, com alegria.",
       "reference": "2Co 9:7",
       "wrongs": [
@@ -442,7 +442,7 @@
       "chapter": 9,
       "verseStart": 6,
       "kind": "curiosity",
-      "prompt": "Quem semeia pouco ceifa quanto, segundo Paulo?",
+      "prompt": "Quanto ceifa quem semeia pouco, em 2 Coríntios 9?",
       "answer": "Pouco. Quem semeia em abundância também ceifa em abundância.",
       "reference": "2Co 9:6",
       "wrongs": [
@@ -622,7 +622,7 @@
       "chapter": 12,
       "verseStart": 8,
       "kind": "curiosity",
-      "prompt": "Quantas vezes Paulo orou para o tormento se afastar?",
+      "prompt": "Quantas vezes Paulo pediu que o espinho na carne se afastasse, em 2 Coríntios 12?",
       "answer": "Três vezes.",
       "reference": "2Co 12:8",
       "wrongs": [
@@ -637,7 +637,7 @@
       "chapter": 13,
       "verseStart": 5,
       "kind": "subject",
-      "prompt": "O que Paulo diz que a igreja deve examinar em si?",
+      "prompt": "O que Paulo diz que a igreja de Corinto deve examinar em si?",
       "answer": "Se está na fé, e se Jesus Cristo está nela.",
       "reference": "2Co 13:5",
       "wrongs": [
@@ -652,7 +652,7 @@
       "chapter": 13,
       "verseStart": 1,
       "kind": "curiosity",
-      "prompt": "Pela quanta vez Paulo diz que vai a Corinto?",
+      "prompt": "Em que visita Paulo diz que vai a Corinto, em 2 Coríntios 13?",
       "answer": "Pela terceira.",
       "reference": "2Co 13:1",
       "wrongs": [

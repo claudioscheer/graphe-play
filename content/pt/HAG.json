@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 14,
       "kind": "subject",
-      "prompt": "O que o povo começou a fazer na casa de Deus, em Ageu?",
+      "prompt": "O que o povo de Judá começou a fazer na casa de Deus, em Ageu?",
       "answer": "A obra de reconstruir a casa.",
       "reference": "Ag 1:14",
       "wrongs": [
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 5,
       "kind": "place",
-      "prompt": "De que terra o povo tinha saído na aliança, em Ageu?",
+      "prompt": "De que terra o povo de Israel saiu quando Deus fez aliança com ele, em Ageu?",
       "answer": "Do Egito.",
       "reference": "Ag 2:5",
       "wrongs": [

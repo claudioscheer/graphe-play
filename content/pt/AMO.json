@@ -6,7 +6,7 @@
       "chapter": 1,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "De onde vem o bramido de Deus em Amós?",
+      "prompt": "De onde vêm o bramido e a voz de Deus, em Amós?",
       "answer": "De Sião, e a voz desde Jerusalém.",
       "reference": "Am 1:2",
       "wrongs": [
@@ -21,7 +21,7 @@
       "chapter": 1,
       "verseStart": 4,
       "kind": "name",
-      "prompt": "A casa de quem o fogo consome em Damasco?",
+      "prompt": "De quem é a casa que o fogo consome em Damasco, no livro de Amós?",
       "answer": "A casa de Hazael.",
       "reference": "Am 1:4",
       "wrongs": [
@@ -111,7 +111,7 @@
       "chapter": 2,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "O que deram de beber aos nazireus, em Amós?",
+      "prompt": "O que Israel deu de beber aos nazireus e o que fez aos profetas, em Amós?",
       "answer": "Vinho, e mandaram os profetas calar.",
       "reference": "Am 2:12",
       "wrongs": [
@@ -126,7 +126,7 @@
       "chapter": 3,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Por que Deus cobra Israel entre todos os povos?",
+      "prompt": "Por que Deus pede contas a Israel entre todos os povos, em Amós?",
       "answer": "Porque, de todas as famílias, só a Israel ele conheceu.",
       "reference": "Am 3:2",
       "wrongs": [
@@ -171,7 +171,7 @@
       "chapter": 4,
       "verseStart": 12,
       "kind": "subject",
-      "prompt": "Para que encontro Israel deve se preparar?",
+      "prompt": "Para que encontro Israel deve se preparar, em Amós?",
       "answer": "Para o encontro com Deus.",
       "reference": "Am 4:12",
       "wrongs": [
@@ -186,7 +186,7 @@
       "chapter": 4,
       "verseStart": 11,
       "kind": "place",
-      "prompt": "Com quais cidades Amós compara o desastre?",
+      "prompt": "Com quais cidades Amós compara o castigo de Israel?",
       "answer": "Com Sodoma e Gomorra.",
       "reference": "Am 4:11",
       "wrongs": [
@@ -216,7 +216,7 @@
       "chapter": 5,
       "verseStart": 24,
       "kind": "subject",
-      "prompt": "O que deve correr como água em Israel?",
+      "prompt": "Que duas coisas devem correr como água em Israel, no livro de Amós?",
       "answer": "O juízo como as águas, e a justiça como ribeiro impetuoso.",
       "reference": "Am 5:24",
       "wrongs": [
@@ -306,7 +306,7 @@
       "chapter": 6,
       "verseStart": 14,
       "kind": "place",
-      "prompt": "Até onde chega a nação que oprime Israel, em Amós?",
+      "prompt": "De onde até onde chega a nação que oprime Israel, em Amós?",
       "answer": "Desde a entrada de Hamate até o ribeiro do deserto.",
       "reference": "Am 6:14",
       "wrongs": [
@@ -336,7 +336,7 @@
       "chapter": 7,
       "verseStart": 8,
       "kind": "subject",
-      "prompt": "O que Deus apoia no meio de Israel?",
+      "prompt": "O que Deus põe no meio de Israel e o que ele diz, em Amós?",
       "answer": "Um prumo, e diz que não passará mais por ele.",
       "reference": "Am 7:8",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 8,
       "verseStart": 14,
       "kind": "place",
-      "prompt": "Em nome de quais lugares o povo jurava, em Amós?",
+      "prompt": "Em nome de quê o povo jurava, em Amós?",
       "answer": "Do deus de Dã e do caminho de Berseba.",
       "reference": "Am 8:14",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 9,
       "verseStart": 3,
       "kind": "place",
-      "prompt": "Até que monte Deus alcança quem tenta se esconder, em Amós?",
+      "prompt": "Até onde Deus alcança quem tenta se esconder, em Amós?",
       "answer": "Até no topo do Carmelo.",
       "reference": "Am 9:3",
       "wrongs": [
@@ -486,7 +486,7 @@
       "chapter": 9,
       "verseStart": 13,
       "kind": "curiosity",
-      "prompt": "Quem o lavrador alcança na restauração de Amós?",
+      "prompt": "Quem o lavrador alcança na restauração de Israel, em Amós?",
       "answer": "Quem está colhendo, de tanta fartura.",
       "reference": "Am 9:13",
       "wrongs": [

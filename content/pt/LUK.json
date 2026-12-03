@@ -201,7 +201,7 @@
       "chapter": 4,
       "verseStart": 8,
       "kind": "name",
-      "prompt": "Quem Jesus mandou ficar para trás, no alto monte?",
+      "prompt": "Quem Jesus mandou embora no alto monte, durante a tentação?",
       "answer": "Satanás.",
       "reference": "Lc 4:8",
       "wrongs": [
@@ -261,7 +261,7 @@
       "chapter": 5,
       "verseStart": 27,
       "kind": "name",
-      "prompt": "Quem Jesus chamou na banca de impostos?",
+      "prompt": "Quem Jesus chamou na banca de impostos, em Lucas?",
       "answer": "Levi.",
       "reference": "Lc 5:27",
       "wrongs": [
@@ -276,7 +276,7 @@
       "chapter": 5,
       "verseStart": 1,
       "kind": "place",
-      "prompt": "Junto a que lago a multidão apertava Jesus?",
+      "prompt": "Junto a que lago a multidão apertava Jesus, em Lucas?",
       "answer": "O lago de Genesaré.",
       "reference": "Lc 5:1",
       "wrongs": [
@@ -291,7 +291,7 @@
       "chapter": 5,
       "verseStart": 19,
       "kind": "curiosity",
-      "prompt": "Como o paralítico chegou diante de Jesus?",
+      "prompt": "Como o paralítico chegou diante de Jesus, em Lucas?",
       "answer": "Desceram ele pelo telhado, no meio da casa.",
       "reference": "Lc 5:19",
       "wrongs": [
@@ -381,7 +381,7 @@
       "chapter": 7,
       "verseStart": 40,
       "kind": "name",
-      "prompt": "Como Jesus chamou o fariseu que o tinha convidado?",
+      "prompt": "Como Jesus chamou o fariseu que o convidou para jantar, em Lucas 7?",
       "answer": "De Simão.",
       "reference": "Lc 7:40",
       "wrongs": [
@@ -411,7 +411,7 @@
       "chapter": 7,
       "verseStart": 41,
       "kind": "curiosity",
-      "prompt": "Quanto deviam os dois homens da história de Jesus?",
+      "prompt": "Quanto deviam os dois devedores da parábola contada ao fariseu Simão?",
       "answer": "Um devia quinhentos dinheiros, e o outro cinquenta.",
       "reference": "Lc 7:41",
       "wrongs": [
@@ -471,7 +471,7 @@
       "chapter": 8,
       "verseStart": 30,
       "kind": "curiosity",
-      "prompt": "Que nome o homem deu, por causa dos demônios, em Lucas?",
+      "prompt": "Que nome o homem dos sepulcros disse ter, em Lucas?",
       "answer": "Legião.",
       "reference": "Lc 8:30",
       "wrongs": [
@@ -546,7 +546,7 @@
       "chapter": 10,
       "verseStart": 1,
       "kind": "subject",
-      "prompt": "Quantos discípulos Jesus enviou de dois em dois?",
+      "prompt": "Quantos discípulos Jesus enviou de dois em dois, em Lucas 10?",
       "answer": "Setenta.",
       "reference": "Lc 10:1",
       "wrongs": [
@@ -576,7 +576,7 @@
       "chapter": 10,
       "verseStart": 30,
       "kind": "place",
-      "prompt": "De onde o homem da história descia quando foi assaltado, em Lucas?",
+      "prompt": "De onde para onde descia o homem assaltado na parábola do bom samaritano?",
       "answer": "De Jerusalém para Jericó.",
       "reference": "Lc 10:30",
       "wrongs": [
@@ -621,7 +621,7 @@
       "chapter": 11,
       "verseStart": 29,
       "kind": "name",
-      "prompt": "Que profeta Jesus citou como sinal àquela geração?",
+      "prompt": "Que profeta Jesus citou como sinal à geração que o ouvia?",
       "answer": "Jonas.",
       "reference": "Lc 11:29",
       "wrongs": [
@@ -681,7 +681,7 @@
       "chapter": 12,
       "verseStart": 41,
       "kind": "name",
-      "prompt": "Quem perguntou se a parábola era só para eles, em Lucas?",
+      "prompt": "Quem perguntou se a parábola dos servos vigilantes era só para os discípulos?",
       "answer": "Pedro.",
       "reference": "Lc 12:41",
       "wrongs": [
@@ -786,7 +786,7 @@
       "chapter": 14,
       "verseStart": 21,
       "kind": "curiosity",
-      "prompt": "Quem o dono do jantar mandou chamar depois das desculpas, em Lucas?",
+      "prompt": "Quem o dono da grande ceia mandou chamar depois das desculpas?",
       "answer": "Pobres, aleijados, mancos e cegos.",
       "reference": "Lc 14:21",
       "wrongs": [
@@ -831,7 +831,7 @@
       "chapter": 15,
       "verseStart": 23,
       "kind": "curiosity",
-      "prompt": "Que animal mandaram matar na festa do filho, em Lucas?",
+      "prompt": "Que animal mandaram matar na festa do filho pródigo?",
       "answer": "O bezerro cevado.",
       "reference": "Lc 15:23",
       "wrongs": [
@@ -891,7 +891,7 @@
       "chapter": 16,
       "verseStart": 28,
       "kind": "curiosity",
-      "prompt": "Quantos irmãos o rico disse que ainda tinha, em Lucas?",
+      "prompt": "Quantos irmãos o rico da parábola de Lázaro disse ter?",
       "answer": "Cinco.",
       "reference": "Lc 16:28",
       "wrongs": [
@@ -1026,7 +1026,7 @@
       "chapter": 18,
       "verseStart": 25,
       "kind": "curiosity",
-      "prompt": "O que Jesus disse ser mais fácil do que um rico no Reino?",
+      "prompt": "O que Jesus disse ser mais fácil do que um rico entrar no Reino?",
       "answer": "Um camelo entrar pelo fundo de uma agulha.",
       "reference": "Lc 18:25",
       "wrongs": [
@@ -1251,7 +1251,7 @@
       "chapter": 22,
       "verseStart": 44,
       "kind": "curiosity",
-      "prompt": "Como ficou o suor de Jesus enquanto ele orava?",
+      "prompt": "Como ficou o suor de Jesus enquanto ele orava no monte das Oliveiras?",
       "answer": "Parecia gotas de sangue caindo até o chão.",
       "reference": "Lc 22:44",
       "wrongs": [
@@ -1327,7 +1327,7 @@
       "chapter": 24,
       "verseStart": 6,
       "kind": "subject",
-      "prompt": "O que disseram a respeito de Jesus no sepulcro vazio?",
+      "prompt": "O que os dois homens disseram sobre Jesus no sepulcro vazio?",
       "answer": "Que ele não estava ali, pois já tinha ressuscitado.",
       "reference": "Lc 24:6",
       "wrongs": [

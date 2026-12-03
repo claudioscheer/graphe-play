@@ -36,7 +36,7 @@
       "chapter": 1,
       "verseStart": 5,
       "kind": "curiosity",
-      "prompt": "Por que Deus afligiu Jerusalém?",
+      "prompt": "Por que Deus afligiu Jerusalém, em Lamentações 1?",
       "answer": "Por causa dos muitos pecados dela.",
       "wrongs": [
         "Por causa da pouca chuva dela.",
@@ -51,7 +51,7 @@
       "chapter": 1,
       "verseStart": 11,
       "kind": "curiosity",
-      "prompt": "O que o povo de Jerusalém trocava por comida?",
+      "prompt": "O que o povo de Jerusalém trocava por comida, em Lamentações 1?",
       "answer": "Os próprios bens, para conseguir sobreviver.",
       "wrongs": [
         "Os próprios cavalos, para conseguir fugir.",
@@ -81,7 +81,7 @@
       "chapter": 2,
       "verseStart": 6,
       "kind": "place",
-      "prompt": "O que Deus fez esquecer em Sião?",
+      "prompt": "O que Deus fez o povo de Sião esquecer, em Lamentações 2?",
       "answer": "As festas e os sábados.",
       "wrongs": [
         "Os rios e os montes.",
@@ -96,7 +96,7 @@
       "chapter": 2,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Como os anciãos de Sião ficaram no chão?",
+      "prompt": "Como os anciãos de Sião ficaram no chão, em Lamentações 2?",
       "answer": "Calados, com pó na cabeça e pano de saco.",
       "wrongs": [
         "Calados, com pó nos ombros e pano de saco.",
@@ -112,7 +112,7 @@
       "verseStart": 11,
       "verseEnd": 12,
       "kind": "curiosity",
-      "prompt": "O que as crianças pediam às mães em Jerusalém?",
+      "prompt": "O que as crianças de Jerusalém pediam às mães, em Lamentações 2?",
       "answer": "Trigo e vinho, já desmaiando nas ruas.",
       "wrongs": [
         "Pão e água, já desmaiando nas ruas.",
@@ -128,7 +128,7 @@
       "verseStart": 22,
       "verseEnd": 23,
       "kind": "subject",
-      "prompt": "O que o homem aflito em Jerusalém diz da misericórdia de Deus?",
+      "prompt": "O que o homem aflito diz da misericórdia de Deus, em Lamentações 3?",
       "answer": "Que ela não acaba, se renova toda manhã, e a fidelidade dele é grande.",
       "wrongs": [
         "Que ela não acaba, se renova todo mês, e a fidelidade dele é grande.",
@@ -143,7 +143,7 @@
       "chapter": 3,
       "verseStart": 55,
       "kind": "place",
-      "prompt": "De onde o homem aflito em Jerusalém chamou por Deus?",
+      "prompt": "De onde o homem aflito chamou por Deus, em Lamentações 3?",
       "answer": "Da mais profunda masmorra.",
       "wrongs": [
         "De um muro alto.",
@@ -158,7 +158,7 @@
       "chapter": 3,
       "verseStart": 12,
       "kind": "curiosity",
-      "prompt": "O que Deus fez do homem aflito em Jerusalém?",
+      "prompt": "O que Deus fez do homem aflito, em Lamentações 3?",
       "answer": "Fez dele um alvo de flecha.",
       "wrongs": [
         "Fez dele um porta-estandarte.",
@@ -173,7 +173,7 @@
       "chapter": 3,
       "verseStart": 16,
       "kind": "curiosity",
-      "prompt": "Com o que Deus quebrou os dentes do homem aflito em Jerusalém?",
+      "prompt": "Com o que Deus quebrou os dentes do homem aflito, em Lamentações 3?",
       "answer": "Com cascalho, e o abaixou na cinza.",
       "wrongs": [
         "Com areia, e o abaixou na lama.",
@@ -188,7 +188,7 @@
       "chapter": 4,
       "verseStart": 2,
       "kind": "subject",
-      "prompt": "Como os filhos preciosos de Sião passaram a ser vistos?",
+      "prompt": "Como os filhos preciosos de Sião passaram a ser vistos, em Lamentações 4?",
       "answer": "Como vasos de barro, e não mais como ouro puro.",
       "wrongs": [
         "Como vasos de barro, e não mais como prata fina.",
@@ -218,7 +218,7 @@
       "chapter": 4,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "O que as mulheres bondosas fizeram com os filhos em Sião?",
+      "prompt": "O que as mulheres bondosas de Sião fizeram com os próprios filhos, em Lamentações 4?",
       "answer": "Cozinharam os próprios filhos para comê-los.",
       "wrongs": [
         "Venderam os próprios filhos para pagar tributo.",
@@ -233,7 +233,7 @@
       "chapter": 4,
       "verseStart": 20,
       "kind": "curiosity",
-      "prompt": "O que aconteceu com o ungido de Deus na queda de Jerusalém?",
+      "prompt": "O que aconteceu com o ungido de Deus na queda de Jerusalém, em Lamentações?",
       "answer": "Foi preso nas covas.",
       "wrongs": [
         "Foi coroado no palácio.",
@@ -278,7 +278,7 @@
       "chapter": 5,
       "verseStart": 4,
       "kind": "curiosity",
-      "prompt": "O que o povo de Jerusalém passou a pagar?",
+      "prompt": "O que o povo de Jerusalém passou a pagar, em Lamentações 5?",
       "answer": "A água de beber e a lenha.",
       "wrongs": [
         "O ouro do templo e o incenso.",
@@ -293,7 +293,7 @@
       "chapter": 5,
       "verseStart": 10,
       "kind": "curiosity",
-      "prompt": "Como a fome deixou a pele do povo de Jerusalém?",
+      "prompt": "Como a fome deixou a pele do povo de Jerusalém, em Lamentações 5?",
       "answer": "Queimada, como um forno.",
       "wrongs": [
         "Queimada, como o deserto.",
